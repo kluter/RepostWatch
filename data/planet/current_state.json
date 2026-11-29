@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-11-29T18:50:25+00:00",
- "job_count": 99,
+ "fetched_at": "2026-11-29T22:53:07+00:00",
+ "job_count": 98,
  "jobs": [
   {
    "job_id": "7377994",
@@ -288,21 +288,6 @@
    "is_remote": false,
    "published_at": "2026-08-24T10:37:50-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8140278",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8161967",
-   "lineage_key": "solutions-architect-i-professional-services@berlin-germany",
-   "title": "Solutions Architect I, Professional Services",
-   "department": "Pre-Sales and Services",
-   "team": "",
-   "location": "Berlin, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-08T05:02:35-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8161967",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

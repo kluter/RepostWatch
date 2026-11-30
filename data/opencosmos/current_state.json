@@ -2,8 +2,8 @@
  "company": "opencosmos",
  "source": "teamtailor",
  "board": "careers.open-cosmos.com",
- "fetched_at": "2026-11-29T22:53:07+00:00",
- "job_count": 54,
+ "fetched_at": "2026-11-30T23:37:23+00:00",
+ "job_count": 57,
  "jobs": [
   {
    "job_id": "000079db-b149-42e6-82cb-a457d52a9373",
@@ -34,6 +34,21 @@
    "published_at": "2026-10-14T13:37:19+01:00",
    "url": "https://careers.open-cosmos.com/jobs/8546057-mission-manager-portugal",
    "description_sha256": "b575bc1fd815deec053f4644eeb8f9ed7af7ab64cd9db0831e54bf5fffbee73a"
+  },
+  {
+   "job_id": "0aea72fb-e5b8-4275-8cf5-b3017ba6187b",
+   "lineage_key": "business-development-opportunities@athens-greece",
+   "title": "Business Development Opportunities",
+   "department": "BUSINESS DEVELOPMENT",
+   "team": "",
+   "location": "Athens, Greece",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2025-09-11T10:20:12+01:00",
+   "url": "https://careers.open-cosmos.com/jobs/6438920-business-development-opportunities",
+   "description_sha256": "4eb5f06108899991c48e70db7464fc4403e526bc5d1a581ab4ec71164a383b56"
   },
   {
    "job_id": "133cc451-e336-47f7-9aae-7c455e414442",
@@ -336,6 +351,21 @@
    "description_sha256": "c25e2b9cccc1863015f08e6e6b8b7772b864a1681490d05d8e2fb0a8ee28e217"
   },
   {
+   "job_id": "7507bf63-9d84-4368-945f-8a780da99d12",
+   "lineage_key": "1st-line-it-support-engineer@barcelona-spain",
+   "title": "1st Line IT Support Engineer",
+   "department": "IT",
+   "team": "",
+   "location": "Barcelona, Spain",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2026-10-28T16:32:12+00:00",
+   "url": "https://careers.open-cosmos.com/jobs/8632549-1st-line-it-support-engineer",
+   "description_sha256": "d3cd238d415238ce5cba9d7e538f976e5b130528379961f25a88327174720ed5"
+  },
+  {
    "job_id": "80316657-47c0-405e-84e6-cdb19c50cd0b",
    "lineage_key": "business-development-manager-iot@harwell-uk",
    "title": "Business Development Manager, IoT",
@@ -454,6 +484,21 @@
    "published_at": "2026-10-28T16:55:00+00:00",
    "url": "https://careers.open-cosmos.com/jobs/8632648-procurement-specialist-entry-level",
    "description_sha256": "c4487b0cabe9963c46b9d1edfdade9a0aca7d426ebe3e84caadb06ac9f328889"
+  },
+  {
+   "job_id": "a81d858f-b02d-49a3-b1bf-a39931fde099",
+   "lineage_key": "junior-electronics-engineer-6-month-ftc@harwell-uk",
+   "title": "Junior Electronics Engineer (6 month FTC)",
+   "department": "ELECTRONICS",
+   "team": "",
+   "location": "Harwell, UK",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2026-11-16T01:55:34+00:00",
+   "url": "https://careers.open-cosmos.com/jobs/8744558-junior-electronics-engineer-6-month-ftc",
+   "description_sha256": "efc0904dea6978803157da754912a5b6d67a0570d2d8597c440ba9b4b7351b8d"
   },
   {
    "job_id": "a82675ca-f8f5-4ed1-876f-7ce3d96837f0",

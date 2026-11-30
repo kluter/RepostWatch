@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-11-27T19:36:42+00:00",
- "job_count": 194,
+ "fetched_at": "2026-11-30T23:37:23+00:00",
+ "job_count": 190,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -19,21 +19,6 @@
    "published_at": "2026-11-24T14:16:49.785+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
    "description_sha256": "4e2cd2abf9dd5397f4fdd54f477f2c7b2b159b8f3a13eab7f924aa7b3cda2114"
-  },
-  {
-   "job_id": "0333e4cd-ce2f-44e5-82ad-9c5c48f652a9",
-   "lineage_key": "senior-fullstack-engineer-fleet-ui@espoo",
-   "title": "Senior Fullstack Engineer (Fleet UI)",
-   "department": "Engineering",
-   "team": "Fleet UI",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-08-20T14:39:03.955+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/0333e4cd-ce2f-44e5-82ad-9c5c48f652a9",
-   "description_sha256": "ff3b6dc9d3c0e93c3002bebf2329870b64fc72d2caa90f6326677a4ea7311208"
   },
   {
    "job_id": "055f1bb1-950b-4560-ba08-40299accb330",
@@ -209,21 +194,6 @@
    "description_sha256": "b2b651bdbdfbb7716c89be9d109e7a651935fed8095bcac4b776ee85495a8220"
   },
   {
-   "job_id": "145faa36-701c-4a11-8e67-2cd5d033ff8b",
-   "lineage_key": "ap-specialist-supplier-finance-operations@espoo",
-   "title": "AP Specialist (Supplier Finance Operations)",
-   "department": "Finance",
-   "team": "Finance",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-11-23T15:21:06.427+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/145faa36-701c-4a11-8e67-2cd5d033ff8b",
-   "description_sha256": "f357920a98a972f7a95a0e36b03e6f25a8a3b2f983ec0f406ac16962344d492c"
-  },
-  {
    "job_id": "15151504-9995-4025-9d94-a31ef624a838",
    "lineage_key": "engineering-supply-chain-manager-electronics@espoo",
    "title": "Engineering Supply Chain Manager (Electronics)",
@@ -312,24 +282,6 @@
    "published_at": "2026-11-19T11:19:26.661+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/1ad8ffe4-7981-43a6-8395-fd5a8040937f",
    "description_sha256": "d6e8d217fd62accb3d99435b185c0e58df052e03fcc1857e757f2686955dd5e2"
-  },
-  {
-   "job_id": "1b8f590b-fd9a-4c7a-ae0d-6e15f0bed42f",
-   "lineage_key": "iceye-engineering-intern-lab-2027@espoo",
-   "title": "ICEYE Engineering Intern Lab 2027",
-   "department": "Engineering",
-   "team": "Engineering",
-   "location": "Espoo",
-   "secondary_locations": [
-    "Valencia",
-    "Warsaw"
-   ],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-10-22T14:13:57.226+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/1b8f590b-fd9a-4c7a-ae0d-6e15f0bed42f",
-   "description_sha256": "67fcb4e6620b418be2f7501a4ce95c207127b0e0030b6e495cd1c84a5497984a"
   },
   {
    "job_id": "1bf1edd5-1fc2-4e9b-a6d6-f0b34bda1fcc",
@@ -525,6 +477,21 @@
    "published_at": "2026-07-13T19:19:43.575+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/2a7fa616-d6b3-469d-a724-73150c417fac",
    "description_sha256": "37cbf51bc4b1a26b5d9c8aee5b32e63e7f47706111323e78d410dddd279138a2"
+  },
+  {
+   "job_id": "2af22301-ecca-4a6a-a483-625371b9d195",
+   "lineage_key": "satellite-operations-specialist@warsaw",
+   "title": "Satellite Operations Specialist",
+   "department": "Engineering",
+   "team": "Satellite Operations",
+   "location": "Warsaw",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-11-24T15:58:24.738+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/2af22301-ecca-4a6a-a483-625371b9d195",
+   "description_sha256": "36c0f728d59c76040039c06b897df88f437ad5b0f6a2ce5b7d1660f1ee4d3e55"
   },
   {
    "job_id": "2b6f4ed5-daee-4c4e-aa8f-1a441b600c45",
@@ -1195,6 +1162,21 @@
    "description_sha256": "37435aa62ab4bc6392cc8a8947413fa27cb4701d93bfff432e120862aa1071df"
   },
   {
+   "job_id": "6aa73d7d-a8b0-40ee-8a02-03c909160d96",
+   "lineage_key": "legal-counsel@berlin",
+   "title": "Legal Counsel",
+   "department": "Legal",
+   "team": "Legal",
+   "location": "Berlin",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-11-30T12:48:11.970+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/6aa73d7d-a8b0-40ee-8a02-03c909160d96",
+   "description_sha256": "bc8941db3d8268a8d1619184bec14d12a88b2bc495f3f5bc4ba4b5ba796f9ee3"
+  },
+  {
    "job_id": "6b325c6e-480e-4237-91bf-6e1e0e90ca76",
    "lineage_key": "engineering-satellite-build-lead@valencia",
    "title": "Engineering Satellite Build Lead",
@@ -1458,19 +1440,19 @@
    "description_sha256": "631ae74815d78d91ed58423140d145c97b0525d2b8f2dbad40f5c4b55c175fa6"
   },
   {
-   "job_id": "7d13fbd3-1c8a-4f2a-91c2-2b6895856604",
-   "lineage_key": "procurement-operations-and-master-data-specialist@espoo",
-   "title": "Procurement Operations and Master Data Specialist",
-   "department": "Finance",
-   "team": "Finance",
+   "job_id": "7cea5b4d-0431-4c60-b1e3-1d3d2b4ed9b0",
+   "lineage_key": "senior-flight-dynamics-engineer@espoo",
+   "title": "Senior Flight Dynamics Engineer",
+   "department": "Engineering",
+   "team": "Orbit Control",
    "location": "Espoo",
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
    "is_remote": true,
-   "published_at": "2026-11-23T15:23:10.011+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/7d13fbd3-1c8a-4f2a-91c2-2b6895856604",
-   "description_sha256": "7a67a1635e0196c68f265a788073f0861f1b007e4166a7a721415c5afa1bc7ac"
+   "published_at": "2026-11-30T15:26:03.870+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/7cea5b4d-0431-4c60-b1e3-1d3d2b4ed9b0",
+   "description_sha256": "a031f5a133900cb6500137d1b17296fcbd7e54b78590745c9fc279c75b543aff"
   },
   {
    "job_id": "7e1be691-32b2-4a35-9338-8fec83b67c55",
@@ -1534,8 +1516,8 @@
   },
   {
    "job_id": "815956c4-b3c7-4b96-b361-584b53a2af86",
-   "lineage_key": "qms-specialist@valencia",
-   "title": "QMS Specialist",
+   "lineage_key": "qms-senior-specialist@valencia",
+   "title": "QMS Senior Specialist",
    "department": "Global Manufacturing Organization",
    "team": "Global Manufacturing Organization",
    "location": "Valencia",
@@ -1543,9 +1525,9 @@
    "employment_type": "FullTime",
    "workplace_type": "OnSite",
    "is_remote": false,
-   "published_at": "2026-10-16T15:18:54.830+00:00",
+   "published_at": "2026-11-30T14:27:02.052+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/815956c4-b3c7-4b96-b361-584b53a2af86",
-   "description_sha256": "e71e3a0a11239783c8e35aae0d78b987dbcea101ad529b9465fc7bc57ea3ea05"
+   "description_sha256": "3a78a4e718e7b6f845ea16e5a595048d9e4fdc7df7aaa851e08dbd64561a7691"
   },
   {
    "job_id": "824f4858-2692-4b97-82bf-cbe2805dfbd6",
@@ -1792,21 +1774,6 @@
    "description_sha256": "646b89dc6fd384cc067fb913b901468b0574962565b33cf5130179b452956404"
   },
   {
-   "job_id": "9dc49b37-2a22-4e94-9af3-d4312f366cd8",
-   "lineage_key": "ai-solutions-engineer@espoo",
-   "title": "AI Solutions Engineer",
-   "department": "Operations",
-   "team": "IT & Applications",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-10-28T08:21:12.849+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/9dc49b37-2a22-4e94-9af3-d4312f366cd8",
-   "description_sha256": "570d428859fd7c2fc6c072e3a885a518c0a1c33b516650f6bb49f632de8387fb"
-  },
-  {
    "job_id": "a3267648-4ec9-475c-9013-ab2313927047",
    "lineage_key": "stock-and-logistics-specialist@valencia",
    "title": "Stock and Logistics Specialist",
@@ -1897,21 +1864,6 @@
    "published_at": "2026-10-13T06:45:54.833+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/aa018e95-2d0b-4cff-b701-78f602f55927",
    "description_sha256": "a28c8da20929b22534643d8ba6b6115050b8c6e87e46573fa718d8c4b4b6c720"
-  },
-  {
-   "job_id": "ab3e7d37-bb82-4565-b408-87cce3c4c27f",
-   "lineage_key": "workplace-manager@berlin",
-   "title": "Workplace Manager",
-   "department": "Operations",
-   "team": "Operations",
-   "location": "Berlin",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-20T07:36:45.580+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/ab3e7d37-bb82-4565-b408-87cce3c4c27f",
-   "description_sha256": "1eda61f4ccf50c5fa08b5e889c95b91d67d84dcdf0b1673b2478b1f17b02cbe7"
   },
   {
    "job_id": "ab590e00-9074-4872-969e-36f2f5369f1a",
@@ -2046,9 +1998,9 @@
    "employment_type": "FullTime",
    "workplace_type": "OnSite",
    "is_remote": false,
-   "published_at": "2026-10-22T11:36:21.691+00:00",
+   "published_at": "2026-11-30T14:27:17.416+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/b6b2f254-e8af-466c-b08f-75664d5e440d",
-   "description_sha256": "fbccd84cd5c134149158bef076cd558447dc7117a3ed9c7547de52cb5bb8ca45"
+   "description_sha256": "758bc8765321ea27f5dbf59e304cf3c7c9fa19cdd6e79495207bc87f53751fce"
   },
   {
    "job_id": "b6c72b2a-d448-4722-9ab8-4d608e3f7dd6",
@@ -2544,21 +2496,6 @@
    "description_sha256": "1035293111a0a9b1e58284a289466e1346a2b2291bdbad0e2db8901e4c34a469"
   },
   {
-   "job_id": "daa5f4b2-6a16-4214-b218-d0c2a80393f3",
-   "lineage_key": "ap-specialist-supplier-finance-operations@warsaw",
-   "title": "AP Specialist (Supplier Finance Operations)",
-   "department": "Finance",
-   "team": "Finance",
-   "location": "Warsaw",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-11-24T12:02:07.627+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/daa5f4b2-6a16-4214-b218-d0c2a80393f3",
-   "description_sha256": "1617722a558c8b88422fae95295c825f6e1411da00bb8314b213a1a4f9ec32f7"
-  },
-  {
    "job_id": "dcd95d7f-3607-4afa-b806-0b2a342faa97",
    "lineage_key": "engineering-supply-chain-manager-mechanical@netherlands",
    "title": "Engineering Supply Chain Manager (Mechanical)",
@@ -2617,6 +2554,21 @@
    "published_at": "2026-11-13T08:40:27.474+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/de792d17-acf3-4c8a-bf3f-f582ad84ea0a",
    "description_sha256": "abb1d4bc8cc659abc048ba8b1080d9858f3ec4cb710b47e6c00f136130e07b4d"
+  },
+  {
+   "job_id": "dfa0bbaf-5c61-4127-a2e8-e55d06769a1d",
+   "lineage_key": "gis-analyst@espoo",
+   "title": "GIS Analyst",
+   "department": "Solutions",
+   "team": "Solutions Operations",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-11-30T08:06:11.986+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/dfa0bbaf-5c61-4127-a2e8-e55d06769a1d",
+   "description_sha256": "046961d6972af13ab469804fbc74339c918180534e787dda80101694b25140f2"
   },
   {
    "job_id": "e28c6e08-79ca-442b-aae8-adb02ee56076",
@@ -2737,21 +2689,6 @@
    "published_at": "2026-11-17T09:18:42.639+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/e8bba89b-1a9f-4b40-b476-454b43bb0244",
    "description_sha256": "4704a9a393e09f78369394e4ae619b6dd85a259481bba6b6bfc3456bbe3398f5"
-  },
-  {
-   "job_id": "ea6fcf8b-f800-4abb-a254-cb82596b5c98",
-   "lineage_key": "senior-software-engineer-orbit-control-team@espoo",
-   "title": "Senior Software Engineer (Orbit Control team)",
-   "department": "Engineering",
-   "team": "Orbit Control",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-05-18T10:35:44.037+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/ea6fcf8b-f800-4abb-a254-cb82596b5c98",
-   "description_sha256": "a74d390be753c42c3aea98e2e353c1333025a73fdfe502c144bc0a81bd124b5e"
   },
   {
    "job_id": "ec3f4a74-8f55-4286-9237-9c0d998cc098",

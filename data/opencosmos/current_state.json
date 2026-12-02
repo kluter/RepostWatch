@@ -2,8 +2,8 @@
  "company": "opencosmos",
  "source": "teamtailor",
  "board": "careers.open-cosmos.com",
- "fetched_at": "2026-12-02T08:11:53+00:00",
- "job_count": 57,
+ "fetched_at": "2026-12-02T14:07:08+00:00",
+ "job_count": 58,
  "jobs": [
   {
    "job_id": "000079db-b149-42e6-82cb-a457d52a9373",
@@ -799,6 +799,21 @@
    "published_at": "2026-11-15T21:01:14+00:00",
    "url": "https://careers.open-cosmos.com/jobs/8744474-payroll-manager",
    "description_sha256": "8c85c852909e2a837c007d7c65c4cbc3b62f69923625655e88f9687327cbc0d8"
+  },
+  {
+   "job_id": "f5a3e42e-e17e-41e0-ae17-10b3d46dda8f",
+   "lineage_key": "fpga-engineer@harwell-uk",
+   "title": "FPGA Engineer",
+   "department": "FLIGHT SOFTWARE",
+   "team": "",
+   "location": "Harwell, UK",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2026-09-14T09:13:36+01:00",
+   "url": "https://careers.open-cosmos.com/jobs/8371763-fpga-engineer",
+   "description_sha256": "117c9f1bd5ae36391433ae4a3032f4ce82ddedab3e7115a073d5af8b98184f74"
   },
   {
    "job_id": "f62e150b-6da0-4988-85a8-07ce29b76edf",

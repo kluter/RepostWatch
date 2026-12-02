@@ -2,8 +2,8 @@
  "company": "helsing",
  "source": "greenhouse",
  "board": "helsing",
- "fetched_at": "2026-12-02T08:11:53+00:00",
- "job_count": 175,
+ "fetched_at": "2026-12-02T14:07:08+00:00",
+ "job_count": 174,
  "jobs": [
   {
    "job_id": "4125061101",
@@ -18,21 +18,6 @@
    "is_remote": false,
    "published_at": "2023-03-14T08:08:54-04:00",
    "url": "https://helsing.ai/jobs/4125061101?gh_jid=4125061101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4327973101",
-   "lineage_key": "systems-engineer-land@munich",
-   "title": "Systems Engineer - Land",
-   "department": "Systems Architecture",
-   "team": "",
-   "location": "Munich",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2024-04-29T02:53:34-04:00",
-   "url": "https://helsing.ai/jobs/4327973101?gh_jid=4327973101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -363,21 +348,6 @@
    "is_remote": false,
    "published_at": "2026-09-10T10:13:41-04:00",
    "url": "https://helsing.ai/jobs/4835300101?gh_jid=4835300101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4839745101",
-   "lineage_key": "systems-engineer@munich",
-   "title": "Systems Engineer",
-   "department": "Hardware",
-   "team": "",
-   "location": "Munich",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-04-23T09:55:28-04:00",
-   "url": "https://helsing.ai/jobs/4839745101?gh_jid=4839745101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1758,6 +1728,21 @@
    "is_remote": false,
    "published_at": "2026-10-20T04:28:11-04:00",
    "url": "https://helsing.ai/jobs/5010746101?gh_jid=5010746101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5012702101",
+   "lineage_key": "computational-aerodynamics-engineer@munich",
+   "title": "Computational Aerodynamics Engineer",
+   "department": "Systems Architecture",
+   "team": "",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-02T07:20:40-05:00",
+   "url": "https://helsing.ai/jobs/5012702101?gh_jid=5012702101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

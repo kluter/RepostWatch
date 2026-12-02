@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-02T08:11:53+00:00",
- "job_count": 188,
+ "fetched_at": "2026-12-02T14:07:08+00:00",
+ "job_count": 189,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -417,6 +417,21 @@
    "published_at": "2026-08-21T12:08:47.716+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/21b391ff-d574-48ec-8ca6-2bc0b97e9dd8",
    "description_sha256": "9efadeb4704765e03ff78324047ad3cd31e8e25ddb46a8edee6d379b1ec49fe6"
+  },
+  {
+   "job_id": "2402c412-9942-4b61-8295-82c644bd6782",
+   "lineage_key": "product-marketing-specialist@espoo",
+   "title": "Product Marketing Specialist",
+   "department": "Marketing & Communications",
+   "team": "Data & Missions Marketing",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-02T09:16:21.307+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/2402c412-9942-4b61-8295-82c644bd6782",
+   "description_sha256": "a7186bd176d063a0c402804b1682d00f46068bcaa78ef71084a4a1d7ff9af3fa"
   },
   {
    "job_id": "2741fc53-8979-47ff-9c7e-4b7ef9de81e4",
@@ -2414,9 +2429,9 @@
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
    "is_remote": true,
-   "published_at": "2026-10-15T16:34:25.085+00:00",
+   "published_at": "2026-12-02T09:35:38.045+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/d9af7181-4e5c-4ab4-9bca-db371c5c19d6",
-   "description_sha256": "6bacc3b56521a12b437a6d83ba63286753dd4327d43101c5af038e7611295ed8"
+   "description_sha256": "d7eb4953d72fa29d31e28a630e85890ca195572b6d8d2b4c141a1940393a0976"
   },
   {
    "job_id": "d9c1cb3c-a38a-40d6-827e-ad42bec71684",

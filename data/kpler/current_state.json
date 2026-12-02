@@ -2,8 +2,8 @@
  "company": "kpler",
  "source": "lever",
  "board": "kpler",
- "fetched_at": "2026-11-30T23:37:23+00:00",
- "job_count": 107,
+ "fetched_at": "2026-12-02T08:11:53+00:00",
+ "job_count": 105,
  "jobs": [
   {
    "job_id": "01b41ab1-7860-43b2-a0be-bc2c974b1686",
@@ -186,21 +186,6 @@
    "published_at": "2026-10-08T17:28:41.185000+00:00",
    "url": "https://jobs.lever.co/kpler/187966a4-ec74-4e60-94ee-016ffdb95d11",
    "description_sha256": "ba6aecdc741f5ee31404ff3e387e1de0cf90439a94514d162866e880450aa612"
-  },
-  {
-   "job_id": "1e3dc8d0-c551-4c25-aa69-63ab3f1d8578",
-   "lineage_key": "senior-account-executive-government-defense-intelligence@london",
-   "title": "Senior Account Executive (Government, Defense & Intelligence)",
-   "department": "Commercial",
-   "team": "Sales - Government",
-   "location": "London",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-10-29T14:43:39.191000+00:00",
-   "url": "https://jobs.lever.co/kpler/1e3dc8d0-c551-4c25-aa69-63ab3f1d8578",
-   "description_sha256": "639b47c82d46a76fd0a14de6fe1f6e53e908c0c40d862ba96a56ed01d25b939d"
   },
   {
    "job_id": "253cb923-88b8-4dac-abd6-e498852ebb95",
@@ -393,8 +378,8 @@
   },
   {
    "job_id": "47fa1ed6-a4fd-41c6-9ae1-f1f3750f1fb7",
-   "lineage_key": "account-manager-maritime-sme-apac@singapore",
-   "title": "Account Manager, Maritime (SME, APAC)",
+   "lineage_key": "account-manager-maritime-sea-apac@singapore",
+   "title": "Account Manager, Maritime (SEA, APAC)",
    "department": "Commercial",
    "team": "Sales - Mid Market APAC",
    "location": "Singapore",
@@ -886,6 +871,23 @@
    "description_sha256": "fb08cce57e0ce670c330434ea577f1eafad15a086fa4ec2122e44ae54a3de59d"
   },
   {
+   "job_id": "91948043-236e-4707-99c0-5ee718a710ec",
+   "lineage_key": "sales-enablement-specialist@new-york",
+   "title": "Sales Enablement Specialist",
+   "department": "Commercial",
+   "team": "Revenue Operations",
+   "location": "New York",
+   "secondary_locations": [
+    "Houston"
+   ],
+   "employment_type": "",
+   "workplace_type": "hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-01T13:32:32.407000+00:00",
+   "url": "https://jobs.lever.co/kpler/91948043-236e-4707-99c0-5ee718a710ec",
+   "description_sha256": "83d635e4cef11a325e802f50b23f14ed1a036ff5c1e257331c91fe86cdadba5c"
+  },
+  {
    "job_id": "926f6537-4e06-4999-9690-b340fef64b9c",
    "lineage_key": "team-lead-sales-specialist-arbitrage-refineries@london",
    "title": "Team Lead – Sales Specialist, Arbitrage & Refineries",
@@ -1023,21 +1025,6 @@
    "published_at": "2026-06-26T12:12:25.799000+00:00",
    "url": "https://jobs.lever.co/kpler/a26f4209-45d6-45b0-b560-3e812e0ecb8a",
    "description_sha256": "2fdcfc04d0101560e0a7296cc7f55066a5f2ea6cc03b33926ae0ce42353fbfaf"
-  },
-  {
-   "job_id": "a3313f7b-a0d7-425f-94b5-0fb43a571820",
-   "lineage_key": "senior-account-executive-government-defense-intelligence@germany",
-   "title": "Senior Account Executive (Government, Defense & Intelligence)",
-   "department": "Commercial",
-   "team": "Sales - Government",
-   "location": "Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-11-03T16:52:47.415000+00:00",
-   "url": "https://jobs.lever.co/kpler/a3313f7b-a0d7-425f-94b5-0fb43a571820",
-   "description_sha256": "2335adc5f33de191c8d5f3bc657a5e4f08810cce95d1b4f1a10c1cc7b15c1f60"
   },
   {
    "job_id": "a35396e8-6cec-4095-83ab-5384353728c2",
@@ -1254,21 +1241,6 @@
    "is_remote": true,
    "published_at": "2026-10-23T16:38:12.522000+00:00",
    "url": "https://jobs.lever.co/kpler/bd68099b-f15b-43fb-ad5d-def3e96bc265",
-   "description_sha256": "fb08cce57e0ce670c330434ea577f1eafad15a086fa4ec2122e44ae54a3de59d"
-  },
-  {
-   "job_id": "be4d309c-8f01-48cc-98d4-f02cfc7b469f",
-   "lineage_key": "account-development-representative@london",
-   "title": "Account Development Representative",
-   "department": "Commercial",
-   "team": "Business Development",
-   "location": "London",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-10-29T15:55:12.795000+00:00",
-   "url": "https://jobs.lever.co/kpler/be4d309c-8f01-48cc-98d4-f02cfc7b469f",
    "description_sha256": "fb08cce57e0ce670c330434ea577f1eafad15a086fa4ec2122e44ae54a3de59d"
   },
   {

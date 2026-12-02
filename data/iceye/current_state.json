@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-11-30T23:37:23+00:00",
- "job_count": 190,
+ "fetched_at": "2026-12-02T08:11:53+00:00",
+ "job_count": 188,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -154,21 +154,6 @@
    "published_at": "2026-10-07T12:23:00.019+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/0ec684ef-3442-4bd5-bc10-3d7e415c8a85",
    "description_sha256": "9e4d614c196ff1cadc93e355d83ea703a6bc4b3b9ad125af4ccc6af184fda3d1"
-  },
-  {
-   "job_id": "0f659212-84d0-436e-b27c-99306b650318",
-   "lineage_key": "it-engineer@espoo",
-   "title": "IT Engineer",
-   "department": "Operations",
-   "team": "IT Service & Operations",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-10-16T08:42:47.463+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/0f659212-84d0-436e-b27c-99306b650318",
-   "description_sha256": "40f8545a2af9e07082d1c1e89e5e0b3660b36bbe75ea58b3d6f567b31de2de37"
   },
   {
    "job_id": "1102b455-bc29-4db3-947e-81056a37b99c",
@@ -997,21 +982,6 @@
    "description_sha256": "ef5dd5ff5f6019f0780f0982fee984e535f60c02c6122d0b077cad541d1a97a2"
   },
   {
-   "job_id": "565cf1a9-250b-4ce5-ab2d-140fe2955412",
-   "lineage_key": "supply-planning-specialist@espoo",
-   "title": "Supply Planning Specialist",
-   "department": "Global Manufacturing Organization",
-   "team": "Global Manufacturing Strategy & Compliance",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-08-06T06:57:55.796+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/565cf1a9-250b-4ce5-ab2d-140fe2955412",
-   "description_sha256": "c9065403d17ff50122550fcccb7b825ef8d80baa4c941cea26b424634df589de"
-  },
-  {
    "job_id": "5bc4767f-7ae6-429a-a784-a9d260680462",
    "lineage_key": "smart-manufacturing-engineer-sw-electronics@espoo",
    "title": "Smart Manufacturing Engineer, SW & Electronics",
@@ -1174,7 +1144,7 @@
    "is_remote": false,
    "published_at": "2026-11-30T12:48:11.970+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/6aa73d7d-a8b0-40ee-8a02-03c909160d96",
-   "description_sha256": "bc8941db3d8268a8d1619184bec14d12a88b2bc495f3f5bc4ba4b5ba796f9ee3"
+   "description_sha256": "19142787efbe7f2dc1092a7616c9e463c087729ea4895ad2e924c0f2639324f9"
   },
   {
    "job_id": "6b325c6e-480e-4237-91bf-6e1e0e90ca76",
@@ -1729,21 +1699,6 @@
    "description_sha256": "05c77a6b4bdd86b549e8064f0443eeef8362bd97293ef76ec16f817c54df042e"
   },
   {
-   "job_id": "945f6b59-8d2b-4bee-92e8-ac3d000d5fa9",
-   "lineage_key": "harness-manufacturing-technician@espoo",
-   "title": "Harness Manufacturing Technician",
-   "department": "Engineering",
-   "team": "Spacecraft Hardware",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "OnSite",
-   "is_remote": false,
-   "published_at": "2026-06-05T07:51:59.020+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/945f6b59-8d2b-4bee-92e8-ac3d000d5fa9",
-   "description_sha256": "57269f4f274a3ddd05ca561265e2606537541ed7b732cf1d6ec9cc7e6b32dd2d"
-  },
-  {
    "job_id": "9649c999-70dc-4620-9487-e664767fa88d",
    "lineage_key": "systems-and-software-verification-engineer@valencia",
    "title": "Systems and Software Verification Engineer",
@@ -2173,23 +2128,6 @@
    "description_sha256": "b465096867c4c77b2d5e5dadb263beddea0c54eafc6976e5be87956c32b7f09e"
   },
   {
-   "job_id": "c6b51b8b-94af-4007-8464-4a4b858fa5e7",
-   "lineage_key": "senior-devops-engineer-core-platform-engineering@espoo",
-   "title": "Senior DevOps Engineer - Core Platform Engineering",
-   "department": "Engineering",
-   "team": "Release Engineering",
-   "location": "Espoo",
-   "secondary_locations": [
-    "Berlin"
-   ],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-04-22T08:49:14.127+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/c6b51b8b-94af-4007-8464-4a4b858fa5e7",
-   "description_sha256": "761fee80bcf545a41aa35bae42834661d64f95c1f1a98fe8b2a6d9787ac9cbee"
-  },
-  {
    "job_id": "c80943db-8b71-4c64-97ba-e28f6e7b174e",
    "lineage_key": "smart-manufacturing-engineer-mechanical@espoo",
    "title": "Smart Manufacturing Engineer, Mechanical",
@@ -2358,8 +2296,8 @@
   },
   {
    "job_id": "cf6ba0e9-a750-4ee7-9b0a-8cb519cb7c39",
-   "lineage_key": "staff-platform-engineer-core-platform-engineering@espoo",
-   "title": "Staff Platform Engineer - Core Platform Engineering",
+   "lineage_key": "senior-staff-platform-engineer-core-platform-engineering@espoo",
+   "title": "Senior/Staff Platform Engineer - Core Platform Engineering",
    "department": "Engineering",
    "team": "Core Platform Engineering",
    "location": "Espoo",
@@ -2371,7 +2309,7 @@
    "is_remote": true,
    "published_at": "2026-04-08T07:32:56.461+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/cf6ba0e9-a750-4ee7-9b0a-8cb519cb7c39",
-   "description_sha256": "0795ee58935a5de55a65aa45d4d818d78fb58f54523d65c40cae064b95f6ad77"
+   "description_sha256": "1e1fa20838aaa659f467658b0e57f1c27abb133e0dcc0751f8957a13dcc40a72"
   },
   {
    "job_id": "cf9eb570-9cd8-492a-adad-51fe246801e9",
@@ -2797,6 +2735,36 @@
    "published_at": "2026-04-08T07:27:00.327+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/f3a4e7d3-6099-470d-ac0c-e88a9dfc456f",
    "description_sha256": "272d3baba596f67805764f1c8eff3885cfb37474d437de14b3953766168b2f89"
+  },
+  {
+   "job_id": "f3bec424-a9e4-47b9-8377-e1c1ff80aa61",
+   "lineage_key": "engineering-intern-haps@valencia",
+   "title": "Engineering Intern - HAPS",
+   "department": "Engineering",
+   "team": "HAPS",
+   "location": "Valencia",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-01T15:13:20.304+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/f3bec424-a9e4-47b9-8377-e1c1ff80aa61",
+   "description_sha256": "68853790d1839fc3b25ce58ea2a11009837b66d3426eb0febe9276469e20f8a9"
+  },
+  {
+   "job_id": "f57cfdfe-3f46-4488-af0e-8465b65efaaf",
+   "lineage_key": "electronics-engineer-avionics@espoo",
+   "title": "Electronics Engineer - Avionics",
+   "department": "Engineering",
+   "team": "Avionics",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-01T17:06:38.109+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/f57cfdfe-3f46-4488-af0e-8465b65efaaf",
+   "description_sha256": "251e2e5ff780e1af7b984a9195bd0f7dfa8034d5ad45451f276081baad334b63"
   },
   {
    "job_id": "f806e6c7-0817-49fa-b8d5-55130ae45e3a",

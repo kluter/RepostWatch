@@ -2,8 +2,8 @@
  "company": "spire",
  "source": "greenhouse",
  "board": "spire",
- "fetched_at": "2026-11-26T19:46:41+00:00",
- "job_count": 23,
+ "fetched_at": "2026-12-02T08:11:53+00:00",
+ "job_count": 21,
  "jobs": [
   {
    "job_id": "6729465",
@@ -141,21 +141,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8015574",
-   "lineage_key": "project-controller@glasgow-scotland-united-kingdom",
-   "title": "Project Controller",
-   "department": "Program Management",
-   "team": "",
-   "location": "Glasgow, Scotland, United Kingdom",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-06-30T05:57:20-04:00",
-   "url": "https://spire.com/careers/job-openings/job/?gh_jid=8015574&gh_jid=8015574",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8074204",
    "lineage_key": "spacecraft-electronics-engineer@munich-bavaria-germany",
    "title": "Spacecraft Electronics Engineer",
@@ -183,21 +168,6 @@
    "is_remote": false,
    "published_at": "2026-08-18T07:08:43-04:00",
    "url": "https://spire.com/careers/job-openings/job/?gh_jid=8091972&gh_jid=8091972",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8095214",
-   "lineage_key": "technical-accounting-manager@washington-dc",
-   "title": "Technical Accounting Manager",
-   "department": "Finance",
-   "team": "",
-   "location": "Washington DC",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-07-31T10:32:47-04:00",
-   "url": "https://spire.com/careers/job-openings/job/?gh_jid=8095214&gh_jid=8095214",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

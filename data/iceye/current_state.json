@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-03T12:49:04+00:00",
- "job_count": 193,
+ "fetched_at": "2026-12-03T18:27:09+00:00",
+ "job_count": 191,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -894,7 +894,7 @@
    "is_remote": true,
    "published_at": "2026-12-03T11:47:12.532+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/4ad31f8f-f544-4883-99bb-ddbb35c12ab2",
-   "description_sha256": "60c720d86340ab8739f9abc9450e67bd7c1d60fd9ca9aaa9a719d23a0f3f9dc7"
+   "description_sha256": "8d4a3f3438f61178c48c2d9cf800b9d3febb001a00874316ba2aaaea606476ee"
   },
   {
    "job_id": "4b263ffa-135a-4855-b843-156cb8628683",
@@ -1372,21 +1372,6 @@
    "description_sha256": "7b84e32bc481518c8c328c960b6daec413b348237e77e782648d441dc3aa1f0d"
   },
   {
-   "job_id": "73a4dcb5-424d-46d1-87a8-d6c624be2b58",
-   "lineage_key": "aocs-engineer@espoo",
-   "title": "AOCS Engineer",
-   "department": "Engineering",
-   "team": "Attitude and Orbit Control System",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-09-01T06:53:02.527+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/73a4dcb5-424d-46d1-87a8-d6c624be2b58",
-   "description_sha256": "797707590fd6d4d62dada3b1245f455eba27111670649e94b3075521e56dc525"
-  },
-  {
    "job_id": "76565bc2-919e-4acb-aa0a-96b93d3f4c39",
    "lineage_key": "engineering-operations-manager@espoo",
    "title": "Engineering Operations Manager",
@@ -1853,7 +1838,7 @@
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
    "is_remote": true,
-   "published_at": "2026-12-03T12:11:46.747+00:00",
+   "published_at": "2026-12-03T14:59:36.176+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/aa2dfe2f-a9aa-4f53-ac17-427b23dc5278",
    "description_sha256": "5299c96e9d0cc8b4c8b9ab171a573041cd18f51ebc3d54ace57723cbe463551e"
   },
@@ -1918,21 +1903,6 @@
    "published_at": "2026-11-11T13:56:19.716+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/b02ffc1c-503a-41e0-a693-b7e4ab9a45f6",
    "description_sha256": "be69b3d9d8900204280275e5cdf02b186c9e6cac8baf7245006ec78d489a3e78"
-  },
-  {
-   "job_id": "b08a9033-4c52-43a1-bd6c-a8b728711e90",
-   "lineage_key": "senior-devops-platform-engineer-isr@berlin",
-   "title": "Senior DevOps / Platform Engineer, ISR",
-   "department": "Engineering",
-   "team": "ISR Engineering",
-   "location": "Berlin",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-05T07:27:00.472+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/b08a9033-4c52-43a1-bd6c-a8b728711e90",
-   "description_sha256": "b0087f9959d6cdb6b7304f6ed34d85998a638a76a65645b3d0a7124d990a5b3a"
   },
   {
    "job_id": "b2cdf1d7-086c-4ea6-a76c-388c871a6148",

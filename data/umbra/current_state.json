@@ -2,7 +2,7 @@
  "company": "umbra",
  "source": "workable",
  "board": "umbra-1",
- "fetched_at": "2026-11-26T00:39:43+00:00",
+ "fetched_at": "2026-12-03T12:49:04+00:00",
  "job_count": 26,
  "jobs": [
   {
@@ -346,7 +346,7 @@
    "is_remote": false,
    "published_at": "2026-11-20T00:00:00+00:00",
    "url": "https://apply.workable.com/j/B9DBA6BAA6",
-   "description_sha256": "c92afe943c5f7b244f0d399f3c06630b6e645f2bd276ddd6986d22cd642713ed"
+   "description_sha256": "63dff46337817386d8c7adf08a541508cddba19cea959f34515f8146a8bb91ba"
   },
   {
    "job_id": "C5AC9FC05B",

@@ -2,7 +2,7 @@
  "company": "helsing",
  "source": "greenhouse",
  "board": "helsing",
- "fetched_at": "2026-12-02T14:07:08+00:00",
+ "fetched_at": "2026-12-03T12:49:04+00:00",
  "job_count": 174,
  "jobs": [
   {
@@ -471,21 +471,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "4869481101",
-   "lineage_key": "product-manager-electronic-warfare-offboard-cross-platform@munich",
-   "title": "Product Manager — Electronic Warfare (Offboard & Cross-Platform)",
-   "department": "Product Management",
-   "team": "",
-   "location": "Munich",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-05-18T11:26:57-04:00",
-   "url": "https://helsing.ai/jobs/4869481101?gh_jid=4869481101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "4871604101",
    "lineage_key": "finance-data-engineer@munich",
    "title": "Finance Data Engineer",
@@ -498,6 +483,21 @@
    "is_remote": false,
    "published_at": "2026-05-20T06:09:42-04:00",
    "url": "https://helsing.ai/jobs/4871604101?gh_jid=4871604101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "4872445101",
+   "lineage_key": "quality-assurance-engineer-development@munich",
+   "title": "Quality Assurance Engineer - Development",
+   "department": "Certification & Assurance",
+   "team": "",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-05-29T11:14:54-04:00",
+   "url": "https://helsing.ai/jobs/4872445101?gh_jid=4872445101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -603,21 +603,6 @@
    "is_remote": false,
    "published_at": "2026-06-02T03:28:45-04:00",
    "url": "https://helsing.ai/jobs/4880174101?gh_jid=4880174101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4880852101",
-   "lineage_key": "graphic-designer@berlin",
-   "title": "Graphic Designer",
-   "department": "Marketing & Communications",
-   "team": "",
-   "location": "Berlin",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-06-03T07:47:39-04:00",
-   "url": "https://helsing.ai/jobs/4880852101?gh_jid=4880852101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1026,6 +1011,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "4951753101",
+   "lineage_key": "closed-opportunity@berlin",
+   "title": "Closed Opportunity",
+   "department": "Market",
+   "team": "",
+   "location": "Berlin",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-09-02T07:50:05-04:00",
+   "url": "https://helsing.ai/jobs/4951753101?gh_jid=4951753101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "4953387101",
    "lineage_key": "ai-research-engineer-gpu-simulation@munich",
    "title": "AI Research Engineer - GPU Simulation",
@@ -1134,7 +1134,7 @@
    "job_id": "4962228101",
    "lineage_key": "test-and-evaluation-engineer@washington-dc",
    "title": "Test and Evaluation Engineer",
-   "department": "Deployed Engineering",
+   "department": "Hardware",
    "team": "",
    "location": "Washington, DC",
    "secondary_locations": [],
@@ -1188,21 +1188,6 @@
    "is_remote": false,
    "published_at": "2026-09-01T03:56:30-04:00",
    "url": "https://helsing.ai/jobs/4964970101?gh_jid=4964970101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4968741101",
-   "lineage_key": "senior-programme-manager-mission-systems@munich",
-   "title": "(Senior) Programme Manager Mission Systems",
-   "department": "AI & Engineering",
-   "team": "",
-   "location": "Munich",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-07T02:51:23-04:00",
-   "url": "https://helsing.ai/jobs/4968741101?gh_jid=4968741101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1428,6 +1413,21 @@
    "is_remote": false,
    "published_at": "2026-09-18T08:35:30-04:00",
    "url": "https://helsing.ai/jobs/4980357101?gh_jid=4980357101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "4981556101",
+   "lineage_key": "simulation-engineer@berlin",
+   "title": "Simulation Engineer",
+   "department": "AI & Engineering",
+   "team": "",
+   "location": "Berlin",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-09-21T11:37:59-04:00",
+   "url": "https://helsing.ai/jobs/4981556101?gh_jid=4981556101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1731,21 +1731,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "5012702101",
-   "lineage_key": "computational-aerodynamics-engineer@munich",
-   "title": "Computational Aerodynamics Engineer",
-   "department": "Systems Architecture",
-   "team": "",
-   "location": "Munich",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-02T07:20:40-05:00",
-   "url": "https://helsing.ai/jobs/5012702101?gh_jid=5012702101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "5013785101",
    "lineage_key": "junior-customs-manager@munich",
    "title": "(Junior) Customs Manager",
@@ -1959,7 +1944,7 @@
    "job_id": "5028673101",
    "lineage_key": "mechanical-designer@washington-dc",
    "title": "Mechanical Designer",
-   "department": "Physical Products",
+   "department": "Hardware",
    "team": "",
    "location": "Washington, DC",
    "secondary_locations": [],
@@ -2049,7 +2034,7 @@
    "job_id": "5028875101",
    "lineage_key": "systems-engineer@washington-dc",
    "title": "Systems Engineer",
-   "department": "Physical Products",
+   "department": "Hardware",
    "team": "",
    "location": "Washington, DC",
    "secondary_locations": [],
@@ -2424,7 +2409,7 @@
    "job_id": "5041713101",
    "lineage_key": "mechanical-cad-designer@martinsburg-wv",
    "title": "Mechanical CAD Designer",
-   "department": "Physical Products",
+   "department": "Hardware",
    "team": "",
    "location": "Martinsburg, WV",
    "secondary_locations": [],
@@ -2613,6 +2598,21 @@
    "is_remote": false,
    "published_at": "2026-12-02T01:56:17-05:00",
    "url": "https://helsing.ai/jobs/5056753101?gh_jid=5056753101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5056912101",
+   "lineage_key": "security-specialist-corporate-security@munich",
+   "title": "Security Specialist - Corporate Security",
+   "department": "Core Operations",
+   "team": "",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-02T09:57:18-05:00",
+   "url": "https://helsing.ai/jobs/5056912101?gh_jid=5056912101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

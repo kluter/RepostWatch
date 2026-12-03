@@ -2,7 +2,7 @@
  "company": "kpler",
  "source": "lever",
  "board": "kpler",
- "fetched_at": "2026-12-02T14:07:08+00:00",
+ "fetched_at": "2026-12-03T12:49:04+00:00",
  "job_count": 103,
  "jobs": [
   {
@@ -144,8 +144,8 @@
   },
   {
    "job_id": "15474088-c317-42ba-bb01-502a4b1617d3",
-   "lineage_key": "senior-creative-technologist@london",
-   "title": "Senior Creative Technologist",
+   "lineage_key": "senior-data-visualisation-designer@london",
+   "title": "Senior Data Visualisation Designer",
    "department": "Product",
    "team": "Product Data Platform",
    "location": "London",
@@ -310,7 +310,7 @@
    "is_remote": false,
    "published_at": "2026-11-27T18:24:24.991000+00:00",
    "url": "https://jobs.lever.co/kpler/44e7bec0-ef24-4358-b0a7-957e1f5af6f9",
-   "description_sha256": "1e2d2fb52174feb90087b5e3dfa46c8e73d34224e675aa6ac37ac060f0479c5c"
+   "description_sha256": "e39e8b0e95c3e8a85cafbdf256456183ddaf7c6ff2bad9add9d879e8054a059b"
   },
   {
    "job_id": "4510b4e9-9a89-4e35-9bcd-818164d12c2d",
@@ -559,7 +559,7 @@
    "is_remote": false,
    "published_at": "2026-11-30T17:05:17.073000+00:00",
    "url": "https://jobs.lever.co/kpler/60a4c47d-7ab0-4aa5-8fe3-62079ff24445",
-   "description_sha256": "9c18717f6a2833f9279517766802fa86859277093caafcb4b5e5a2539c288096"
+   "description_sha256": "4f9fed730ceb4590b5c440f030589f30f15382b125935801518ffde718dae1f9"
   },
   {
    "job_id": "616907ff-3ac5-47ef-a8de-077579a691ad",

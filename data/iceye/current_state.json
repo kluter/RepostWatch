@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-02T14:07:08+00:00",
- "job_count": 189,
+ "fetched_at": "2026-12-03T12:49:04+00:00",
+ "job_count": 193,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -141,6 +141,21 @@
    "description_sha256": "791699e1609e66500dc5fd6218ac7da6c00f235d524bd228570134e74e2314b8"
   },
   {
+   "job_id": "0eb95e83-1fa9-4055-bfc9-93a70d680c91",
+   "lineage_key": "production-team-lead@warsaw",
+   "title": "Production Team Lead",
+   "department": "Global Manufacturing Organization",
+   "team": "Production Poland",
+   "location": "Warsaw",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-03T12:30:55.978+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/0eb95e83-1fa9-4055-bfc9-93a70d680c91",
+   "description_sha256": "f9b25ae444017d4c57d348544ca6e8994c86c654dcf149ba460d3abe95964a45"
+  },
+  {
    "job_id": "0ec684ef-3442-4bd5-bc10-3d7e415c8a85",
    "lineage_key": "protective-services-lead@espoo",
    "title": "Protective Services Lead",
@@ -154,29 +169,6 @@
    "published_at": "2026-10-07T12:23:00.019+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/0ec684ef-3442-4bd5-bc10-3d7e415c8a85",
    "description_sha256": "9e4d614c196ff1cadc93e355d83ea703a6bc4b3b9ad125af4ccc6af184fda3d1"
-  },
-  {
-   "job_id": "1102b455-bc29-4db3-947e-81056a37b99c",
-   "lineage_key": "sales-engineer@espoo",
-   "title": "Sales Engineer",
-   "department": "Data",
-   "team": "Data Sales Engineering",
-   "location": "Espoo",
-   "secondary_locations": [
-    "Amsterdam",
-    "Lisbon",
-    "Valencia",
-    "Berlin",
-    "Athens",
-    "Munich",
-    "Warsaw"
-   ],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-10-27T14:29:01.217+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/1102b455-bc29-4db3-947e-81056a37b99c",
-   "description_sha256": "b2b651bdbdfbb7716c89be9d109e7a651935fed8095bcac4b776ee85495a8220"
   },
   {
    "job_id": "15151504-9995-4025-9d94-a31ef624a838",
@@ -890,6 +882,21 @@
    "description_sha256": "a08ca0a2389f3d077342508787c0bdfc1b0639b545849d477eb8ddd4a3d1b416"
   },
   {
+   "job_id": "4ad31f8f-f544-4883-99bb-ddbb35c12ab2",
+   "lineage_key": "security-engineer-hw@espoo",
+   "title": "Security Engineer - HW",
+   "department": "Security",
+   "team": "Security",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-03T11:47:12.532+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/4ad31f8f-f544-4883-99bb-ddbb35c12ab2",
+   "description_sha256": "60c720d86340ab8739f9abc9450e67bd7c1d60fd9ca9aaa9a719d23a0f3f9dc7"
+  },
+  {
    "job_id": "4b263ffa-135a-4855-b843-156cb8628683",
    "lineage_key": "mission-delivery-engineer-portugal@lisbon",
    "title": "Mission Delivery Engineer Portugal",
@@ -1525,7 +1532,7 @@
    "employment_type": "FullTime",
    "workplace_type": "OnSite",
    "is_remote": false,
-   "published_at": "2026-08-26T13:15:51.237+00:00",
+   "published_at": "2026-12-03T07:20:59.649+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/824f4858-2692-4b97-82bf-cbe2805dfbd6",
    "description_sha256": "d09aaed273b20f26ce8883896a92163bcdc5c0b199442825740caa3ff81d0505"
   },
@@ -1639,7 +1646,7 @@
    "lineage_key": "mission-delivery-engineer@warsaw",
    "title": "Mission Delivery Engineer",
    "department": "Missions",
-   "team": "Missions Delivery Engineering",
+   "team": "Missions Sales Engineering",
    "location": "Warsaw",
    "secondary_locations": [
     "Espoo"
@@ -1744,19 +1751,19 @@
    "description_sha256": "646b89dc6fd384cc067fb913b901468b0574962565b33cf5130179b452956404"
   },
   {
-   "job_id": "a3267648-4ec9-475c-9013-ab2313927047",
-   "lineage_key": "stock-and-logistics-specialist@valencia",
-   "title": "Stock and Logistics Specialist",
+   "job_id": "a060739a-5557-43a8-8e39-747763865e7d",
+   "lineage_key": "electrical-avionics-ait-engineer@warsaw",
+   "title": "Electrical & Avionics AIT Engineer",
    "department": "Global Manufacturing Organization",
-   "team": "Production Spain",
-   "location": "Valencia",
+   "team": "Production Poland",
+   "location": "Warsaw",
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "OnSite",
    "is_remote": false,
-   "published_at": "2026-11-09T14:11:08.125+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/a3267648-4ec9-475c-9013-ab2313927047",
-   "description_sha256": "ee4d2894460738421d2557f906515e3f3515184e330c774821ef0c736f474907"
+   "published_at": "2026-12-03T12:28:04.605+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/a060739a-5557-43a8-8e39-747763865e7d",
+   "description_sha256": "a454e9e1996b8f93355e090f8c80b1e363a365751fc72d2e1ab491a951ee2437"
   },
   {
    "job_id": "a6d0bba0-2219-4f01-8c79-f4d945de5af7",
@@ -1836,6 +1843,21 @@
    "description_sha256": "a28c8da20929b22534643d8ba6b6115050b8c6e87e46573fa718d8c4b4b6c720"
   },
   {
+   "job_id": "aa2dfe2f-a9aa-4f53-ac17-427b23dc5278",
+   "lineage_key": "hr-lead@amsterdam",
+   "title": "HR Lead",
+   "department": "Operations",
+   "team": "Operations",
+   "location": "Amsterdam",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-03T12:11:46.747+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/aa2dfe2f-a9aa-4f53-ac17-427b23dc5278",
+   "description_sha256": "5299c96e9d0cc8b4c8b9ab171a573041cd18f51ebc3d54ace57723cbe463551e"
+  },
+  {
    "job_id": "ab590e00-9074-4872-969e-36f2f5369f1a",
    "lineage_key": "senior-talent-attraction-partner@espoo",
    "title": "Senior Talent Attraction Partner",
@@ -1911,6 +1933,36 @@
    "published_at": "2026-10-05T07:27:00.472+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/b08a9033-4c52-43a1-bd6c-a8b728711e90",
    "description_sha256": "b0087f9959d6cdb6b7304f6ed34d85998a638a76a65645b3d0a7124d990a5b3a"
+  },
+  {
+   "job_id": "b2cdf1d7-086c-4ea6-a76c-388c871a6148",
+   "lineage_key": "security-officer-classified-information@berlin",
+   "title": "Security Officer - Classified Information",
+   "department": "Security",
+   "team": "Security",
+   "location": "Berlin",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-03T08:12:13.739+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/b2cdf1d7-086c-4ea6-a76c-388c871a6148",
+   "description_sha256": "74b1f8e03aa60188f7162ff50f6d9b78a6ba3e2defa3cce65321a206c1d62789"
+  },
+  {
+   "job_id": "b42d7e40-8956-4c73-b6eb-594f3de7ef74",
+   "lineage_key": "mechanical-thermal-ait-engineer@warsaw",
+   "title": "Mechanical & Thermal AIT Engineer",
+   "department": "Global Manufacturing Organization",
+   "team": "Production Poland",
+   "location": "Warsaw",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-03T12:23:53.381+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/b42d7e40-8956-4c73-b6eb-594f3de7ef74",
+   "description_sha256": "8034b61310f1db7420a82e0fab179fe2ad1a226df031073de2020de97bf9366c"
   },
   {
    "job_id": "b4432ff0-6b94-4630-a7f6-833415ae7d63",
@@ -2465,8 +2517,8 @@
   },
   {
    "job_id": "de2950d6-f413-4e74-a1dd-4ef3c62b74ab",
-   "lineage_key": "senior-backend-software-engineer@espoo",
-   "title": "Senior Backend Software Engineer",
+   "lineage_key": "senior-software-engineer@espoo",
+   "title": "Senior Software Engineer",
    "department": "Engineering",
    "team": "Engineering",
    "location": "Espoo",
@@ -2476,7 +2528,7 @@
    "is_remote": true,
    "published_at": "2026-11-20T09:45:17.604+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/de2950d6-f413-4e74-a1dd-4ef3c62b74ab",
-   "description_sha256": "9307762899ecafd4966f3602af5f917d147c528088473f60ee7be9e1188919c9"
+   "description_sha256": "6dc9c93da332076a6e018872e77403223e9b96301e31100c95cb51a6d399bef8"
   },
   {
    "job_id": "de5a67b2-af22-41a1-b615-32213e65160c",

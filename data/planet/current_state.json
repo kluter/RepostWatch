@@ -2,7 +2,7 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-02T08:11:53+00:00",
+ "fetched_at": "2026-12-03T12:49:04+00:00",
  "job_count": 116,
  "jobs": [
   {
@@ -528,21 +528,6 @@
    "is_remote": false,
    "published_at": "2026-09-25T13:10:50-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8204476",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8204493",
-   "lineage_key": "space-systems-engineer-space-operations@berlin-germany",
-   "title": "Space Systems Engineer, Space Operations",
-   "department": "Space Operations",
-   "team": "",
-   "location": "Berlin, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-17T06:35:06-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8204493",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1176,21 +1161,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8302899",
-   "lineage_key": "site-reliability-engineer@san-francisco-ca",
-   "title": "Site Reliability Engineer",
-   "department": "Image Processing",
-   "team": "",
-   "location": "San Francisco, CA",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-02T19:58:09-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8302899",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8306456",
    "lineage_key": "senior-technical-program-manager-solutions@berlin-germany",
    "title": "Senior Technical Program Manager, Solutions",
@@ -1596,6 +1566,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "8412691",
+   "lineage_key": "director-of-business-development-emea-defense-intelligence@germany-remote",
+   "title": "Director of Business Development, EMEA Defense & Intelligence",
+   "department": "Business Development",
+   "team": "",
+   "location": "Germany, Remote",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2026-12-02T12:08:56-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8412691",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "8414721",
    "lineage_key": "senior-product-manager-civil-government-solutions@berlin-germany",
    "title": "Senior Product Manager, Civil Government Solutions",
@@ -1611,18 +1596,18 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8429114",
-   "lineage_key": "senior-product-manager-civil-government-solutions@london-united-kingdom",
-   "title": "Senior Product Manager, Civil Government Solutions",
-   "department": "Emerging Solutions (CG&C)",
+   "job_id": "8429012",
+   "lineage_key": "director-of-business-development-emea-defense-intelligence@united-kindgdom-remote",
+   "title": "Director of Business Development, EMEA Defense & Intelligence",
+   "department": "Business Development",
    "team": "",
-   "location": "London, United Kingdom",
+   "location": "United Kindgdom, Remote",
    "secondary_locations": [],
    "employment_type": "",
    "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-01T07:34:26-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429114",
+   "is_remote": true,
+   "published_at": "2026-12-02T12:08:54-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429012",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1743,6 +1728,21 @@
    "is_remote": false,
    "published_at": "2026-12-01T13:03:08-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8433106",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8435794",
+   "lineage_key": "software-engineer-tasking@berlin-germany",
+   "title": "Software Engineer, Tasking",
+   "department": "Tasking (Mission Systems)",
+   "team": "",
+   "location": "Berlin, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-02T10:46:07-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8435794",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

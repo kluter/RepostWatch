@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-04T19:23:19+00:00",
- "job_count": 117,
+ "fetched_at": "2026-12-04T23:31:05+00:00",
+ "job_count": 114,
  "jobs": [
   {
    "job_id": "7377994",
@@ -456,21 +456,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8197384",
-   "lineage_key": "revenue-operations-manager@san-francisco-ca",
-   "title": "Revenue Operations Manager",
-   "department": "Global Revenue Operations",
-   "team": "",
-   "location": "San Francisco, CA",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-16T17:23:55-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8197384",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8197528",
    "lineage_key": "workplace-experience-coordinator@arlington-va",
    "title": "Workplace  Experience Coordinator",
@@ -711,21 +696,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8231902",
-   "lineage_key": "analyst-sales-strategy-gtm-planning@san-francisco-ca",
-   "title": "Analyst, Sales Strategy & GTM Planning",
-   "department": "Global Revenue Operations",
-   "team": "",
-   "location": "San Francisco, CA",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-02T15:46:12-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8231902",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8233192",
    "lineage_key": "software-engineer@haarlem-netherlands",
    "title": "Software Engineer",
@@ -783,21 +753,6 @@
    "is_remote": false,
    "published_at": "2026-10-08T11:56:43-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8240591",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8244395",
-   "lineage_key": "analyst-sales-strategy-gtm-planning@arlington-va",
-   "title": "Analyst, Sales Strategy & GTM Planning",
-   "department": "Global Revenue Operations",
-   "team": "",
-   "location": "Arlington, VA",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-02T15:46:14-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8244395",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

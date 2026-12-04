@@ -2,7 +2,7 @@
  "company": "helsing",
  "source": "greenhouse",
  "board": "helsing",
- "fetched_at": "2026-12-03T18:27:09+00:00",
+ "fetched_at": "2026-12-04T19:23:19+00:00",
  "job_count": 173,
  "jobs": [
   {
@@ -993,21 +993,6 @@
    "is_remote": false,
    "published_at": "2026-08-12T08:53:10-04:00",
    "url": "https://helsing.ai/jobs/4951517101?gh_jid=4951517101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4951753101",
-   "lineage_key": "closed-opportunity@berlin",
-   "title": "Closed Opportunity",
-   "department": "Market",
-   "team": "",
-   "location": "Berlin",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-02T07:50:05-04:00",
-   "url": "https://helsing.ai/jobs/4951753101?gh_jid=4951753101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -2598,6 +2583,21 @@
    "is_remote": false,
    "published_at": "2026-12-02T09:57:18-05:00",
    "url": "https://helsing.ai/jobs/5056912101?gh_jid=5056912101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5058121101",
+   "lineage_key": "security-coordination-corporate-security@munich",
+   "title": "Security Coordination - Corporate Security",
+   "department": "Corporate Security",
+   "team": "",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-04T06:41:56-05:00",
+   "url": "https://helsing.ai/jobs/5058121101?gh_jid=5058121101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

@@ -2,8 +2,8 @@
  "company": "isar",
  "source": "greenhouse",
  "board": "isaraerospace",
- "fetched_at": "2026-12-03T18:27:09+00:00",
- "job_count": 139,
+ "fetched_at": "2026-12-04T19:23:19+00:00",
+ "job_count": 141,
  "jobs": [
   {
    "job_id": "4206414101",
@@ -168,21 +168,6 @@
    "is_remote": false,
    "published_at": "2025-11-04T04:00:04-05:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4701668101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4713413101",
-   "lineage_key": "engine-assembly-technician-m-f-d@kiruna-norrbotten-sweden",
-   "title": "Engine Assembly Technician (m/f/d)",
-   "department": "Spectrum AIT",
-   "team": "",
-   "location": "Kiruna, Norrbotten, Sweden",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-05-05T12:26:39-04:00",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4713413101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1941,9 +1926,24 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "5035043101",
+   "lineage_key": "ait-engineer@parsdorf-bavaria-germany",
+   "title": "AIT Engineer",
+   "department": "Spectrum AIT",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-02T01:52:34-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5035043101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "5036028101",
-   "lineage_key": "director-spectrum-value-stream-m-f-d@parsdorf-bavaria-germany",
-   "title": "Director Spectrum Value Stream (m/f/d)",
+   "lineage_key": "production-system-leader-m-f-d@parsdorf-bavaria-germany",
+   "title": "Production System Leader(m/f/d)",
    "department": "Production, Operations & Quality",
    "team": "",
    "location": "Parsdorf, Bavaria, Germany",
@@ -2088,6 +2088,36 @@
    "is_remote": false,
    "published_at": "2026-11-25T11:40:42-05:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5048699101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5058738101",
+   "lineage_key": "director-spectrum-value-stream-m-f-d@parsdorf-bavaria-germany",
+   "title": "Director Spectrum Value Stream (m/f/d)",
+   "department": "Production, Operations & Quality",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-04T01:50:43-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5058738101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5058839101",
+   "lineage_key": "spectrum-value-stream-leader-m-f-d@parsdorf-bavaria-germany",
+   "title": "Spectrum Value Stream Leader (m/f/d)",
+   "department": "Production, Operations & Quality",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-04T04:34:19-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5058839101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

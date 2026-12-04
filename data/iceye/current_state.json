@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-03T18:27:09+00:00",
- "job_count": 191,
+ "fetched_at": "2026-12-04T19:23:19+00:00",
+ "job_count": 197,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -79,6 +79,21 @@
    "published_at": "2026-11-23T15:57:21.133+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/09ff648d-b16a-46f4-8258-052fea06502f",
    "description_sha256": "75adcc1aa3cc2072665306f8e3f842f5917524b9eb56cfa2782a815634368be8"
+  },
+  {
+   "job_id": "0a262d9e-0837-45d1-93a6-50329b964935",
+   "lineage_key": "qa-engineer-sovereign-ground-systems@espoo",
+   "title": "QA Engineer - Sovereign Ground Systems",
+   "department": "Missions",
+   "team": "Missions",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-04T08:42:03.155+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/0a262d9e-0837-45d1-93a6-50329b964935",
+   "description_sha256": "94def728e574e53d58c01234dff4bde7b8d07f5f3b747c87e2ee333ce8c7d434"
   },
   {
    "job_id": "0b21baf2-aca9-49d5-8a8e-d49803845f14",
@@ -259,6 +274,21 @@
    "published_at": "2026-11-19T11:19:26.661+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/1ad8ffe4-7981-43a6-8395-fd5a8040937f",
    "description_sha256": "d6e8d217fd62accb3d99435b185c0e58df052e03fcc1857e757f2686955dd5e2"
+  },
+  {
+   "job_id": "1b8939d2-4db1-46b8-97ed-a5cc248ad67c",
+   "lineage_key": "in-house-ip-counsel@espoo",
+   "title": "In-House IP Counsel",
+   "department": "Legal",
+   "team": "Legal Services",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-04T16:05:17.119+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/1b8939d2-4db1-46b8-97ed-a5cc248ad67c",
+   "description_sha256": "2e0d5975c5eb7d0630671585d25cf2f6e188f2f002107bc6fa6e9266ed637b69"
   },
   {
    "job_id": "1bf1edd5-1fc2-4e9b-a6d6-f0b34bda1fcc",
@@ -897,21 +927,6 @@
    "description_sha256": "8d4a3f3438f61178c48c2d9cf800b9d3febb001a00874316ba2aaaea606476ee"
   },
   {
-   "job_id": "4b263ffa-135a-4855-b843-156cb8628683",
-   "lineage_key": "mission-delivery-engineer-portugal@lisbon",
-   "title": "Mission Delivery Engineer Portugal",
-   "department": "Missions",
-   "team": "Missions Delivery Engineering",
-   "location": "Lisbon",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-09-14T15:09:28.217+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/4b263ffa-135a-4855-b843-156cb8628683",
-   "description_sha256": "98c5b0b4566d00f2c885c49b7cdecf2642f17dd624f4cab5cd3aebcbc94b074b"
-  },
-  {
    "job_id": "4c630f65-1093-4a4a-a106-41cb47de7fa2",
    "lineage_key": "sales-engineer-missions-business@espoo",
    "title": "Sales Engineer, Missions Business",
@@ -942,6 +957,21 @@
    "published_at": "2026-11-13T10:07:20.456+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/4d7e8a9b-a659-409b-83fb-07e4b10313f0",
    "description_sha256": "8fc17f9adb47fe30f23680e6ad586e8c8edde86e901c2876b348808c321dc0b9"
+  },
+  {
+   "job_id": "50d0ed68-2815-4099-b321-3b02174b9dad",
+   "lineage_key": "indirect-sourcing-specialist@valencia",
+   "title": "Indirect Sourcing Specialist",
+   "department": "Operations",
+   "team": "Operations",
+   "location": "Valencia",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-04T12:05:07.139+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/50d0ed68-2815-4099-b321-3b02174b9dad",
+   "description_sha256": "c098bd207c772b68ba3d7dc34035f4126a84556a32e486c02a1f151d7cc2d31c"
   },
   {
    "job_id": "511f26c8-63cf-4689-9d8c-3abc7c0410e6",
@@ -1092,6 +1122,23 @@
    "published_at": "2026-11-04T14:45:39.206+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/655f4071-2346-4b8d-bcc2-49fe3712a380",
    "description_sha256": "8ebdf40df0ffeb3cc15d9012670cf81b56f3875d440337bc23a63f7401bbf9d0"
+  },
+  {
+   "job_id": "65672a82-d0bd-4f86-99d6-5d35432453fd",
+   "lineage_key": "senior-cloud-network-engineer@espoo",
+   "title": "Senior Cloud Network Engineer",
+   "department": "Engineering",
+   "team": "Product Networking",
+   "location": "Espoo",
+   "secondary_locations": [
+    "Berlin"
+   ],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-03T20:16:41.757+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/65672a82-d0bd-4f86-99d6-5d35432453fd",
+   "description_sha256": "bac4f6de43a75974fdbbf2716fcbfc81d3f5ec7684572b42bb6411494c1e4bec"
   },
   {
    "job_id": "670ef77a-137f-49a5-895b-8ff1dfafcc59",
@@ -1388,8 +1435,8 @@
   },
   {
    "job_id": "77a37ccc-5fc4-4978-9882-e40436959d16",
-   "lineage_key": "optical-engineer-test-metrology@warsaw",
-   "title": "Optical Engineer (Test/Metrology)",
+   "lineage_key": "optical-test-engineer@warsaw",
+   "title": "Optical Test Engineer",
    "department": "Engineering",
    "team": "Optical System",
    "location": "Warsaw",
@@ -1399,7 +1446,22 @@
    "is_remote": true,
    "published_at": "2026-11-12T17:05:58.105+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/77a37ccc-5fc4-4978-9882-e40436959d16",
-   "description_sha256": "7ef0c64b1a00d49c6405d1de5c0169ca14d9c458599aee2e462fb807266c9433"
+   "description_sha256": "d24171bc10ad6e4dd870db1023105ba91b66afb96a15ba9d01328c9792f8c1cb"
+  },
+  {
+   "job_id": "7a3f2f78-0cff-4956-9e83-21786d69a8dd",
+   "lineage_key": "ip-specialist-technical@espoo",
+   "title": "IP Specialist (Technical)",
+   "department": "Legal",
+   "team": "Legal Services",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-04T16:05:28.513+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/7a3f2f78-0cff-4956-9e83-21786d69a8dd",
+   "description_sha256": "c48f18c36104856717f9e984e2097418ead7387772b2118b71f739ebdbbac681"
   },
   {
    "job_id": "7aa39b54-aa85-477f-962d-ce5925e554b4",
@@ -1610,6 +1672,21 @@
    "published_at": "2026-11-12T12:39:29.540+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/8d27f213-6661-450f-a7be-7d5d461c7a59",
    "description_sha256": "c4533d79fbe135dd3d9c0b58e2c274a67f70adecd4089612e01995fa5dd3f771"
+  },
+  {
+   "job_id": "8d4214f4-ee4a-4c8b-921d-ff08c00a4ffa",
+   "lineage_key": "senior-qa-engineer-sovereign-ground-systems@espoo",
+   "title": "Senior QA Engineer - Sovereign Ground Systems",
+   "department": "Missions",
+   "team": "Missions",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-04T08:41:49.301+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/8d4214f4-ee4a-4c8b-921d-ff08c00a4ffa",
+   "description_sha256": "79130bb2b096112d3b540eefbb75b325282aa0695d1edd0b6e12cc846b527006"
   },
   {
    "job_id": "9109656d-4637-4fac-9192-8b61b4b9b568",
@@ -2026,8 +2103,8 @@
   },
   {
    "job_id": "bcde4efc-5cf7-4bd4-abea-95e3c061f4ff",
-   "lineage_key": "harness-engineer@warsaw",
-   "title": "Harness Engineer",
+   "lineage_key": "harness-design-engineer@warsaw",
+   "title": "Harness Design Engineer",
    "department": "Engineering",
    "team": "Optical System",
    "location": "Warsaw",
@@ -2037,7 +2114,7 @@
    "is_remote": false,
    "published_at": "2026-10-21T16:02:39.828+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/bcde4efc-5cf7-4bd4-abea-95e3c061f4ff",
-   "description_sha256": "a5ca1e444980cec2d9c42f9ea551799454802092a3e15e0bc9aa10ad0bfd1bfd"
+   "description_sha256": "fb1edbf7d2070e611647be9954134e5ba8a47cf644777d695e7df349228463f0"
   },
   {
    "job_id": "bd3c5426-8a06-409b-b7f6-975112bbd958",
@@ -2424,6 +2501,21 @@
    "description_sha256": "06662ba8a9fb956ea3df108242d4502a1a7ddf8839a83b52d2d18ebac80ab8ab"
   },
   {
+   "job_id": "d70b37ae-2d50-429d-97d5-6e791659da90",
+   "lineage_key": "vp-operations@munich",
+   "title": "VP Operations",
+   "department": "Missions",
+   "team": "Local Subsidiary, Germany",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Remote",
+   "is_remote": true,
+   "published_at": "2026-12-04T09:52:30.518+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/d70b37ae-2d50-429d-97d5-6e791659da90",
+   "description_sha256": "3e7ed1b94dee637b43150b6c688589a26638398358de652ba8ed977621b9e6ee"
+  },
+  {
    "job_id": "d99923a8-6a54-4968-9468-74dd064b953c",
    "lineage_key": "data-sales-director-japan@tokyo",
    "title": "Data Sales Director (Japan)",
@@ -2445,9 +2537,7 @@
    "department": "Missions",
    "team": "Delivery & Support",
    "location": "Espoo",
-   "secondary_locations": [
-    "Warsaw"
-   ],
+   "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
    "is_remote": true,

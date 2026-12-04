@@ -2,7 +2,7 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-03T18:27:09+00:00",
+ "fetched_at": "2026-12-04T19:23:19+00:00",
  "job_count": 117,
  "jobs": [
   {
@@ -153,21 +153,6 @@
    "is_remote": false,
    "published_at": "2026-04-08T10:59:13-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/7774850",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "7907733",
-   "lineage_key": "electrical-engineer@san-francisco-ca",
-   "title": "Electrical Engineer",
-   "department": "RF, Comms & Electrical Engineering",
-   "team": "",
-   "location": "San Francisco, CA",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-05-13T14:54:19-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/7907733",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -588,21 +573,6 @@
    "is_remote": false,
    "published_at": "2026-10-01T11:16:40-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8221584",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8221607",
-   "lineage_key": "senior-engineering-program-manager@berlin-germany",
-   "title": "Senior Engineering Program Manager",
-   "department": "Engineering Program Management",
-   "team": "",
-   "location": "Berlin, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-23T03:56:29-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8221607",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1147,8 +1117,8 @@
   },
   {
    "job_id": "8302862",
-   "lineage_key": "it-audit-analyst@san-francisco-ca",
-   "title": "IT Audit Analyst",
+   "lineage_key": "senior-it-audit-analyst@san-francisco-ca",
+   "title": "Senior IT Audit Analyst",
    "department": "Accounting",
    "team": "",
    "location": "San Francisco, CA",
@@ -1218,21 +1188,6 @@
    "is_remote": false,
    "published_at": "2026-10-28T14:33:20-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8319000",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8319004",
-   "lineage_key": "director-global-commercial-sales-agriculture@united-states-remote",
-   "title": "Director, Global Commercial Sales (Agriculture)",
-   "department": "Sales Manager",
-   "team": "",
-   "location": "United States, Remote",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-11-09T15:41:37-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8319004",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1581,6 +1536,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "8412689",
+   "lineage_key": "deal-desk-manager-emea@london-united-kingdom",
+   "title": "Deal Desk Manager, EMEA",
+   "department": "Global Revenue Operations",
+   "team": "",
+   "location": "London, United Kingdom",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-02T03:48:13-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8412689",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "8412691",
    "lineage_key": "director-of-business-development-emea-defense-intelligence@germany-remote",
    "title": "Director of Business Development, EMEA Defense & Intelligence",
@@ -1608,6 +1578,21 @@
    "is_remote": false,
    "published_at": "2026-12-01T07:34:24-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8414721",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8414742",
+   "lineage_key": "software-engineer-missions-software@united-states-remote",
+   "title": "Software Engineer, Missions Software",
+   "department": "Missions Software",
+   "team": "",
+   "location": "United States, Remote",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2026-12-03T17:46:11-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8414742",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1668,6 +1653,21 @@
    "is_remote": false,
    "published_at": "2026-12-01T07:34:32-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429119",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8429373",
+   "lineage_key": "software-engineer-missions-software@canada-remote",
+   "title": "Software Engineer, Missions Software",
+   "department": "Missions Software",
+   "team": "",
+   "location": "Canada, Remote",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2026-12-03T17:46:14-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429373",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

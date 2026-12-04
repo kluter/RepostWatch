@@ -2,8 +2,8 @@
  "company": "liveeo",
  "source": "personio",
  "board": "liveeo-gmbh",
- "fetched_at": "2026-12-03T12:49:04+00:00",
- "job_count": 21,
+ "fetched_at": "2026-12-04T19:23:19+00:00",
+ "job_count": 22,
  "jobs": [
   {
    "job_id": "2006503",
@@ -108,21 +108,6 @@
    "is_remote": true,
    "published_at": "2026-08-14T15:11:56+00:00",
    "url": "https://liveeo-gmbh.jobs.personio.de/job/2755545",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "2786951",
-   "lineage_key": "senior-product-manager-isr-defence-intelligence-f-m-x@berlin",
-   "title": "Senior Product Manager (ISR) Defence & Intelligence (f/m/x)",
-   "department": "Governmental Solutions",
-   "team": "",
-   "location": "Berlin",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-08T16:43:20+00:00",
-   "url": "https://liveeo-gmbh.jobs.personio.de/job/2786951",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -318,6 +303,36 @@
    "is_remote": false,
    "published_at": "2026-11-26T12:33:03+00:00",
    "url": "https://liveeo-gmbh.jobs.personio.de/job/2907924",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "2921469",
+   "lineage_key": "engineering-manager-for-government-solutions-f-m-x@berlin",
+   "title": "Engineering Manager for Government Solutions (f/m/x)",
+   "department": "Governmental Solutions",
+   "team": "",
+   "location": "Berlin",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-04T10:45:54+00:00",
+   "url": "https://liveeo-gmbh.jobs.personio.de/job/2921469",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "2922586",
+   "lineage_key": "senior-full-stack-engineer-with-german-f-m-x-government-solutions@berlin",
+   "title": "Senior Full Stack Engineer with German (f/m/x) - Government Solutions",
+   "department": "Governmental Solutions",
+   "team": "",
+   "location": "Berlin",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-04T15:39:12+00:00",
+   "url": "https://liveeo-gmbh.jobs.personio.de/job/2922586",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

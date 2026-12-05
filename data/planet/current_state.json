@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-04T23:31:05+00:00",
- "job_count": 114,
+ "fetched_at": "2026-12-05T18:53:42+00:00",
+ "job_count": 111,
  "jobs": [
   {
    "job_id": "7377994",
@@ -66,21 +66,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "7555019",
-   "lineage_key": "software-engineer-platform-operations@united-states-remote",
-   "title": "Software Engineer, Platform Operations",
-   "department": "Infrastructure and Operations",
-   "team": "",
-   "location": "United States, Remote",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-02-10T12:47:19-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/7555019",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "7564777",
    "lineage_key": "account-executive-defence-intelligence@japan-remote",
    "title": "Account Executive, Defence & Intelligence",
@@ -93,21 +78,6 @@
    "is_remote": true,
    "published_at": "2026-02-17T11:14:02-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/7564777",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "7593419",
-   "lineage_key": "software-engineer-platform-operations@canada-remote",
-   "title": "Software Engineer, Platform Operations",
-   "department": "Infrastructure and Operations",
-   "team": "",
-   "location": "Canada, Remote",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-02-10T12:47:16-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/7593419",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1218,21 +1188,6 @@
    "is_remote": false,
    "published_at": "2026-11-06T19:06:39-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8334402",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8337787",
-   "lineage_key": "staff-software-engineer-cloud-systems@united-states-remote",
-   "title": "Staff Software Engineer, Cloud Systems",
-   "department": "Infrastructure and Operations",
-   "team": "",
-   "location": "United States, Remote",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-11-30T19:52:14-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8337787",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

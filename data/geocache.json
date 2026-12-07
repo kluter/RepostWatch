@@ -723,6 +723,12 @@
    "lon": -1.2578499,
    "label": "Oxford"
   },
-  "united kindgdom, remote": null
+  "united kindgdom, remote": null,
+  "italy, remote": {
+   "lat": 42.6384261,
+   "lon": 12.674297,
+   "label": "Italy",
+   "remote": true
+  }
  }
 }

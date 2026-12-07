@@ -2,8 +2,8 @@
  "company": "opencosmos",
  "source": "teamtailor",
  "board": "careers.open-cosmos.com",
- "fetched_at": "2026-12-06T22:56:17+00:00",
- "job_count": 57,
+ "fetched_at": "2026-12-07T23:59:03+00:00",
+ "job_count": 43,
  "jobs": [
   {
    "job_id": "000079db-b149-42e6-82cb-a457d52a9373",
@@ -34,21 +34,6 @@
    "published_at": "2026-10-14T13:37:19+01:00",
    "url": "https://careers.open-cosmos.com/jobs/8546057-mission-manager-portugal",
    "description_sha256": "b575bc1fd815deec053f4644eeb8f9ed7af7ab64cd9db0831e54bf5fffbee73a"
-  },
-  {
-   "job_id": "0aea72fb-e5b8-4275-8cf5-b3017ba6187b",
-   "lineage_key": "business-development-opportunities@athens-greece",
-   "title": "Business Development Opportunities",
-   "department": "BUSINESS DEVELOPMENT",
-   "team": "",
-   "location": "Athens, Greece",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2025-09-11T10:20:12+01:00",
-   "url": "https://careers.open-cosmos.com/jobs/6438920-business-development-opportunities",
-   "description_sha256": "4eb5f06108899991c48e70db7464fc4403e526bc5d1a581ab4ec71164a383b56"
   },
   {
    "job_id": "133cc451-e336-47f7-9aae-7c455e414442",
@@ -156,21 +141,6 @@
    "description_sha256": "96545fff35bd48ccc281f4017719b72d96c9104eeb2c29edef9ba5e746f1f9ac"
   },
   {
-   "job_id": "2868ee28-1d4b-47d1-aafb-4756ea88e095",
-   "lineage_key": "people-operations-support-data-input-3-month-fixed-term-contract@harwell-uk",
-   "title": "People Operations Support – Data Input (3-month fixed-term contract)",
-   "department": "PEOPLE",
-   "team": "",
-   "location": "Harwell, UK",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-11-15T20:37:17+00:00",
-   "url": "https://careers.open-cosmos.com/jobs/8744471-people-operations-support-data-input-3-month-fixed-term-contract",
-   "description_sha256": "9aa493ff16657aa3c9b98329bcd231162f103d81c8b089f05c6cdbfe9f66be8c"
-  },
-  {
    "job_id": "2a2354c1-9ce0-4050-868f-aabe7270e5ff",
    "lineage_key": "systems-engineer@barcelona-spain",
    "title": "Systems Engineer",
@@ -201,21 +171,6 @@
    "description_sha256": "65bc6cdab2280ac42334e91a0a1b7a5fd8196c9b204aba8dad41362b1a74bf8c"
   },
   {
-   "job_id": "2d8acaa3-2545-4864-bb43-a66d46e6afce",
-   "lineage_key": "business-development-professionals-all-levels@athens-greece",
-   "title": "Business Development Professionals (All Levels)",
-   "department": "BUSINESS DEVELOPMENT",
-   "team": "",
-   "location": "Athens, Greece",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2025-05-12T11:50:25+01:00",
-   "url": "https://careers.open-cosmos.com/jobs/5917898-business-development-professionals-all-levels",
-   "description_sha256": "bfa37ccae66ee6f6021c471f2a506be2f19e8fed0c19d6f1416d734d7a7e7990"
-  },
-  {
    "job_id": "365a70d4-f2e3-424c-ab30-9f47334b16b2",
    "lineage_key": "senior-systems-engineer@athens-greece",
    "title": "Senior Systems Engineer",
@@ -229,36 +184,6 @@
    "published_at": "2026-05-06T16:58:10+01:00",
    "url": "https://careers.open-cosmos.com/jobs/7693956-senior-systems-engineer",
    "description_sha256": "20cc35d7d1ebc6ed122573fcce576e4da0730239bf6ac1a934c62c0b69da0512"
-  },
-  {
-   "job_id": "4051818d-65cc-432a-b40d-7c52d333db09",
-   "lineage_key": "satcom-scrum-master@harwell-uk",
-   "title": "Satcom Scrum Master",
-   "department": "SATCOM (Broadband and Narrowband)",
-   "team": "",
-   "location": "Harwell, UK",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-11-11T07:51:04+00:00",
-   "url": "https://careers.open-cosmos.com/jobs/8702853-satcom-scrum-master",
-   "description_sha256": "6a1ac65a64bf96805b256d2e85b380d9045f92c29f0210d66c68f8f00184771e"
-  },
-  {
-   "job_id": "4a6848fd-9f8e-4fa7-920d-bc8e92cef003",
-   "lineage_key": "ait-technician@athens-greece",
-   "title": "AIT Technician",
-   "department": "ASSEMBLY, INTEGRATION & TEST",
-   "team": "",
-   "location": "Athens, Greece",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-05-22T10:18:24+01:00",
-   "url": "https://careers.open-cosmos.com/jobs/7780441-ait-technician",
-   "description_sha256": "d5b1ed9aa78d861d84d79c1186b8c96d091bfefb502303a022c74ea5369a3b61"
   },
   {
    "job_id": "522f519e-c739-4eb2-bb92-b8f797184bbc",
@@ -291,36 +216,6 @@
    "description_sha256": "d698aa4679dde085da9ba66b5f6d21f64f2ed8d134e52d92a002cb325a167cbf"
   },
   {
-   "job_id": "5f4038e2-d87b-4660-aab2-514cd41f7906",
-   "lineage_key": "thermal-systems-engineer@harwell-uk",
-   "title": "Thermal Systems Engineer",
-   "department": "SYSTEMS",
-   "team": "",
-   "location": "Harwell, UK",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-04-28T10:36:01+01:00",
-   "url": "https://careers.open-cosmos.com/jobs/7648623-thermal-systems-engineer",
-   "description_sha256": "6a2748644a3f505c0a316f83fb7c34a1e675ce74a7554c81cfea04b74e9c0b0b"
-  },
-  {
-   "job_id": "5f76707b-5734-4206-a109-311e602617ae",
-   "lineage_key": "vp-sales-data@harwell-uk",
-   "title": "VP Sales, Data",
-   "department": "DATA",
-   "team": "",
-   "location": "Harwell, UK",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-11-16T21:54:05+00:00",
-   "url": "https://careers.open-cosmos.com/jobs/8751196-vp-sales-data",
-   "description_sha256": "8614e3bff3813d13e30b0eccee4a7433ebcd2bfbbc368217d9851ac3a19b5727"
-  },
-  {
    "job_id": "670e9b42-155a-4fbc-b674-b94167ef8779",
    "lineage_key": "senior-mission-concept-engineer@athens-greece",
    "title": "Senior Mission Concept Engineer",
@@ -351,21 +246,6 @@
    "description_sha256": "c25e2b9cccc1863015f08e6e6b8b7772b864a1681490d05d8e2fb0a8ee28e217"
   },
   {
-   "job_id": "7507bf63-9d84-4368-945f-8a780da99d12",
-   "lineage_key": "1st-line-it-support-engineer@barcelona-spain",
-   "title": "1st Line IT Support Engineer",
-   "department": "IT",
-   "team": "",
-   "location": "Barcelona, Spain",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-10-28T16:32:12+00:00",
-   "url": "https://careers.open-cosmos.com/jobs/8632549-1st-line-it-support-engineer",
-   "description_sha256": "d3cd238d415238ce5cba9d7e538f976e5b130528379961f25a88327174720ed5"
-  },
-  {
    "job_id": "80316657-47c0-405e-84e6-cdb19c50cd0b",
    "lineage_key": "business-development-manager-iot@harwell-uk",
    "title": "Business Development Manager, IoT",
@@ -379,21 +259,6 @@
    "published_at": "2026-11-15T22:30:12+00:00",
    "url": "https://careers.open-cosmos.com/jobs/8744494-business-development-manager-iot",
    "description_sha256": "0dac0fb2ff0eea35577c13d3d862c9da4bcb214fcbfcdafb705f8405e5bd4443"
-  },
-  {
-   "job_id": "88c9f24e-ce2a-408b-bb70-fd24b9a43b95",
-   "lineage_key": "senior-mission-concept-engineer@barcelona-spain",
-   "title": "Senior Mission Concept Engineer",
-   "department": "GROWTH",
-   "team": "",
-   "location": "Barcelona, Spain",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2025-10-15T09:43:04+01:00",
-   "url": "https://careers.open-cosmos.com/jobs/6614129-senior-mission-concept-engineer",
-   "description_sha256": "215004d1a2e3739cb70f7f846935fd2370eafc4afee9c8281436b56f83d068b9"
   },
   {
    "job_id": "8a0b258a-e1c3-41fd-993f-b4052003504d",
@@ -484,21 +349,6 @@
    "published_at": "2026-10-28T16:55:00+00:00",
    "url": "https://careers.open-cosmos.com/jobs/8632648-procurement-specialist-entry-level",
    "description_sha256": "c4487b0cabe9963c46b9d1edfdade9a0aca7d426ebe3e84caadb06ac9f328889"
-  },
-  {
-   "job_id": "a81d858f-b02d-49a3-b1bf-a39931fde099",
-   "lineage_key": "junior-electronics-engineer-6-month-ftc@harwell-uk",
-   "title": "Junior Electronics Engineer (6 month FTC)",
-   "department": "ELECTRONICS",
-   "team": "",
-   "location": "Harwell, UK",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-11-16T01:55:34+00:00",
-   "url": "https://careers.open-cosmos.com/jobs/8744558-junior-electronics-engineer-6-month-ftc",
-   "description_sha256": "efc0904dea6978803157da754912a5b6d67a0570d2d8597c440ba9b4b7351b8d"
   },
   {
    "job_id": "a82675ca-f8f5-4ed1-876f-7ce3d96837f0",
@@ -636,21 +486,6 @@
    "description_sha256": "afefc0745c914fcaaf10d318469de5ceaadc9b650fa5ae2b32e4f8627099fe49"
   },
   {
-   "job_id": "c4b43ff8-d510-4903-b679-48792093591e",
-   "lineage_key": "applied-ai-engineer-space-eo-data@harwell-uk",
-   "title": "Applied AI Engineer: Space & EO (Data)",
-   "department": "DATA",
-   "team": "",
-   "location": "Harwell, UK",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-05-12T08:13:55+01:00",
-   "url": "https://careers.open-cosmos.com/jobs/7721055-applied-ai-engineer-space-eo-data",
-   "description_sha256": "0afda3d61347c6fd2e97a31dbead4ddf1d9aa446af18ebdbbd2bb13d5d3012d9"
-  },
-  {
    "job_id": "c79525a4-2838-418c-975d-378a230c3b96",
    "lineage_key": "head-of-product-satellite-imagery@harwell-uk",
    "title": "Head of Product, Satellite Imagery",
@@ -696,36 +531,6 @@
    "description_sha256": "7798e408d0f65941f3e4e357bf56337814758b0be6a515d0e20afea766da3d6b"
   },
   {
-   "job_id": "d15351b6-0895-4966-bdc0-1447ef782823",
-   "lineage_key": "software-engineer-on-board-processing@harwell-uk",
-   "title": "Software Engineer - On Board Processing",
-   "department": "DATA",
-   "team": "",
-   "location": "Harwell, UK",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-07-01T10:01:49+01:00",
-   "url": "https://careers.open-cosmos.com/jobs/7999895-software-engineer-on-board-processing",
-   "description_sha256": "590688b37c35df9185010972f36e091d0ffd748feb7f51c27e492e1336374fb1"
-  },
-  {
-   "job_id": "d5342aa0-dc34-4da2-a210-74564be6c143",
-   "lineage_key": "senior-mission-manager@harwell-uk",
-   "title": "Senior Mission Manager",
-   "department": "MISSION MANAGEMENT",
-   "team": "",
-   "location": "Harwell, UK",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-04-28T11:04:50+01:00",
-   "url": "https://careers.open-cosmos.com/jobs/7648929-senior-mission-manager",
-   "description_sha256": "ade48d7b0904b9979d1fa5a4ef09efc055f1e3c19e011d84b3dee69348e817c5"
-  },
-  {
    "job_id": "da2d004a-a096-4e2d-a611-32522c3cf589",
    "lineage_key": "quality-product-assurance-manager@barcelona-spain",
    "title": "Quality & Product Assurance Manager",
@@ -739,21 +544,6 @@
    "published_at": "2026-06-05T14:22:30+01:00",
    "url": "https://careers.open-cosmos.com/jobs/7860472-quality-product-assurance-manager",
    "description_sha256": "25915b90bcc247038911db9eb6943d4c7175d7826ff07de26ed6284b03fca56d"
-  },
-  {
-   "job_id": "dc0a7204-f24f-4945-b3df-27cea32bdb0b",
-   "lineage_key": "site-reliability-engineer-datacosmos@harwell-uk",
-   "title": "Site Reliability Engineer (DataCosmos)",
-   "department": "DATA",
-   "team": "",
-   "location": "Harwell, UK",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-04-28T09:07:34+01:00",
-   "url": "https://careers.open-cosmos.com/jobs/7647342-site-reliability-engineer-datacosmos",
-   "description_sha256": "d0737b646df47917f5252fdc4e007c701b802d31126491534a8cdaeaa5c3b495"
   },
   {
    "job_id": "df2e94f1-ae44-4a1b-876e-1417d5975133",

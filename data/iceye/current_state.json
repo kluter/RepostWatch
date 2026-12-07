@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-04T19:23:19+00:00",
- "job_count": 197,
+ "fetched_at": "2026-12-07T23:59:03+00:00",
+ "job_count": 194,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -807,6 +807,21 @@
    "description_sha256": "e1c33af1af150f7d841086840e6327eefbd81a7407f03069b9692f971cb8ec09"
   },
   {
+   "job_id": "44f6dbe9-e401-4e56-b419-c40726855da0",
+   "lineage_key": "rf-test-engineer@espoo",
+   "title": "RF Test Engineer",
+   "department": "Engineering",
+   "team": "Spacecraft Hardware",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-07T07:51:17.523+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/44f6dbe9-e401-4e56-b419-c40726855da0",
+   "description_sha256": "f7851ff3123280bdf98122b6786fed6692a274c0cedc61dd8e886d3fe848e8d5"
+  },
+  {
    "job_id": "4684576e-929f-4a2d-a39d-bbf90c9f399d",
    "lineage_key": "rf-ait-engineer@tokyo",
    "title": "RF AIT Engineer",
@@ -835,21 +850,6 @@
    "published_at": "2026-11-10T09:46:52.642+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/46e20f89-4110-4db0-839f-4b5994b0e14f",
    "description_sha256": "accc3162246b7426fb7f63d6bcfde3c76edcb87dbaf88338174eee0e93937bfe"
-  },
-  {
-   "job_id": "46ea76b4-d6d3-4609-a311-0a39781403ed",
-   "lineage_key": "t-e-specialist-travel-and-expense@espoo",
-   "title": "T&E Specialist (Travel and Expense)",
-   "department": "Finance",
-   "team": "Finance",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-11-24T12:12:09.126+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/46ea76b4-d6d3-4609-a311-0a39781403ed",
-   "description_sha256": "d1b9176987395d758300fb345ab5c4741143b2fbabb4b2505c7bf014a73dc605"
   },
   {
    "job_id": "471cf438-9c29-4167-9c18-be4cc5f4e115",
@@ -1461,7 +1461,7 @@
    "is_remote": true,
    "published_at": "2026-12-04T16:05:28.513+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/7a3f2f78-0cff-4956-9e83-21786d69a8dd",
-   "description_sha256": "c48f18c36104856717f9e984e2097418ead7387772b2118b71f739ebdbbac681"
+   "description_sha256": "586434d66526c06f3b92811755b26d87362d3e3d04f00fdba6b54d2433dbb25a"
   },
   {
    "job_id": "7aa39b54-aa85-477f-962d-ce5925e554b4",
@@ -2272,21 +2272,6 @@
    "description_sha256": "1f7bdce3c58ef96063992a58c13ad451e52d900533d246447b998b0794d98af7"
   },
   {
-   "job_id": "caf057f2-a523-4e6c-8afd-90bef41f1222",
-   "lineage_key": "procurement-operations-and-master-data-specialist@warsaw",
-   "title": "Procurement Operations and Master Data Specialist",
-   "department": "Finance",
-   "team": "Finance",
-   "location": "Warsaw",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-11-24T12:11:01.926+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/caf057f2-a523-4e6c-8afd-90bef41f1222",
-   "description_sha256": "da44c593003ab8a2d18ebdac84dbf5cfb6f76c80d8a8ddc97a9ec21ca9693f8b"
-  },
-  {
    "job_id": "cb818b4c-b021-421a-8464-e4d60b41d62e",
    "lineage_key": "talent-attraction-coordinator@espoo",
    "title": "Talent Attraction Coordinator",
@@ -2424,21 +2409,6 @@
    "published_at": "2026-04-08T07:32:56.461+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/cf6ba0e9-a750-4ee7-9b0a-8cb519cb7c39",
    "description_sha256": "1e1fa20838aaa659f467658b0e57f1c27abb133e0dcc0751f8957a13dcc40a72"
-  },
-  {
-   "job_id": "cf9eb570-9cd8-492a-adad-51fe246801e9",
-   "lineage_key": "customer-success-operations-specialist@espoo",
-   "title": "Customer Success Operations Specialist",
-   "department": "Missions",
-   "team": "Missions Customer Success",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-10-30T11:28:42.739+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/cf9eb570-9cd8-492a-adad-51fe246801e9",
-   "description_sha256": "cde293a00ce622546a09d53fb5f0241e74ca3da7ca15a2b0624eaecfd2a097ee"
   },
   {
    "job_id": "cfc19497-d4ed-465d-9b7d-e2ed114c4ba4",
@@ -2621,19 +2591,19 @@
    "description_sha256": "abb1d4bc8cc659abc048ba8b1080d9858f3ec4cb710b47e6c00f136130e07b4d"
   },
   {
-   "job_id": "dfa0bbaf-5c61-4127-a2e8-e55d06769a1d",
-   "lineage_key": "gis-analyst@espoo",
-   "title": "GIS Analyst",
-   "department": "Solutions",
-   "team": "Solutions Operations",
-   "location": "Espoo",
+   "job_id": "e1f46ed3-7938-49da-9486-5bd1ec99d6e1",
+   "lineage_key": "legal-counsel@athens",
+   "title": "Legal Counsel",
+   "department": "Missions",
+   "team": "Local Subsidiaries",
+   "location": "Athens",
    "secondary_locations": [],
    "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-11-30T08:06:11.986+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/dfa0bbaf-5c61-4127-a2e8-e55d06769a1d",
-   "description_sha256": "046961d6972af13ab469804fbc74339c918180534e787dda80101694b25140f2"
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-07T15:45:37.033+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/e1f46ed3-7938-49da-9486-5bd1ec99d6e1",
+   "description_sha256": "40e995e5f79355394e3e5887931f94bc8781364b920f52892d13ca61d527cde2"
   },
   {
    "job_id": "e28c6e08-79ca-442b-aae8-adb02ee56076",
@@ -2679,21 +2649,6 @@
    "published_at": "2026-11-20T13:16:52.999+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/e358575f-01c4-40ce-aac5-68f7255fce67",
    "description_sha256": "2bced256d44452103e0e41cb9b9c7cfd57047004b160c94827a0df4def4c50e2"
-  },
-  {
-   "job_id": "e37c4f6b-3c64-4c82-9f1e-7f2397a06a6a",
-   "lineage_key": "t-e-specialist-travel-and-expense@warsaw",
-   "title": "T&E Specialist (Travel and Expense)",
-   "department": "Finance",
-   "team": "Finance",
-   "location": "Warsaw",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-11-24T12:14:15.782+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/e37c4f6b-3c64-4c82-9f1e-7f2397a06a6a",
-   "description_sha256": "f3d4f9d2beac9121d3d0c8e823a1a40a9e3728d9ca0fd5e4f84b111fa07a305f"
   },
   {
    "job_id": "e4d89d32-5bee-4090-8bd0-5634803b6d3f",

@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-05T18:53:42+00:00",
- "job_count": 111,
+ "fetched_at": "2026-12-07T23:59:03+00:00",
+ "job_count": 110,
  "jobs": [
   {
    "job_id": "7377994",
@@ -66,6 +66,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "7555019",
+   "lineage_key": "software-engineer-platform-operations-kubernetes@united-states-remote",
+   "title": "Software Engineer, Platform Operations (Kubernetes)",
+   "department": "Infrastructure and Operations",
+   "team": "",
+   "location": "United States, Remote",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2026-02-10T12:47:19-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/7555019",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "7564777",
    "lineage_key": "account-executive-defence-intelligence@japan-remote",
    "title": "Account Executive, Defence & Intelligence",
@@ -78,6 +93,21 @@
    "is_remote": true,
    "published_at": "2026-02-17T11:14:02-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/7564777",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "7593419",
+   "lineage_key": "software-engineer-platform-operations-kubernetes@canada-remote",
+   "title": "Software Engineer, Platform Operations (Kubernetes)",
+   "department": "Infrastructure and Operations",
+   "team": "",
+   "location": "Canada, Remote",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2026-02-10T12:47:16-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/7593419",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -123,6 +153,21 @@
    "is_remote": false,
    "published_at": "2026-04-08T10:59:13-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/7774850",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "7907733",
+   "lineage_key": "electrical-engineer@san-francisco-ca",
+   "title": "Electrical Engineer",
+   "department": "RF, Comms & Electrical Engineering",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-05-13T14:54:19-04:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/7907733",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -891,21 +936,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8280824",
-   "lineage_key": "social-media-specialist@san-francisco-ca",
-   "title": "Social Media Specialist",
-   "department": "Global Communications and Government Affairs (Global Communications and Government Affairs)",
-   "team": "",
-   "location": "San Francisco, CA",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-15T17:15:33-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8280824",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8284784",
    "lineage_key": "senior-product-manager-sovereign-hybrid-deployments@berlin-germany",
    "title": "Senior Product Manager, Sovereign & Hybrid Deployments",
@@ -1446,6 +1476,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "8412633",
+   "lineage_key": "senior-solutions-architect-i-pre-sales@italy-remote",
+   "title": "Senior Solutions Architect I, Pre-Sales",
+   "department": "Pre-Sales and Services",
+   "team": "",
+   "location": "Italy, Remote",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2026-12-07T07:07:48-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8412633",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "8412689",
    "lineage_key": "deal-desk-manager-emea@london-united-kingdom",
    "title": "Deal Desk Manager, EMEA",
@@ -1608,66 +1653,6 @@
    "is_remote": false,
    "published_at": "2026-12-01T11:33:49-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8431599",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8431729",
-   "lineage_key": "data-scientist-product@haarlem-netherlands",
-   "title": "Data Scientist, Product",
-   "department": "CG&C Solution Operations & Delivery",
-   "team": "",
-   "location": "Haarlem, Netherlands",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-01T13:03:01-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8431729",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8433105",
-   "lineage_key": "data-scientist-product@ljubljana-slovenia",
-   "title": "Data Scientist, Product",
-   "department": "CG&C Solution Operations & Delivery",
-   "team": "",
-   "location": "Ljubljana, Slovenia",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-01T13:03:05-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8433105",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8433106",
-   "lineage_key": "data-scientist-product@graz-austria",
-   "title": "Data Scientist, Product",
-   "department": "CG&C Solution Operations & Delivery",
-   "team": "",
-   "location": "Graz, Austria",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-01T13:03:08-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8433106",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8435794",
-   "lineage_key": "software-engineer-tasking@berlin-germany",
-   "title": "Software Engineer, Tasking",
-   "department": "Tasking (Mission Systems)",
-   "team": "",
-   "location": "Berlin, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-02T10:46:07-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8435794",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

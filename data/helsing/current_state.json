@@ -2,7 +2,7 @@
  "company": "helsing",
  "source": "greenhouse",
  "board": "helsing",
- "fetched_at": "2026-12-04T19:23:19+00:00",
+ "fetched_at": "2026-12-07T23:59:03+00:00",
  "job_count": 173,
  "jobs": [
   {
@@ -273,21 +273,6 @@
    "is_remote": false,
    "published_at": "2026-09-15T04:03:38-04:00",
    "url": "https://helsing.ai/jobs/4791366101?gh_jid=4791366101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4813822101",
-   "lineage_key": "systems-engineer-v-v-air@munich",
-   "title": "Systems Engineer V&V - Air",
-   "department": "AI & Engineering",
-   "team": "",
-   "location": "Munich",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-03-17T10:46:22-04:00",
-   "url": "https://helsing.ai/jobs/4813822101?gh_jid=4813822101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -2574,7 +2559,7 @@
    "job_id": "5056912101",
    "lineage_key": "security-specialist-corporate-security@munich",
    "title": "Security Specialist - Corporate Security",
-   "department": "Core Operations",
+   "department": "Corporate Security",
    "team": "",
    "location": "Munich",
    "secondary_locations": [],
@@ -2598,6 +2583,21 @@
    "is_remote": false,
    "published_at": "2026-12-04T06:41:56-05:00",
    "url": "https://helsing.ai/jobs/5058121101?gh_jid=5058121101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5059749101",
+   "lineage_key": "computational-aerodynamics-engineer@munich",
+   "title": "Computational Aerodynamics Engineer",
+   "department": "Systems Architecture",
+   "team": "",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-07T03:27:35-05:00",
+   "url": "https://helsing.ai/jobs/5059749101?gh_jid=5059749101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

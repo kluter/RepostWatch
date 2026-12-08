@@ -2,8 +2,8 @@
  "company": "kpler",
  "source": "lever",
  "board": "kpler",
- "fetched_at": "2026-12-07T23:59:03+00:00",
- "job_count": 97,
+ "fetched_at": "2026-12-08T22:01:48+00:00",
+ "job_count": 98,
  "jobs": [
   {
    "job_id": "01b41ab1-7860-43b2-a0be-bc2c974b1686",
@@ -84,8 +84,8 @@
   },
   {
    "job_id": "0706ffe4-e52f-473b-9a0d-c3921cd7a639",
-   "lineage_key": "account-manager-physicals-europe@london",
-   "title": "Account Manager - Physicals - Europe",
+   "lineage_key": "senior-account-manager-physicals-europe@london",
+   "title": "Senior Account Manager - Physicals - Europe",
    "department": "Commercial",
    "team": "Sales - Mid Market EMEA",
    "location": "London",
@@ -283,6 +283,21 @@
    "description_sha256": "4bcc8b46850a6d58b59d147eff933b9a08fda046cc662f113db09a4c79596e70"
   },
   {
+   "job_id": "3f36a7b7-5254-44ee-95ae-ae1f53640630",
+   "lineage_key": "talent-acquisition-partner-commercial@london",
+   "title": "Talent Acquisition Partner, Commercial",
+   "department": "People",
+   "team": "People",
+   "location": "London",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-08T11:01:57.896000+00:00",
+   "url": "https://jobs.lever.co/kpler/3f36a7b7-5254-44ee-95ae-ae1f53640630",
+   "description_sha256": "2f55213c35c5ae745ad5c87fd73bf08615fb6da2bc2162e6dd7bacd38240a439"
+  },
+  {
    "job_id": "41f27ae9-3310-48d4-b05f-44d12fb2099e",
    "lineage_key": "senior-account-manager-maritime@athens",
    "title": "Senior Account Manager - Maritime",
@@ -467,6 +482,21 @@
    "description_sha256": "3b564f60189e9c89aecbac63b1c8ef87b6c9bbf1bc2a2a83239c74425b4d0261"
   },
   {
+   "job_id": "530bbf6f-490a-4bb5-8f07-685e1fbe36ec",
+   "lineage_key": "talent-acquisition-partner-ftc-engineering@london",
+   "title": "Talent Acquisition Partner FTC, Engineering",
+   "department": "People",
+   "team": "People",
+   "location": "London",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-08T10:00:34.436000+00:00",
+   "url": "https://jobs.lever.co/kpler/530bbf6f-490a-4bb5-8f07-685e1fbe36ec",
+   "description_sha256": "1eef2f470723e608d70d4069a50e4340225f7fd229170843085344f7bda5a7bc"
+  },
+  {
    "job_id": "54736ae3-0807-43d1-b173-608820b32551",
    "lineage_key": "p2p-finance-consultant-6-months-ftc@greece",
    "title": "P2P Finance Consultant (6 months FTC)",
@@ -531,8 +561,8 @@
   },
   {
    "job_id": "60a4c47d-7ab0-4aa5-8fe3-62079ff24445",
-   "lineage_key": "talent-acquisition-partner-ftc@london",
-   "title": "Talent Acquisition Partner, FTC",
+   "lineage_key": "talent-acquisition-partner-ftc-commercial@london",
+   "title": "Talent Acquisition Partner FTC, Commercial",
    "department": "People",
    "team": "People",
    "location": "London",
@@ -542,7 +572,7 @@
    "is_remote": false,
    "published_at": "2026-11-30T17:05:17.073000+00:00",
    "url": "https://jobs.lever.co/kpler/60a4c47d-7ab0-4aa5-8fe3-62079ff24445",
-   "description_sha256": "4f9fed730ceb4590b5c440f030589f30f15382b125935801518ffde718dae1f9"
+   "description_sha256": "17efa41d4568d954ce13ce3a6a088f2fc663a8c7a550af6cdedc25415d5495cf"
   },
   {
    "job_id": "616907ff-3ac5-47ef-a8de-077579a691ad",
@@ -1255,21 +1285,6 @@
    "published_at": "2026-09-23T10:35:14.219000+00:00",
    "url": "https://jobs.lever.co/kpler/d2ae744f-9539-4e0d-9d42-6014001833fc",
    "description_sha256": "65abfe0e4efbcaf8ecb6b5eb01f1ab068604e58e08b6dd1b5b06779c1181d2d2"
-  },
-  {
-   "job_id": "d97069cd-4ef8-4904-aab1-a7a3e6a58e82",
-   "lineage_key": "customer-success-intern@athens",
-   "title": "Customer Success Intern",
-   "department": "Commercial",
-   "team": "Customer Success",
-   "location": "Athens",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "remote",
-   "is_remote": true,
-   "published_at": "2026-10-30T10:41:59.418000+00:00",
-   "url": "https://jobs.lever.co/kpler/d97069cd-4ef8-4904-aab1-a7a3e6a58e82",
-   "description_sha256": "444ccb2b3a7b6d036062c84ddc638a0c4f654f8f747b0f89b56f2a97467c6c7f"
   },
   {
    "job_id": "db2189b5-98b8-410e-9110-24d98201973d",

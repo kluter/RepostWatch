@@ -2,7 +2,7 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-07T23:59:03+00:00",
+ "fetched_at": "2026-12-08T22:01:48+00:00",
  "job_count": 194,
  "jobs": [
   {
@@ -537,7 +537,9 @@
    "department": "Finance",
    "team": "FP&A",
    "location": "Espoo",
-   "secondary_locations": [],
+   "secondary_locations": [
+    "Warsaw"
+   ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
    "is_remote": true,
@@ -1659,21 +1661,6 @@
    "description_sha256": "23c0008177f2a1617bcaa5ffb55576354edb4520a4379ca73f3af74095a81bb2"
   },
   {
-   "job_id": "8d27f213-6661-450f-a7be-7d5d461c7a59",
-   "lineage_key": "fullstack-engineer-product-engineering@espoo",
-   "title": "Fullstack Engineer, Product Engineering",
-   "department": "Solutions",
-   "team": "Product Engineering",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-11-12T12:39:29.540+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/8d27f213-6661-450f-a7be-7d5d461c7a59",
-   "description_sha256": "c4533d79fbe135dd3d9c0b58e2c274a67f70adecd4089612e01995fa5dd3f771"
-  },
-  {
    "job_id": "8d4214f4-ee4a-4c8b-921d-ff08c00a4ffa",
    "lineage_key": "senior-qa-engineer-sovereign-ground-systems@espoo",
    "title": "Senior QA Engineer - Sovereign Ground Systems",
@@ -1781,6 +1768,21 @@
    "published_at": "2026-11-11T12:32:35.167+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/945a7745-188f-46a5-af37-09e2efe9a39b",
    "description_sha256": "05c77a6b4bdd86b549e8064f0443eeef8362bd97293ef76ec16f817c54df042e"
+  },
+  {
+   "job_id": "948517be-7169-46d5-a640-6c81fa7aaf3f",
+   "lineage_key": "senior-kubernetes-deployment-engineer-sovereign-ground-systems@espoo",
+   "title": "Senior Kubernetes Deployment Engineer - Sovereign Ground Systems",
+   "department": "Missions",
+   "team": "Delivery & Support",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-08T10:10:17.774+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/948517be-7169-46d5-a640-6c81fa7aaf3f",
+   "description_sha256": "2683bb3d2b25ba97a179e8d85c3a75dbb5264fb90c0890b4a9e3ea1f5e7f6989"
   },
   {
    "job_id": "9649c999-70dc-4620-9487-e664767fa88d",
@@ -2257,6 +2259,21 @@
    "description_sha256": "cb0f00fc25d95419b4bf06016c2da2ca44a36a15014a7e6af0a6e00b52fb274d"
   },
   {
+   "job_id": "c880a66c-e686-4623-ac28-72926d73f06d",
+   "lineage_key": "engineering-manager-platform-engineering@espoo",
+   "title": "Engineering Manager - Platform Engineering",
+   "department": "Engineering",
+   "team": "Platform & Release Engineering",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-08T09:13:30.430+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/c880a66c-e686-4623-ac28-72926d73f06d",
+   "description_sha256": "d5fb564cbce026fb709c8dbe220d3bf41e801a8371cf13f637130f277d0ac7d2"
+  },
+  {
    "job_id": "c9efcbfb-8542-413e-8bbc-4ef9178dab31",
    "lineage_key": "senior-operations-specialist@valencia",
    "title": "Senior Operations Specialist",
@@ -2421,9 +2438,9 @@
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
    "is_remote": true,
-   "published_at": "2026-11-13T05:10:30.252+00:00",
+   "published_at": "2026-12-08T17:02:44.573+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/cfc19497-d4ed-465d-9b7d-e2ed114c4ba4",
-   "description_sha256": "b3ceba9ecdad9cf0b6d554c00ac6f0507c0407046c8e1c411c3865a25d7c0a65"
+   "description_sha256": "c4bcb6dda65089d73e1e4cccc2161f34e4445c85eb6ca247e8a446850bb689dd"
   },
   {
    "job_id": "d2ea34a4-3f2a-47cb-b107-aefe4628532e",
@@ -2604,21 +2621,6 @@
    "published_at": "2026-12-07T15:45:37.033+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/e1f46ed3-7938-49da-9486-5bd1ec99d6e1",
    "description_sha256": "40e995e5f79355394e3e5887931f94bc8781364b920f52892d13ca61d527cde2"
-  },
-  {
-   "job_id": "e28c6e08-79ca-442b-aae8-adb02ee56076",
-   "lineage_key": "senior-hr-generalist-japan@tokyo",
-   "title": "Senior HR Generalist, Japan",
-   "department": "Operations",
-   "team": "People",
-   "location": "Tokyo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-09-27T12:02:05.220+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/e28c6e08-79ca-442b-aae8-adb02ee56076",
-   "description_sha256": "9f145a627449a1343f3e61c4c60199e2b67de14571f4914f68dd2bcea5680eb1"
   },
   {
    "job_id": "e34f1c0c-8a9e-4c3c-a5ac-5631fedfc36f",

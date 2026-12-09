@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-08T22:01:48+00:00",
- "job_count": 194,
+ "fetched_at": "2026-12-09T02:07:02+00:00",
+ "job_count": 192,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -762,21 +762,6 @@
    "description_sha256": "da9567fd356d416775fe2a40a913221bf2e29ac84f58df5997dd0c05bc49f6e0"
   },
   {
-   "job_id": "431baaab-347b-485b-a52a-67d18dcbc2be",
-   "lineage_key": "isr-operator-iceye-japan@tokyo",
-   "title": "ISR Operator – ICEYE Japan",
-   "department": "CEO Office",
-   "team": "CEO Office",
-   "location": "Tokyo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-05-22T03:40:27.081+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/431baaab-347b-485b-a52a-67d18dcbc2be",
-   "description_sha256": "8eabefdc8554a400fd9a2e17bd24f45ad4870cbe1dbb9a144ae00d38f8903add"
-  },
-  {
    "job_id": "4470b416-a308-41a3-a967-293389b62beb",
    "lineage_key": "program-manager-germany@berlin",
    "title": "Program Manager - Germany",
@@ -1171,21 +1156,6 @@
    "published_at": "2026-11-12T17:43:23.117+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/67928e92-3ef8-4028-83f5-325a420a0973",
    "description_sha256": "aa5936840832edcbdcc9baa3e9857c82cdb855407d40480b91ac490c0e26f105"
-  },
-  {
-   "job_id": "67b84d2a-1f66-473a-b24c-b7ba35f02fe5",
-   "lineage_key": "marketing-communications-manager-japan@tokyo",
-   "title": "Marketing & Communications Manager - Japan",
-   "department": "Marketing & Communications",
-   "team": "Marketing",
-   "location": "Tokyo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-08-24T04:42:52.985+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/67b84d2a-1f66-473a-b24c-b7ba35f02fe5",
-   "description_sha256": "81743579a0c4de526e90f69b9ff9b51cfbff7a3f3614f651d1a2468cab389897"
   },
   {
    "job_id": "68505c4a-7251-4f06-90d4-51da45c27cce",

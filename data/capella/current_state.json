@@ -2,7 +2,7 @@
  "company": "capella",
  "source": "greenhouse",
  "board": "capellaspace",
- "fetched_at": "2026-12-08T22:01:48+00:00",
+ "fetched_at": "2026-12-09T02:07:02+00:00",
  "job_count": 9,
  "jobs": [
   {
@@ -126,7 +126,7 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "6279602004",
+   "job_id": "6284298004",
    "lineage_key": "staff-technical-program-manager@louisville-colorado-united-states",
    "title": "Staff Technical Program Manager",
    "department": "Capella",
@@ -136,8 +136,8 @@
    "employment_type": "",
    "workplace_type": "",
    "is_remote": false,
-   "published_at": "2026-12-03T11:02:30-05:00",
-   "url": "https://www.capellaspace.com/careers?gh_jid=6279602004",
+   "published_at": "2026-12-08T17:12:42-05:00",
+   "url": "https://www.capellaspace.com/careers?gh_jid=6284298004",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

@@ -650,5 +650,10 @@
    "url": "https://careers.open-cosmos.com/jobs/8749366-delivery-service-manager",
    "description_sha256": "b22ccf0632dd11a51a4c2c295a3839802a3fc534a89eb7eb8af51c48679998e5"
   }
- ]
+ ],
+ "feed_error": {
+  "code": 404,
+  "message": "HTTP 404",
+  "checked_at": "2026-12-09T02:07:02+00:00"
+ }
 }

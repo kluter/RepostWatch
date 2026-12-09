@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-08T22:01:48+00:00",
- "job_count": 110,
+ "fetched_at": "2026-12-09T02:07:02+00:00",
+ "job_count": 113,
  "jobs": [
   {
    "job_id": "7377994",
@@ -441,21 +441,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8178696",
-   "lineage_key": "director-of-sales-europe@united-kingdom-remote",
-   "title": "Director of Sales, Europe",
-   "department": "Sales Manager",
-   "team": "",
-   "location": "United Kingdom, Remote",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-09-10T03:31:55-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8178696",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8185816",
    "lineage_key": "senior-identity-platform-engineer@ljubljana-slovenia",
    "title": "Senior Identity Platform Engineer",
@@ -753,21 +738,6 @@
    "is_remote": false,
    "published_at": "2026-10-08T11:56:43-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8240591",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8245407",
-   "lineage_key": "director-of-sales-europe@germany-remote",
-   "title": "Director of Sales, Europe",
-   "department": "Sales Manager",
-   "team": "",
-   "location": "Germany, Remote",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-10-01T04:54:06-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8245407",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1371,6 +1341,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "8393043",
+   "lineage_key": "structural-analyst@san-francisco-ca",
+   "title": "Structural Analyst",
+   "department": "Mechanical, Thermal & Qual",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-08T17:28:36-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8393043",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "8394110",
    "lineage_key": "mission-operations-training-specialist@united-arab-emirates-remote",
    "title": "Mission Operations Training Specialist",
@@ -1473,6 +1458,21 @@
    "is_remote": false,
    "published_at": "2026-12-08T14:01:03-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8407489",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8410942",
+   "lineage_key": "senior-structural-analyst@united-states-remote",
+   "title": "Senior Structural Analyst",
+   "department": "Mechanical, Thermal & Qual",
+   "team": "",
+   "location": "United States, Remote",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2026-12-08T17:27:46-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8410942",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1653,6 +1653,51 @@
    "is_remote": false,
    "published_at": "2026-12-01T11:33:49-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8431599",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8458229",
+   "lineage_key": "intern-spacecraft-systems-engineering@san-francisco-ca",
+   "title": "Intern, Spacecraft Systems Engineering",
+   "department": "Spacecraft Systems Engineering",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-08T17:53:34-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458229",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8458233",
+   "lineage_key": "intern-inventory-and-procurement-operations@san-francisco-ca",
+   "title": "Intern, Inventory and Procurement Operations",
+   "department": "Supply Chain",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-08T17:52:53-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458233",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8458771",
+   "lineage_key": "intern-spacecraft-systems-engineer@san-francisco-ca",
+   "title": "Intern, Spacecraft Systems Engineer",
+   "department": "Spacecraft Systems Engineering",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-08T17:53:20-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458771",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

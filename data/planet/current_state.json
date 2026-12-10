@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-09T02:07:02+00:00",
- "job_count": 113,
+ "fetched_at": "2026-12-10T01:03:26+00:00",
+ "job_count": 115,
  "jobs": [
   {
    "job_id": "7377994",
@@ -307,15 +307,15 @@
   },
   {
    "job_id": "8140278",
-   "lineage_key": "pcb-design-engineer@san-francisco-ca",
+   "lineage_key": "pcb-design-engineer@united-states-remote",
    "title": "PCB Design Engineer",
    "department": "RF, Comms & Electrical Engineering",
    "team": "",
-   "location": "San Francisco, CA",
+   "location": "United States, Remote",
    "secondary_locations": [],
    "employment_type": "",
    "workplace_type": "",
-   "is_remote": false,
+   "is_remote": true,
    "published_at": "2026-08-24T10:37:50-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8140278",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
@@ -438,6 +438,21 @@
    "is_remote": false,
    "published_at": "2026-08-31T14:38:57-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8167760",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8178696",
+   "lineage_key": "director-of-sales-europe@united-kingdom-remote",
+   "title": "Director of Sales, Europe",
+   "department": "Sales Manager",
+   "team": "",
+   "location": "United Kingdom, Remote",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2026-09-10T03:31:55-04:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8178696",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -738,6 +753,21 @@
    "is_remote": false,
    "published_at": "2026-10-08T11:56:43-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8240591",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8245407",
+   "lineage_key": "director-of-sales-europe@germany-remote",
+   "title": "Director of Sales, Europe",
+   "department": "Sales Manager",
+   "team": "",
+   "location": "Germany, Remote",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2026-10-01T04:54:06-04:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8245407",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1656,18 +1686,18 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8458229",
-   "lineage_key": "intern-spacecraft-systems-engineering@san-francisco-ca",
-   "title": "Intern, Spacecraft Systems Engineering",
-   "department": "Spacecraft Systems Engineering",
+   "job_id": "8457455",
+   "lineage_key": "technical-export-compliance-engineer@united-states-remote",
+   "title": "Technical Export Compliance Engineer",
+   "department": "Regulatory & Compliance",
    "team": "",
-   "location": "San Francisco, CA",
+   "location": "United States, Remote",
    "secondary_locations": [],
    "employment_type": "",
    "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-08T17:53:34-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458229",
+   "is_remote": true,
+   "published_at": "2026-12-09T16:48:27-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8457455",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1686,18 +1716,18 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8458771",
-   "lineage_key": "intern-spacecraft-systems-engineer@san-francisco-ca",
-   "title": "Intern, Spacecraft Systems Engineer",
-   "department": "Spacecraft Systems Engineering",
+   "job_id": "8470546",
+   "lineage_key": "pcb-design-engineer@canada-remote",
+   "title": "PCB Design Engineer",
+   "department": "RF, Comms & Electrical Engineering",
    "team": "",
-   "location": "San Francisco, CA",
+   "location": "Canada, Remote",
    "secondary_locations": [],
    "employment_type": "",
    "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-08T17:53:20-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458771",
+   "is_remote": true,
+   "published_at": "2026-12-09T15:10:10-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8470546",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

@@ -2,8 +2,8 @@
  "company": "helsing",
  "source": "greenhouse",
  "board": "helsing",
- "fetched_at": "2026-12-08T22:01:48+00:00",
- "job_count": 171,
+ "fetched_at": "2026-12-10T01:03:26+00:00",
+ "job_count": 166,
  "jobs": [
   {
    "job_id": "4125061101",
@@ -93,21 +93,6 @@
    "is_remote": false,
    "published_at": "2026-08-20T08:58:17-04:00",
    "url": "https://helsing.ai/jobs/4538119101?gh_jid=4538119101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4660594101",
-   "lineage_key": "electronics-engineer@munich",
-   "title": "Electronics Engineer",
-   "department": "Hardware",
-   "team": "",
-   "location": "Munich",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2025-08-24T15:53:38-04:00",
-   "url": "https://helsing.ai/jobs/4660594101?gh_jid=4660594101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -498,21 +483,6 @@
    "is_remote": false,
    "published_at": "2026-05-27T08:35:24-04:00",
    "url": "https://helsing.ai/jobs/4876267101?gh_jid=4876267101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4876328101",
-   "lineage_key": "stress-dynamics-engineer@munich",
-   "title": "Stress & Dynamics Engineer",
-   "department": "Hardware",
-   "team": "",
-   "location": "Munich",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-05-27T08:35:42-04:00",
-   "url": "https://helsing.ai/jobs/4876328101?gh_jid=4876328101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1177,8 +1147,8 @@
   },
   {
    "job_id": "4972029101",
-   "lineage_key": "electrical-electronics-engineer@munich",
-   "title": "Electrical & Electronics Engineer",
+   "lineage_key": "electronics-engineer@munich",
+   "title": "Electronics Engineer",
    "department": "Hardware",
    "team": "",
    "location": "Munich",
@@ -1237,8 +1207,8 @@
   },
   {
    "job_id": "4972249101",
-   "lineage_key": "senior-systems-engineer-combat-aircraft-security@munich",
-   "title": "Senior Systems Engineer – Combat Aircraft (Security)",
+   "lineage_key": "systems-security-architect-combat-aircraft@munich",
+   "title": "Systems Security Architect - Combat Aircraft",
    "department": "AI & Engineering",
    "team": "",
    "location": "Munich",
@@ -1428,21 +1398,6 @@
    "is_remote": false,
    "published_at": "2026-09-29T05:13:18-04:00",
    "url": "https://helsing.ai/jobs/4989373101?gh_jid=4989373101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4989531101",
-   "lineage_key": "test-engineer-ground@london-england-united-kingdom",
-   "title": "Test Engineer - Ground",
-   "department": "Hardware",
-   "team": "",
-   "location": "London, England, United Kingdom",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-30T08:10:59-04:00",
-   "url": "https://helsing.ai/jobs/4989531101?gh_jid=4989531101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1743,36 +1698,6 @@
    "is_remote": false,
    "published_at": "2026-10-28T04:29:25-04:00",
    "url": "https://helsing.ai/jobs/5018705101?gh_jid=5018705101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "5024726101",
-   "lineage_key": "systems-engineer-interceptors@london",
-   "title": "Systems Engineer - Interceptors",
-   "department": "Systems Architecture",
-   "team": "",
-   "location": "London",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-03T04:24:44-05:00",
-   "url": "https://helsing.ai/jobs/5024726101?gh_jid=5024726101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "5024730101",
-   "lineage_key": "systems-engineer-interceptors@munich",
-   "title": "Systems Engineer - Interceptors",
-   "department": "Systems Architecture",
-   "team": "",
-   "location": "Munich",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-03T04:24:46-05:00",
-   "url": "https://helsing.ai/jobs/5024730101?gh_jid=5024730101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

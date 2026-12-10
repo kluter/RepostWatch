@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-09T02:07:02+00:00",
- "job_count": 192,
+ "fetched_at": "2026-12-10T01:03:26+00:00",
+ "job_count": 190,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -87,13 +87,15 @@
    "department": "Missions",
    "team": "Missions",
    "location": "Espoo",
-   "secondary_locations": [],
+   "secondary_locations": [
+    "Warsaw"
+   ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
    "is_remote": true,
-   "published_at": "2026-12-04T08:42:03.155+00:00",
+   "published_at": "2026-12-09T12:22:12.308+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/0a262d9e-0837-45d1-93a6-50329b964935",
-   "description_sha256": "94def728e574e53d58c01234dff4bde7b8d07f5f3b747c87e2ee333ce8c7d434"
+   "description_sha256": "327e77ac08e2f9f479a99ca8e31568b71ca217b0897b7fa20479294420a38693"
   },
   {
    "job_id": "0b21baf2-aca9-49d5-8a8e-d49803845f14",
@@ -468,7 +470,7 @@
    "is_remote": true,
    "published_at": "2026-11-23T09:10:38.655+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/2741fc53-8979-47ff-9c7e-4b7ef9de81e4",
-   "description_sha256": "629dc3e1b38e85f76ce75f8ef2a2fbfe4b461ec1143cad8b184076192515f822"
+   "description_sha256": "8ed0ba8a815c5e6af4fb6d8ce234d1551a7b9820415c0de1043bb7a9697420a7"
   },
   {
    "job_id": "28910d93-1651-4b52-b724-02bd48024027",
@@ -532,8 +534,8 @@
   },
   {
    "job_id": "2dd441cd-718a-449b-9e5f-a9a0bbd91c23",
-   "lineage_key": "corporate-financial-analyst@espoo",
-   "title": "Corporate Financial Analyst",
+   "lineage_key": "fp-a-analyst@espoo",
+   "title": "FP&A Analyst",
    "department": "Finance",
    "team": "FP&A",
    "location": "Espoo",
@@ -543,9 +545,9 @@
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
    "is_remote": true,
-   "published_at": "2026-11-26T08:32:03.047+00:00",
+   "published_at": "2026-12-09T15:03:15.405+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/2dd441cd-718a-449b-9e5f-a9a0bbd91c23",
-   "description_sha256": "230779983b2cc64e1fb3ecb39ac1abaab2691b1d67ebf196192d811ed61e055d"
+   "description_sha256": "c5b2111e669530cded839650fa7f5fa9f90800981e1b1db1db92d6fcd4ff088d"
   },
   {
    "job_id": "2eaba1d2-8ed8-44f4-a769-31c9292cbe31",
@@ -561,23 +563,6 @@
    "published_at": "2026-11-09T20:36:05.985+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/2eaba1d2-8ed8-44f4-a769-31c9292cbe31",
    "description_sha256": "11ed24adb45d623e63530300244b17a7039406418f501f39d0fc421951ada7b6"
-  },
-  {
-   "job_id": "2ef68fcc-6ce8-476e-8c94-6e7b099842e9",
-   "lineage_key": "forward-deployed-ai-engineer-portugal@lisbon",
-   "title": "Forward Deployed AI Engineer, Portugal",
-   "department": "Product",
-   "team": "Forward Deployed Engineering",
-   "location": "Lisbon",
-   "secondary_locations": [
-    "Portugal"
-   ],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-10-15T19:32:12.421+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/2ef68fcc-6ce8-476e-8c94-6e7b099842e9",
-   "description_sha256": "d0113cbb3671efb91d9e8870d81520fc8155c411e0716b6949b66699d24e5138"
   },
   {
    "job_id": "307e5ecf-9033-424d-b6e5-39d0483e7f49",
@@ -760,6 +745,21 @@
    "published_at": "2026-10-05T06:52:02.538+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/42d95b7e-c150-4ebd-8814-5993dbafb921",
    "description_sha256": "da9567fd356d416775fe2a40a913221bf2e29ac84f58df5997dd0c05bc49f6e0"
+  },
+  {
+   "job_id": "431baaab-347b-485b-a52a-67d18dcbc2be",
+   "lineage_key": "isr-operator-iceye-japan@tokyo",
+   "title": "ISR Operator – ICEYE Japan",
+   "department": "CEO Office",
+   "team": "CEO Office",
+   "location": "Tokyo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-09T16:26:23.183+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/431baaab-347b-485b-a52a-67d18dcbc2be",
+   "description_sha256": "55d7d9e38869cff3b500265fe5eade3fe988509085a05cdfa5f288e0ea7e9812"
   },
   {
    "job_id": "4470b416-a308-41a3-a967-293389b62beb",
@@ -1156,6 +1156,21 @@
    "published_at": "2026-11-12T17:43:23.117+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/67928e92-3ef8-4028-83f5-325a420a0973",
    "description_sha256": "aa5936840832edcbdcc9baa3e9857c82cdb855407d40480b91ac490c0e26f105"
+  },
+  {
+   "job_id": "67b84d2a-1f66-473a-b24c-b7ba35f02fe5",
+   "lineage_key": "marketing-communications-manager-japan@tokyo",
+   "title": "Marketing & Communications Manager - Japan",
+   "department": "Marketing & Communications",
+   "team": "Marketing",
+   "location": "Tokyo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-09T03:25:48.364+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/67b84d2a-1f66-473a-b24c-b7ba35f02fe5",
+   "description_sha256": "81743579a0c4de526e90f69b9ff9b51cfbff7a3f3614f651d1a2468cab389897"
   },
   {
    "job_id": "68505c4a-7251-4f06-90d4-51da45c27cce",
@@ -1586,21 +1601,6 @@
    "description_sha256": "afe20f6220d1d2aa64298e83a364b24cbfff8ebe0e3feb2058d76cc081daefe9"
   },
   {
-   "job_id": "8a1f917f-09fa-45b0-8e05-2f6eb2cdc793",
-   "lineage_key": "forward-deployed-devops-engineer-portugal@lisbon",
-   "title": "Forward Deployed DevOps Engineer, Portugal",
-   "department": "Product",
-   "team": "Forward Deployed Engineering",
-   "location": "Lisbon",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-11-18T10:38:22.699+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/8a1f917f-09fa-45b0-8e05-2f6eb2cdc793",
-   "description_sha256": "f8250eecb72960d1952b0b7b167c7a7cd934f3df83e1e5bf6061212940359730"
-  },
-  {
    "job_id": "8bb9b7f6-bcc1-488f-8d3b-c03535d5888d",
    "lineage_key": "senior-manager-total-rewards@espoo",
    "title": "Senior Manager, Total Rewards",
@@ -1637,13 +1637,15 @@
    "department": "Missions",
    "team": "Missions",
    "location": "Espoo",
-   "secondary_locations": [],
+   "secondary_locations": [
+    "Warsaw"
+   ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
    "is_remote": true,
-   "published_at": "2026-12-04T08:41:49.301+00:00",
+   "published_at": "2026-12-09T12:21:43.489+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/8d4214f4-ee4a-4c8b-921d-ff08c00a4ffa",
-   "description_sha256": "79130bb2b096112d3b540eefbb75b325282aa0695d1edd0b6e12cc846b527006"
+   "description_sha256": "917e4b050ffd83326817185eeeed7656179211ee5312fd7274fa55b728e06901"
   },
   {
    "job_id": "9109656d-4637-4fac-9192-8b61b4b9b568",
@@ -2241,7 +2243,7 @@
    "is_remote": true,
    "published_at": "2026-12-08T09:13:30.430+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/c880a66c-e686-4623-ac28-72926d73f06d",
-   "description_sha256": "d5fb564cbce026fb709c8dbe220d3bf41e801a8371cf13f637130f277d0ac7d2"
+   "description_sha256": "d19cf956e7488a64ccfad39645476c8f3a89c2d8802f1570a30b3220e10fa845"
   },
   {
    "job_id": "c9efcbfb-8542-413e-8bbc-4ef9178dab31",
@@ -2494,13 +2496,15 @@
    "department": "Missions",
    "team": "Delivery & Support",
    "location": "Espoo",
-   "secondary_locations": [],
+   "secondary_locations": [
+    "Warsaw"
+   ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
    "is_remote": true,
    "published_at": "2026-12-02T09:35:38.045+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/d9af7181-4e5c-4ab4-9bca-db371c5c19d6",
-   "description_sha256": "d7eb4953d72fa29d31e28a630e85890ca195572b6d8d2b4c141a1940393a0976"
+   "description_sha256": "6bacc3b56521a12b437a6d83ba63286753dd4327d43101c5af038e7611295ed8"
   },
   {
    "job_id": "d9c1cb3c-a38a-40d6-827e-ad42bec71684",
@@ -2593,21 +2597,6 @@
    "description_sha256": "40e995e5f79355394e3e5887931f94bc8781364b920f52892d13ca61d527cde2"
   },
   {
-   "job_id": "e34f1c0c-8a9e-4c3c-a5ac-5631fedfc36f",
-   "lineage_key": "state-and-local-strategic-account-manager@usa-remote",
-   "title": "State and Local Strategic Account Manager",
-   "department": "Solutions",
-   "team": "Solutions Sales",
-   "location": "USA (Remote)",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Remote",
-   "is_remote": true,
-   "published_at": "2026-10-27T12:55:23.213+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/e34f1c0c-8a9e-4c3c-a5ac-5631fedfc36f",
-   "description_sha256": "3376f0657a8ddb2cd868b524601ccb780ab034401210ac9cd283666136def8b6"
-  },
-  {
    "job_id": "e358575f-01c4-40ce-aac5-68f7255fce67",
    "lineage_key": "senior-staff-grc-engineer-security@espoo",
    "title": "Senior/Staff GRC Engineer (Security)",
@@ -2696,21 +2685,6 @@
    "published_at": "2026-09-10T20:32:26.977+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/ec3f4a74-8f55-4286-9237-9c0d998cc098",
    "description_sha256": "896e2f8094c2067474bbe593cc8aaffabee9c9c6af907ead94b19fab03674a1e"
-  },
-  {
-   "job_id": "edf13659-c648-4ca9-9676-cbf002b6aaef",
-   "lineage_key": "strategic-account-manager-insurance-and-banking@tokyo",
-   "title": "Strategic Account Manager – Insurance and Banking",
-   "department": "Solutions",
-   "team": "Solutions Sales",
-   "location": "Tokyo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-04-09T11:48:33.265+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/edf13659-c648-4ca9-9676-cbf002b6aaef",
-   "description_sha256": "ea52658994a7b4c97e7ec250bd9f9a58750f8e4217748882ae5193560f3a9a21"
   },
   {
    "job_id": "ef4c789d-85da-466c-ac71-0c20cc5a8023",

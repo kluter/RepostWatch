@@ -2,8 +2,8 @@
  "company": "isar",
  "source": "greenhouse",
  "board": "isaraerospace",
- "fetched_at": "2026-12-08T22:01:48+00:00",
- "job_count": 146,
+ "fetched_at": "2026-12-10T01:03:26+00:00",
+ "job_count": 144,
  "jobs": [
   {
    "job_id": "4206414101",
@@ -93,21 +93,6 @@
    "is_remote": false,
    "published_at": "2025-07-27T16:20:55-04:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4642289101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4688142101",
-   "lineage_key": "senior-talent-attraction-specialist-m-f-d@parsdorf-bavaria-germany",
-   "title": "Senior Talent Attraction Specialist (m/f/d)",
-   "department": "Talent",
-   "team": "",
-   "location": "Parsdorf, Bavaria, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2025-10-15T09:59:49-04:00",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4688142101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1938,21 +1923,6 @@
    "is_remote": false,
    "published_at": "2026-11-13T10:28:06-05:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5036028101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "5036040101",
-   "lineage_key": "senior-executive-assistant-to-the-cto-f-m-d@parsdorf-bavaria-germany",
-   "title": "Senior Executive Assistant to the CTO (f/m/d)",
-   "department": "Spectrum",
-   "team": "",
-   "location": "Parsdorf, Bavaria, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-13T10:51:18-05:00",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5036040101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

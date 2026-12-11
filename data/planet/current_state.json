@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-10T01:03:26+00:00",
- "job_count": 115,
+ "fetched_at": "2026-12-11T03:46:16+00:00",
+ "job_count": 119,
  "jobs": [
   {
    "job_id": "7377994",
@@ -288,21 +288,6 @@
    "is_remote": true,
    "published_at": "2026-08-26T12:09:05-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8106198",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8128479",
-   "lineage_key": "senior-general-ledger-accountant-bilanzbuchhalter-m-w-f@berlin-germany",
-   "title": "Senior General Ledger Accountant / Bilanzbuchhalter (m/w/f)",
-   "department": "Accounting",
-   "team": "",
-   "location": "Berlin, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-08-20T06:51:54-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8128479",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1386,21 +1371,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8394110",
-   "lineage_key": "mission-operations-training-specialist@united-arab-emirates-remote",
-   "title": "Mission Operations Training Specialist",
-   "department": "Education and Enablement",
-   "team": "",
-   "location": "United Arab Emirates, Remote",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-11-18T06:02:44-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8394110",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8394389",
    "lineage_key": "senior-solutions-architect-i-pre-sales-uk-defence-intelligence@united-kingdom-remote",
    "title": "Senior Solutions Architect I, Pre-Sales - UK Defence & Intelligence",
@@ -1518,6 +1488,21 @@
    "is_remote": true,
    "published_at": "2026-12-07T07:07:48-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8412633",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8412678",
+   "lineage_key": "senior-manufacturing-production-manager-optical-payloads@tucson-az",
+   "title": "Senior Manufacturing Production Manager, Optical Payloads",
+   "department": "Production",
+   "team": "",
+   "location": "Tucson, AZ",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-10T14:08:48-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8412678",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1686,6 +1671,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "8448489",
+   "lineage_key": "intern-software-engineer-enterprise-ai@san-francisco-ca",
+   "title": "Intern, Software Engineer - Enterprise AI",
+   "department": "Corporate Engineering",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-10T20:14:30-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "8457455",
    "lineage_key": "technical-export-compliance-engineer@united-states-remote",
    "title": "Technical Export Compliance Engineer",
@@ -1701,6 +1701,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "8458229",
+   "lineage_key": "intern-spacecraft-systems-engineering@san-francisco-ca",
+   "title": "Intern, Spacecraft Systems Engineering",
+   "department": "Spacecraft Systems Engineering",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-08T17:53:34-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458229",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "8458233",
    "lineage_key": "intern-inventory-and-procurement-operations@san-francisco-ca",
    "title": "Intern, Inventory and Procurement Operations",
@@ -1713,6 +1728,51 @@
    "is_remote": false,
    "published_at": "2026-12-08T17:52:53-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458233",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8458747",
+   "lineage_key": "intern-finance-accounting@san-francisco-ca",
+   "title": "Intern, Finance & Accounting",
+   "department": "Accounting",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-10T15:15:50-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458747",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8460727",
+   "lineage_key": "intern-content-marketing-customer-storytelling@san-francisco-ca",
+   "title": "Intern, Content Marketing (Customer Storytelling)",
+   "department": "Product Marketing",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-10T17:19:50-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460727",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8460730",
+   "lineage_key": "intern-financial-planning-analysis@san-francisco-ca",
+   "title": "Intern, Financial Planning & Analysis",
+   "department": "FP&A",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-10T17:53:46-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460730",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

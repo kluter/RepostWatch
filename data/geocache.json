@@ -729,6 +729,16 @@
    "lon": 12.674297,
    "label": "Italy",
    "remote": true
+  },
+  "sydney": {
+   "lat": -33.8698439,
+   "lon": 151.2082848,
+   "label": "Sydney"
+  },
+  "tucson, az": {
+   "lat": 32.2228765,
+   "lon": -110.974847,
+   "label": "Tucson"
   }
  }
 }

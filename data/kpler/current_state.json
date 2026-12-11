@@ -2,8 +2,8 @@
  "company": "kpler",
  "source": "lever",
  "board": "kpler",
- "fetched_at": "2026-12-10T01:03:26+00:00",
- "job_count": 97,
+ "fetched_at": "2026-12-11T03:46:16+00:00",
+ "job_count": 99,
  "jobs": [
   {
    "job_id": "01b41ab1-7860-43b2-a0be-bc2c974b1686",
@@ -184,6 +184,21 @@
    "published_at": "2026-10-08T17:28:41.185000+00:00",
    "url": "https://jobs.lever.co/kpler/187966a4-ec74-4e60-94ee-016ffdb95d11",
    "description_sha256": "ba6aecdc741f5ee31404ff3e387e1de0cf90439a94514d162866e880450aa612"
+  },
+  {
+   "job_id": "19dc1d40-6a2f-47a2-bca6-64c845938625",
+   "lineage_key": "sales-specialist-financial-flows-americas@houston",
+   "title": "Sales Specialist – Financial Flows (Americas)",
+   "department": "Commercial",
+   "team": "Sales Specialist",
+   "location": "Houston",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "hybrid",
+   "is_remote": false,
+   "published_at": "2026-10-27T11:42:43.060000+00:00",
+   "url": "https://jobs.lever.co/kpler/19dc1d40-6a2f-47a2-bca6-64c845938625",
+   "description_sha256": "768315627911efc8a938cb2d427fea099579226a009d23ebb5452d9b4402c42b"
   },
   {
    "job_id": "253cb923-88b8-4dac-abd6-e498852ebb95",
@@ -956,7 +971,7 @@
    "is_remote": false,
    "published_at": "2026-09-18T10:00:15.960000+00:00",
    "url": "https://jobs.lever.co/kpler/a35396e8-6cec-4095-83ab-5384353728c2",
-   "description_sha256": "2f3054c9eff5e525a312670a17a85476b710d6471dbd101dfb00f874e89e8dae"
+   "description_sha256": "745bedf8e7993792bf75b8acdbc4c20a60ce2dccc3768652862190021d484c59"
   },
   {
    "job_id": "a68b2429-bd36-4c7b-a9fd-8c2138fc4daa",
@@ -1004,6 +1019,21 @@
    "published_at": "2026-10-16T16:45:48.268000+00:00",
    "url": "https://jobs.lever.co/kpler/ad06b78b-ce98-42b9-8fc6-887aa07bae5d",
    "description_sha256": "dbf6c3aac2e0b67214eec3c426099ac84fda2c25dd8bd287f3b94b65baf10d1e"
+  },
+  {
+   "job_id": "ae734d38-df1b-4082-8190-ec0fac56170f",
+   "lineage_key": "commercial-manager-commodities@sydney",
+   "title": "Commercial Manager (Commodities)",
+   "department": "Commercial",
+   "team": "Sales - Mid Market APAC",
+   "location": "Sydney",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-10T11:06:33.489000+00:00",
+   "url": "https://jobs.lever.co/kpler/ae734d38-df1b-4082-8190-ec0fac56170f",
+   "description_sha256": "f1e0310f02a06ad02785beca2c949f9f9f544426894f70f64013bd36b3ad401b"
   },
   {
    "job_id": "aee5db97-5ade-4893-9b09-4e630e0288cf",

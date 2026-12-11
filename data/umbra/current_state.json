@@ -2,8 +2,8 @@
  "company": "umbra",
  "source": "workable",
  "board": "umbra-1",
- "fetched_at": "2026-12-03T12:49:04+00:00",
- "job_count": 26,
+ "fetched_at": "2026-12-11T03:46:16+00:00",
+ "job_count": 25,
  "jobs": [
   {
    "job_id": "0652C1D7B7",
@@ -314,21 +314,6 @@
    "published_at": "2026-09-11T00:00:00+00:00",
    "url": "https://apply.workable.com/j/94E9BDA8D3",
    "description_sha256": "783c5eb5c2d4cd0b22109636dae44a4c4590a8bb8008701cd99250e91291059f"
-  },
-  {
-   "job_id": "A9AE7BC7D6",
-   "lineage_key": "program-security-manager@reston-united-states",
-   "title": "Program Security Manager",
-   "department": "Shared Services",
-   "team": "",
-   "location": "Reston, United States",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-08-03T00:00:00+00:00",
-   "url": "https://apply.workable.com/j/A9AE7BC7D6",
-   "description_sha256": "06d238cf9923957ec0072cdd77b0ffa34d78b52b509a590cf5ae8f6ea511c213"
   },
   {
    "job_id": "B9DBA6BAA6",

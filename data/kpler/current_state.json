@@ -2,7 +2,7 @@
  "company": "kpler",
  "source": "lever",
  "board": "kpler",
- "fetched_at": "2026-12-11T03:46:16+00:00",
+ "fetched_at": "2026-12-11T08:12:39+00:00",
  "job_count": 99,
  "jobs": [
   {
@@ -1022,8 +1022,8 @@
   },
   {
    "job_id": "ae734d38-df1b-4082-8190-ec0fac56170f",
-   "lineage_key": "commercial-manager-commodities@sydney",
-   "title": "Commercial Manager (Commodities)",
+   "lineage_key": "commercial-sales-manager@sydney",
+   "title": "Commercial Sales Manager",
    "department": "Commercial",
    "team": "Sales - Mid Market APAC",
    "location": "Sydney",
@@ -1033,7 +1033,7 @@
    "is_remote": false,
    "published_at": "2026-12-10T11:06:33.489000+00:00",
    "url": "https://jobs.lever.co/kpler/ae734d38-df1b-4082-8190-ec0fac56170f",
-   "description_sha256": "f1e0310f02a06ad02785beca2c949f9f9f544426894f70f64013bd36b3ad401b"
+   "description_sha256": "aaf37de0c93d749708cd5f82ce6e500db5e5a8c81bac6ede65d0817258805077"
   },
   {
    "job_id": "aee5db97-5ade-4893-9b09-4e630e0288cf",

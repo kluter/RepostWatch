@@ -2,8 +2,8 @@
  "company": "liveeo",
  "source": "personio",
  "board": "liveeo-gmbh",
- "fetched_at": "2026-12-11T03:46:16+00:00",
- "job_count": 22,
+ "fetched_at": "2026-12-12T03:39:30+00:00",
+ "job_count": 20,
  "jobs": [
   {
    "job_id": "2006503",
@@ -51,21 +51,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "2610152",
-   "lineage_key": "account-executive-central-and-eastern-europe-f-m-x@emea",
-   "title": "Account Executive Central and Eastern Europe (f/m/x)",
-   "department": "Sales",
-   "team": "",
-   "location": "EMEA",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-04-22T14:33:39+00:00",
-   "url": "https://liveeo-gmbh.jobs.personio.de/job/2610152",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "2612671",
    "lineage_key": "senior-business-development-manager-government-program-germany-f-m-x@berlin",
    "title": "Senior Business Development Manager - Government Program Germany (f/m/x)",
@@ -93,21 +78,6 @@
    "is_remote": false,
    "published_at": "2026-05-27T14:53:53+00:00",
    "url": "https://liveeo-gmbh.jobs.personio.de/job/2649238",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "2755545",
-   "lineage_key": "business-development-representative-australia-f-m-x@australia",
-   "title": "Business Development Representative Australia (f/m/x)",
-   "department": "Marketing",
-   "team": "",
-   "location": "Australia",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-08-14T15:11:56+00:00",
-   "url": "https://liveeo-gmbh.jobs.personio.de/job/2755545",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

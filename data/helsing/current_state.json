@@ -2,8 +2,8 @@
  "company": "helsing",
  "source": "greenhouse",
  "board": "helsing",
- "fetched_at": "2026-12-11T03:46:16+00:00",
- "job_count": 165,
+ "fetched_at": "2026-12-12T03:39:30+00:00",
+ "job_count": 164,
  "jobs": [
   {
    "job_id": "4125061101",
@@ -1941,51 +1941,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "5031918101",
-   "lineage_key": "encargado-a-taller-de-mecanizado-cnc@barcelona",
-   "title": "Encargado/a Taller de Mecanizado CNC",
-   "department": "Hardware",
-   "team": "",
-   "location": "Barcelona",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-10T09:05:09-05:00",
-   "url": "https://helsing.ai/jobs/5031918101?gh_jid=5031918101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "5032474101",
-   "lineage_key": "mecanizador-a-senior-y-responsable-de-taller@barcelona",
-   "title": "Mecanizador/a Senior y Responsable de Taller",
-   "department": "Hardware",
-   "team": "",
-   "location": "Barcelona",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-10T09:20:06-05:00",
-   "url": "https://helsing.ai/jobs/5032474101?gh_jid=5032474101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "5032475101",
-   "lineage_key": "encargado-a-de-taller-de-mecanizado-de-precision@barcelona",
-   "title": "Encargado/a de Taller de Mecanizado de Precisión",
-   "department": "Hardware",
-   "team": "",
-   "location": "Barcelona",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-10T09:20:03-05:00",
-   "url": "https://helsing.ai/jobs/5032475101?gh_jid=5032475101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "5032670101",
    "lineage_key": "field-engineer-drone-interceptors@london",
    "title": "Field Engineer - Drone Interceptors",
@@ -2466,6 +2421,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "5075137101",
+   "lineage_key": "senior-software-engineer@washington-dc",
+   "title": "Senior Software Engineer",
+   "department": "AI & Engineering",
+   "team": "",
+   "location": "Washington, DC",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-11T14:09:16-05:00",
+   "url": "https://helsing.ai/jobs/5075137101?gh_jid=5075137101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "5075155101",
    "lineage_key": "senior-software-engineer-c@washington-dc",
    "title": "Senior Software Engineer, C++",
@@ -2478,6 +2448,21 @@
    "is_remote": false,
    "published_at": "2026-12-10T14:20:41-05:00",
    "url": "https://helsing.ai/jobs/5075155101?gh_jid=5075155101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5076170101",
+   "lineage_key": "finance-working-student@munich",
+   "title": "Finance Working Student",
+   "department": "Finance",
+   "team": "",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-11T08:55:21-05:00",
+   "url": "https://helsing.ai/jobs/5076170101?gh_jid=5076170101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

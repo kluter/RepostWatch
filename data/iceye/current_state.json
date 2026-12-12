@@ -2,7 +2,7 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-11T03:46:16+00:00",
+ "fetched_at": "2026-12-12T03:39:30+00:00",
  "job_count": 189,
  "jobs": [
   {
@@ -1218,6 +1218,23 @@
    "description_sha256": "19142787efbe7f2dc1092a7616c9e463c087729ea4895ad2e924c0f2639324f9"
   },
   {
+   "job_id": "6b02dba6-03aa-455d-b30e-ac23db3bbf5f",
+   "lineage_key": "senior-embedded-systems-engineer-satellite-real-time-control-systems@warsaw",
+   "title": "Senior Embedded Systems Engineer - Satellite Real-Time Control Systems",
+   "department": "Engineering",
+   "team": "Spacecraft Analysis",
+   "location": "Warsaw",
+   "secondary_locations": [
+    "Espoo"
+   ],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-11T12:13:18.537+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/6b02dba6-03aa-455d-b30e-ac23db3bbf5f",
+   "description_sha256": "66a9a1e01bfa9eb73b6af0b477fd48868fba7e5906b9453f1622fd487558cfeb"
+  },
+  {
    "job_id": "6b325c6e-480e-4237-91bf-6e1e0e90ca76",
    "lineage_key": "engineering-satellite-build-lead@valencia",
    "title": "Engineering Satellite Build Lead",
@@ -1723,23 +1740,6 @@
    "published_at": "2026-08-26T10:23:21.731+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/938ce5df-501a-4349-9586-2ce758dbfd0a",
    "description_sha256": "6acebaef51073a7d86078860bab878c26de9d041613878e6bb25e680142c44f6"
-  },
-  {
-   "job_id": "943bfb53-f3c9-44ef-acf7-81d29f280ba5",
-   "lineage_key": "program-manager-sweden@stockholm",
-   "title": "Program Manager Sweden",
-   "department": "Missions",
-   "team": "Missions Programs",
-   "location": "Stockholm",
-   "secondary_locations": [
-    "Espoo"
-   ],
-   "employment_type": "FullTime",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-29T15:28:56.679+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/943bfb53-f3c9-44ef-acf7-81d29f280ba5",
-   "description_sha256": "cfd43312c2b5142a733a827df83adf482336218f8ed7e05aad80387a624104ef"
   },
   {
    "job_id": "945a7745-188f-46a5-af37-09e2efe9a39b",
@@ -2522,19 +2522,19 @@
    "description_sha256": "1035293111a0a9b1e58284a289466e1346a2b2291bdbad0e2db8901e4c34a469"
   },
   {
-   "job_id": "dcd95d7f-3607-4afa-b806-0b2a342faa97",
-   "lineage_key": "engineering-supply-chain-manager-mechanical@netherlands",
-   "title": "Engineering Supply Chain Manager (Mechanical)",
-   "department": "Global Manufacturing Organization",
-   "team": "Supply Chain R&D",
-   "location": "Netherlands",
+   "job_id": "ddf0adeb-7b7d-44f7-af8e-f81c15765337",
+   "lineage_key": "senior-people-partner-global-manufacturing@espoo",
+   "title": "Senior People Partner, Global Manufacturing",
+   "department": "Operations",
+   "team": "HR Business Partnering",
+   "location": "Espoo",
    "secondary_locations": [],
    "employment_type": "FullTime",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-22T12:56:13.103+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/dcd95d7f-3607-4afa-b806-0b2a342faa97",
-   "description_sha256": "c86798162be9cd2ae59f663cbfdc40d7befec8d391fe55e4a0355840687c15b1"
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-11T15:16:55.153+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/ddf0adeb-7b7d-44f7-af8e-f81c15765337",
+   "description_sha256": "a9adf226b6ec0930e02991efb321ea23604dea70f44fb35b2f91026ad8e34c1e"
   },
   {
    "job_id": "de2950d6-f413-4e74-a1dd-4ef3c62b74ab",

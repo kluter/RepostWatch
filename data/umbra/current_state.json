@@ -2,8 +2,8 @@
  "company": "umbra",
  "source": "workable",
  "board": "umbra-1",
- "fetched_at": "2026-12-11T03:46:16+00:00",
- "job_count": 25,
+ "fetched_at": "2026-12-12T03:39:30+00:00",
+ "job_count": 24,
  "jobs": [
   {
    "job_id": "0652C1D7B7",
@@ -350,23 +350,6 @@
    "published_at": "2026-10-27T00:00:00+00:00",
    "url": "https://apply.workable.com/j/C5AC9FC05B",
    "description_sha256": "81744c918b9c48cd983f99151d03624c6a2ef11da02d78883bd700337581e1a5"
-  },
-  {
-   "job_id": "CE5C24CBE2",
-   "lineage_key": "senior-staff-flight-software-systems-engineer@arlington-united-states",
-   "title": "Senior/Staff Flight Software Systems Engineer",
-   "department": "Mission Solutions",
-   "team": "",
-   "location": "Arlington, United States",
-   "secondary_locations": [
-    "Reston, United States"
-   ],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-25T00:00:00+00:00",
-   "url": "https://apply.workable.com/j/CE5C24CBE2",
-   "description_sha256": "d9572b4e862a72cf5f92a6d02cfe1d22b4d4fa2127db7c09b10e0a6e2abf20ba"
   },
   {
    "job_id": "CEE6417780",

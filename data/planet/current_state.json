@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-11T03:46:16+00:00",
- "job_count": 119,
+ "fetched_at": "2026-12-12T03:39:30+00:00",
+ "job_count": 121,
  "jobs": [
   {
    "job_id": "7377994",
@@ -756,21 +756,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8249630",
-   "lineage_key": "director-of-software-engineering-analytics@arlington-va",
-   "title": "Director of Software Engineering, Analytics",
-   "department": "Global Monitoring Solutions (SWE)",
-   "team": "",
-   "location": "Arlington, VA",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-13T19:27:15-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8249630",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8255417",
    "lineage_key": "senior-software-engineer@ljubljana-slovenia",
    "title": "Senior Software Engineer",
@@ -1023,6 +1008,21 @@
    "is_remote": false,
    "published_at": "2026-11-02T18:07:35-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8291896",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8300950",
+   "lineage_key": "senior-product-manager-disaster-wildfire@san-francisco-ca",
+   "title": "Senior Product Manager, Disaster & Wildfire",
+   "department": "Emerging Solutions (CG&C)",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-10-23T15:06:52-04:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8300950",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1308,21 +1308,6 @@
    "is_remote": false,
    "published_at": "2026-11-13T20:03:57-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8353172",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8354040",
-   "lineage_key": "inventory-operations-specialist@san-francisco-ca",
-   "title": "Inventory Operations Specialist",
-   "department": "Supply Chain",
-   "team": "",
-   "location": "San Francisco, CA",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-17T14:00:24-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8354040",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1641,21 +1626,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8429918",
-   "lineage_key": "space-systems-engineer-space-operations@berlin-germany",
-   "title": "Space Systems Engineer, Space Operations",
-   "department": "Space Operations",
-   "team": "",
-   "location": "Berlin, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-01T11:44:39-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429918",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8431599",
    "lineage_key": "global-head-of-customer-services-vp@arlington-va",
    "title": "Global Head of Customer Services (VP)",
@@ -1668,6 +1638,36 @@
    "is_remote": false,
    "published_at": "2026-12-01T11:33:49-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8431599",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8431751",
+   "lineage_key": "software-engineer@united-states-remote",
+   "title": "Software Engineer",
+   "department": "Infrastructure and Operations",
+   "team": "",
+   "location": "United States, Remote",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2026-12-11T14:05:35-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8431751",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8438943",
+   "lineage_key": "software-engineer@canada-remote",
+   "title": "Software Engineer",
+   "department": "Infrastructure and Operations",
+   "team": "",
+   "location": "Canada, Remote",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2026-12-11T14:05:38-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8438943",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1701,6 +1701,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "8458225",
+   "lineage_key": "intern-space-operations-collection-planning@san-francisco-ca",
+   "title": "Intern, Space Operations - Collection Planning",
+   "department": "Space Operations",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-11T15:23:08-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458225",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "8458229",
    "lineage_key": "intern-spacecraft-systems-engineering@san-francisco-ca",
    "title": "Intern, Spacecraft Systems Engineering",
@@ -1728,6 +1743,21 @@
    "is_remote": false,
    "published_at": "2026-12-08T17:52:53-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458233",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8458238",
+   "lineage_key": "intern-finance-accounting@san-francisco-ca",
+   "title": "Intern, Finance & Accounting",
+   "department": "Accounting",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-11T14:48:57-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458238",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

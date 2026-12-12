@@ -2,8 +2,8 @@
  "company": "capella",
  "source": "greenhouse",
  "board": "capellaspace",
- "fetched_at": "2026-12-10T01:03:26+00:00",
- "job_count": 13,
+ "fetched_at": "2026-12-12T03:39:30+00:00",
+ "job_count": 12,
  "jobs": [
   {
    "job_id": "6267593004",
@@ -156,36 +156,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "6284284004",
-   "lineage_key": "electrical-technician@louisville-colorado-united-states",
-   "title": "Electrical Technician",
-   "department": "Capella",
-   "team": "",
-   "location": "Louisville, Colorado, United States",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-09T01:47:53-05:00",
-   "url": "https://www.capellaspace.com/careers?gh_jid=6284284004",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "6284286004",
-   "lineage_key": "senior-spacecraft-technician@louisville-colorado-united-states",
-   "title": "Senior Spacecraft Technician",
-   "department": "Capella",
-   "team": "",
-   "location": "Louisville, Colorado, United States",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-09T01:45:13-05:00",
-   "url": "https://www.capellaspace.com/careers?gh_jid=6284286004",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "6284298004",
    "lineage_key": "staff-technical-program-manager@louisville-colorado-united-states",
    "title": "Staff Technical Program Manager",
@@ -198,6 +168,21 @@
    "is_remote": false,
    "published_at": "2026-12-08T17:12:42-05:00",
    "url": "https://www.capellaspace.com/careers?gh_jid=6284298004",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "6289699004",
+   "lineage_key": "senior-procurement-specialist@louisville-colorado-united-states",
+   "title": "Senior Procurement Specialist",
+   "department": "Capella",
+   "team": "",
+   "location": "Louisville, Colorado, United States",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-11T10:45:42-05:00",
+   "url": "https://www.capellaspace.com/careers?gh_jid=6289699004",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

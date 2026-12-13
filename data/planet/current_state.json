@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-12T03:39:30+00:00",
- "job_count": 121,
+ "fetched_at": "2026-12-13T02:12:56+00:00",
+ "job_count": 120,
  "jobs": [
   {
    "job_id": "7377994",
@@ -1668,21 +1668,6 @@
    "is_remote": true,
    "published_at": "2026-12-11T14:05:38-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8438943",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8448489",
-   "lineage_key": "intern-software-engineer-enterprise-ai@san-francisco-ca",
-   "title": "Intern, Software Engineer - Enterprise AI",
-   "department": "Corporate Engineering",
-   "team": "",
-   "location": "San Francisco, CA",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-10T20:14:30-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

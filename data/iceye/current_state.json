@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-12T03:39:30+00:00",
- "job_count": 189,
+ "fetched_at": "2026-12-14T02:08:29+00:00",
+ "job_count": 192,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -533,6 +533,21 @@
    "description_sha256": "f573343753c934f7251742e4d8a1c3b8a267877d3e06e48078deabbfa164b0e0"
   },
   {
+   "job_id": "2b8752ff-5849-4de9-a01d-b736ea4b163c",
+   "lineage_key": "global-source-to-pay-process-owner@espoo",
+   "title": "Global Source to Pay Process Owner",
+   "department": "Finance",
+   "team": "Finance",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-13T10:29:11.942+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/2b8752ff-5849-4de9-a01d-b736ea4b163c",
+   "description_sha256": "fef81f85d9159cf293f7da343e2e3f576513718bd9b698324494290f2b55af88"
+  },
+  {
    "job_id": "2dd441cd-718a-449b-9e5f-a9a0bbd91c23",
    "lineage_key": "fp-a-analyst@espoo",
    "title": "FP&A Analyst",
@@ -807,6 +822,21 @@
    "published_at": "2026-12-07T07:51:17.523+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/44f6dbe9-e401-4e56-b419-c40726855da0",
    "description_sha256": "f7851ff3123280bdf98122b6786fed6692a274c0cedc61dd8e886d3fe848e8d5"
+  },
+  {
+   "job_id": "452839e9-ae2d-4839-b6a0-65b9156d02c3",
+   "lineage_key": "component-risk-obsolescence-manager@espoo",
+   "title": "Component Risk & Obsolescence Manager",
+   "department": "Global Manufacturing Organization",
+   "team": "Global Supply Chain",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-13T10:19:04.837+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/452839e9-ae2d-4839-b6a0-65b9156d02c3",
+   "description_sha256": "a3c5c4d143cef9b6322bd7ffa2449b2dbb0df7d30877dd24b75228ca02392423"
   },
   {
    "job_id": "4684576e-929f-4a2d-a39d-bbf90c9f399d",
@@ -1862,6 +1892,21 @@
    "published_at": "2026-11-04T08:30:20.422+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/a758df0a-2db1-4c14-926f-2c87eaf33d6a",
    "description_sha256": "e05094d52d82a177f9bcbdafc64ee55cdc508513b2abac524d8fbee0f6533ce9"
+  },
+  {
+   "job_id": "a8458eff-8776-4e46-9e51-417011cb5858",
+   "lineage_key": "transformation-growth-partner@valencia",
+   "title": "Transformation & Growth Partner",
+   "department": "Global Manufacturing Organization",
+   "team": "Global Manufacturing Organization Management",
+   "location": "Valencia",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-13T10:01:32.882+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/a8458eff-8776-4e46-9e51-417011cb5858",
+   "description_sha256": "f5b36443b5cd490701af7878091d72e719293c38d7aaece82a9a72cb6fe8ab9b"
   },
   {
    "job_id": "a905295f-6d4c-4def-bddd-42deb123bfe0",

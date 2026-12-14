@@ -2,8 +2,8 @@
  "company": "helsing",
  "source": "greenhouse",
  "board": "helsing",
- "fetched_at": "2026-12-12T03:39:30+00:00",
- "job_count": 164,
+ "fetched_at": "2026-12-14T06:44:22+00:00",
+ "job_count": 165,
  "jobs": [
   {
    "job_id": "4125061101",
@@ -2448,6 +2448,21 @@
    "is_remote": false,
    "published_at": "2026-12-10T14:20:41-05:00",
    "url": "https://helsing.ai/jobs/5075155101?gh_jid=5075155101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5075907101",
+   "lineage_key": "proposal-strategist@washington-dc",
+   "title": "Proposal Strategist",
+   "department": "Campaigns & Programmes",
+   "team": "",
+   "location": "Washington, DC",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-13T23:05:16-05:00",
+   "url": "https://helsing.ai/jobs/5075907101?gh_jid=5075907101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

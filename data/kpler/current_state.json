@@ -2,8 +2,8 @@
  "company": "kpler",
  "source": "lever",
  "board": "kpler",
- "fetched_at": "2026-12-15T07:54:03+00:00",
- "job_count": 94,
+ "fetched_at": "2026-12-15T12:59:57+00:00",
+ "job_count": 95,
  "jobs": [
   {
    "job_id": "01b41ab1-7860-43b2-a0be-bc2c974b1686",
@@ -264,6 +264,21 @@
    "published_at": "2026-11-05T17:48:55.734000+00:00",
    "url": "https://jobs.lever.co/kpler/307e36e8-f4d9-49d9-8465-85ca9368b5e7",
    "description_sha256": "ec615eb23dbf6115d8fd3c9110a20c78e380f3b8e8c9e6b5e4880db5e6f423d1"
+  },
+  {
+   "job_id": "3855d063-0f35-4dde-bb66-ebccd16e790a",
+   "lineage_key": "deal-desk-advisor@dubai",
+   "title": "Deal Desk Advisor",
+   "department": "Commercial",
+   "team": "Revenue Operations",
+   "location": "Dubai",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "remote",
+   "is_remote": true,
+   "published_at": "2026-12-15T10:17:38.363000+00:00",
+   "url": "https://jobs.lever.co/kpler/3855d063-0f35-4dde-bb66-ebccd16e790a",
+   "description_sha256": "e13d311c52acd07b9f85ebcca47ed458a60a408f5b6cae24b9b2e1ce2558aed1"
   },
   {
    "job_id": "3aba2e72-9f7a-4ff7-bc57-902da0779c6c",

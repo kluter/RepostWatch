@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-15T07:54:03+00:00",
- "job_count": 196,
+ "fetched_at": "2026-12-15T12:59:57+00:00",
+ "job_count": 191,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -595,21 +595,6 @@
    "description_sha256": "11ed24adb45d623e63530300244b17a7039406418f501f39d0fc421951ada7b6"
   },
   {
-   "job_id": "307e5ecf-9033-424d-b6e5-39d0483e7f49",
-   "lineage_key": "senior-electronics-engineer-radar-payload-team@espoo",
-   "title": "Senior Electronics Engineer, Radar Payload Team",
-   "department": "Engineering",
-   "team": "Radar Payload",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-06-12T06:11:02.758+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/307e5ecf-9033-424d-b6e5-39d0483e7f49",
-   "description_sha256": "a5f13908e3f4cf066171a51c2d00bec3df6a6397a5a93a2149170b3ee3702a79"
-  },
-  {
    "job_id": "3177be0f-5997-45cf-bbdb-60b1c38543ea",
    "lineage_key": "harness-thermal-ait-engineer@valencia",
    "title": "Harness & Thermal AIT Engineer",
@@ -774,7 +759,7 @@
    "is_remote": true,
    "published_at": "2026-12-09T15:20:06.687+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/425331d7-d08d-4a40-9873-053287dc3ac5",
-   "description_sha256": "59b4b3fb7038985ef422d10ec2952abc258e4289eb71cc5b255462ce932fffc4"
+   "description_sha256": "c517a06b69dc8b9b709297d24349263961ad7925787d43153f68feb538aa01ee"
   },
   {
    "job_id": "42d95b7e-c150-4ebd-8814-5993dbafb921",
@@ -1295,21 +1280,6 @@
    "description_sha256": "66a9a1e01bfa9eb73b6af0b477fd48868fba7e5906b9453f1622fd487558cfeb"
   },
   {
-   "job_id": "6b325c6e-480e-4237-91bf-6e1e0e90ca76",
-   "lineage_key": "engineering-satellite-build-lead@valencia",
-   "title": "Engineering Satellite Build Lead",
-   "department": "Engineering",
-   "team": "SIGINT",
-   "location": "Valencia",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "OnSite",
-   "is_remote": false,
-   "published_at": "2026-09-29T13:41:53.677+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/6b325c6e-480e-4237-91bf-6e1e0e90ca76",
-   "description_sha256": "727bf610c24147f50c502d033b994c95ec4ff110d1f2d197bd3c19035cfdb310"
-  },
-  {
    "job_id": "6bbacedf-1114-4f9f-8713-ffe22b35eac8",
    "lineage_key": "software-ait-engineer-japan@tokyo",
    "title": "Software AIT Engineer - Japan",
@@ -1338,21 +1308,6 @@
    "published_at": "2026-11-23T16:40:46.777+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/6e365057-467d-4043-b160-64b4df544eb3",
    "description_sha256": "41d7ae23f593e5fdfbf1457bc8081dfa3bd57922608b60ee2ed94b02171f975d"
-  },
-  {
-   "job_id": "6e531bd0-02f1-4191-91dd-f16910246d23",
-   "lineage_key": "senior-rf-engineer-radar-payload-team@espoo",
-   "title": "Senior RF Engineer, Radar Payload Team",
-   "department": "Engineering",
-   "team": "Radar Payload",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-04-08T07:31:37.367+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/6e531bd0-02f1-4191-91dd-f16910246d23",
-   "description_sha256": "c83c32e24165aaf9150a34be29d4b1003e385890c73b5e71e99ffd7012b2804a"
   },
   {
    "job_id": "6f4bda4b-388e-40e5-b2ef-0e8a98eb18e3",
@@ -2062,8 +2017,8 @@
   },
   {
    "job_id": "af53e564-a0fd-460f-bb3f-9798795c6acd",
-   "lineage_key": "integration-technician-epps@munich",
-   "title": "Integration Technician - EPPS",
+   "lineage_key": "propulsion-production-technician-epps@munich",
+   "title": "Propulsion Production Technician - EPPS",
    "department": "Global Manufacturing Organization",
    "team": "Production Germany",
    "location": "Munich",
@@ -2073,7 +2028,7 @@
    "is_remote": false,
    "published_at": "2026-12-14T11:02:05.283+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/af53e564-a0fd-460f-bb3f-9798795c6acd",
-   "description_sha256": "d868902abaffbafedcc80e59fb483783b0e217a7d0cbda9ad29f4a5b6c0e1a37"
+   "description_sha256": "74338e1f3b880813004a3a4325c1f602cca2a2a724322e0eaebf19dd2fba0a05"
   },
   {
    "job_id": "b02ffc1c-503a-41e0-a693-b7e4ab9a45f6",
@@ -2306,21 +2261,6 @@
    "description_sha256": "39fd9254a62f87428a17aa2593a926de538facd6838541bc36f9a3d204ffbbfe"
   },
   {
-   "job_id": "c51065ca-6ecb-4ce9-9dcb-d48b397dabdd",
-   "lineage_key": "electronics-engineer-radar-payload-team@espoo",
-   "title": "Electronics Engineer, Radar Payload Team",
-   "department": "Engineering",
-   "team": "Radar Payload",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-04-08T07:30:17.430+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/c51065ca-6ecb-4ce9-9dcb-d48b397dabdd",
-   "description_sha256": "6cc767af7afca8265ef8481a30acfa8b47acd56c91c95faea0be3a6cb0fd87ce"
-  },
-  {
    "job_id": "c589bb54-3684-4fc0-a923-867f40023aec",
    "lineage_key": "senior-aocs-system-engineer@warsaw",
    "title": "Senior AOCS System Engineer",
@@ -2486,21 +2426,6 @@
    "published_at": "2026-10-14T08:03:41.247+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/ce2358dd-63dd-401e-9bbf-61a4b94ad170",
    "description_sha256": "324be3496764a4037a94aa89bf5a2af462ed0e35be2f6b76c13cd61dcce26417"
-  },
-  {
-   "job_id": "ce6b9391-c11e-4831-a3f8-39ebd6c23f39",
-   "lineage_key": "rf-engineer-radar-payload-team@espoo",
-   "title": "RF Engineer, Radar Payload Team",
-   "department": "Engineering",
-   "team": "Radar Payload",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-04-14T17:30:24.860+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/ce6b9391-c11e-4831-a3f8-39ebd6c23f39",
-   "description_sha256": "53d6361fa27a7b27de3f26af751d4bef03e4b6b8e20502eee84650c9cb216aaf"
   },
   {
    "job_id": "cf5aef51-a500-4e06-895e-c2bc9be02bbf",
@@ -2700,7 +2625,7 @@
    "employment_type": "FullTime",
    "workplace_type": "OnSite",
    "is_remote": false,
-   "published_at": "2026-12-07T15:45:37.033+00:00",
+   "published_at": "2026-12-15T10:26:58.853+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/e1f46ed3-7938-49da-9486-5bd1ec99d6e1",
    "description_sha256": "40e995e5f79355394e3e5887931f94bc8781364b920f52892d13ca61d527cde2"
   },

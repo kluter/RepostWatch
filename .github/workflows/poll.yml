@@ -36,10 +36,10 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: pip install -r bot/requirements.txt
 
       - name: Poll feeds
-        run: python poll.py
+        run: python bot/poll.py
 
       - name: Commit updated data
         # run even if a company failed, so one dead feed can't freeze everyone else's data;

@@ -28,7 +28,7 @@ from urllib.request import Request, urlopen
 from defusedxml import DefusedXmlException
 from defusedxml.ElementTree import fromstring as xml_fromstring
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent   # repo root: bot/ sits one level down
 DATA_DIR = ROOT / "data"
 GEOCACHE_PATH = DATA_DIR / "geocache.json"
 

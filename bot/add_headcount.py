@@ -4,8 +4,8 @@
 Headcount is never automated (see README); this just keeps hand-entered
 lines well-formed.
 
-    python add_headcount.py iceye 720 --source revelio
-    python add_headcount.py iceye 750 --source linkedin_estimate --date 2026-07-01
+    python bot/add_headcount.py iceye 720 --source revelio
+    python bot/add_headcount.py iceye 750 --source linkedin_estimate --date 2026-07-01
 """
 
 import argparse

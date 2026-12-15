@@ -6,7 +6,7 @@ before tracking began. The dashboard's severity rules use the earliest of the
 tracked publish date and any noted first_seen, so long-lingering roles get
 flagged honestly, with the claim recorded as its own event.
 
-    python add_note.py iceye --title "Forward Deployed Geospatial Engineer - SAR Intelligence, Berlin" \\
+    python bot/add_note.py iceye --title "Forward Deployed Geospatial Engineer - SAR Intelligence, Berlin" \\
         --location Berlin --first-seen 2026-02-01 --source linkedin_observation
 """
 

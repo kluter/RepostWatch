@@ -7,5 +7,6 @@
 *.ico binary
 
 # The event logs are append-only; on merge, keep lines from BOTH sides instead of
-# conflicting, so a local run and the bot's run reconcile automatically.
+# conflicting, so a `git pull --rebase` over the bot's new polls never stops on them.
+# This only stacks lines, it does not dedupe: never poll locally into data/ (see README).
 data/**/events.jsonl merge=union

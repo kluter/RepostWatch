@@ -741,8 +741,8 @@
         const factRow = (k, v, help) => h("div", { class: "row", title: help || null },
             h("dt", {}, k), h("dd", {}, v instanceof Node ? v : String(v)));
 
-        // dark/black logos get inverted to white on the dark sidebar; colored logos
-        // (logo_invert: false in config) are only brightened so they keep their hue.
+        // every logo is rendered as a white silhouette on the dark sidebar; with
+        // logo_invert: false in config the file is shown untouched.
         const logo = h("img", {
             src: cfg.logo || `assets/companies/${slug}.png`, alt: `${cfg.name || slug} logo`,
             class: cfg.logo_invert === false ? "logo-keep" : "", "data-co": slug,

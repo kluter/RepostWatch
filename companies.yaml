@@ -11,8 +11,8 @@
 #             lever      -> account slug            (api.lever.co/v0/postings/{board})
 #   name / website / facts / partners: shown in the dashboard sidebar (all optional).
 #   logo:   only needed for a non-default file; assets/companies/{slug}.png is picked up automatically.
-#           Logos should be dark-on-transparent (they are inverted to white on the dark panel).
-#   logo_invert: false keeps a coloured logo's hue instead of inverting it (just brightened).
+#           Use a transparent background: the dashboard renders every logo as a white silhouette.
+#   logo_invert: false shows the logo exactly as the file is, colours included.
 - slug: iceye
   ats: ashby
   board: iceye

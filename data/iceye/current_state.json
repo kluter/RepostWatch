@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-15T12:59:57+00:00",
- "job_count": 191,
+ "fetched_at": "2026-12-15T22:35:20+00:00",
+ "job_count": 187,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -15,7 +15,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-24T14:16:49.785+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
    "description_sha256": "4e2cd2abf9dd5397f4fdd54f477f2c7b2b159b8f3a13eab7f924aa7b3cda2114"
@@ -30,7 +30,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-04T12:31:39.832+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/055f1bb1-950b-4560-ba08-40299accb330",
    "description_sha256": "db37a2c0ff1cbc0f7a8072711bef7c8195fda9eb0167d1af587c5d18349599ee"
@@ -45,7 +45,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-06-25T09:37:15.157+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/06f113d6-1702-4346-9369-97d70d68738b",
    "description_sha256": "bf2d0e55135e31b6e441c20007edc959412e0a1c1dedfc38ad81570138f853d1"
@@ -66,21 +66,6 @@
    "description_sha256": "d004f45d45b90aa41ba523319c50d0e3657cf1abd33add3bfef4ee372142245a"
   },
   {
-   "job_id": "09ff648d-b16a-46f4-8258-052fea06502f",
-   "lineage_key": "senior-ap-specialist-senior-supplier-finance-specialist@warsaw",
-   "title": "Senior AP Specialist (Senior Supplier Finance Specialist)",
-   "department": "Finance",
-   "team": "Finance",
-   "location": "Warsaw",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-11-23T15:57:21.133+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/09ff648d-b16a-46f4-8258-052fea06502f",
-   "description_sha256": "75adcc1aa3cc2072665306f8e3f842f5917524b9eb56cfa2782a815634368be8"
-  },
-  {
    "job_id": "0a262d9e-0837-45d1-93a6-50329b964935",
    "lineage_key": "qa-engineer-sovereign-ground-systems@espoo",
    "title": "QA Engineer - Sovereign Ground Systems",
@@ -92,7 +77,7 @@
    ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-09T12:22:12.308+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/0a262d9e-0837-45d1-93a6-50329b964935",
    "description_sha256": "327e77ac08e2f9f479a99ca8e31568b71ca217b0897b7fa20479294420a38693"
@@ -107,7 +92,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-23T14:17:53.826+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/0b21baf2-aca9-49d5-8a8e-d49803845f14",
    "description_sha256": "f1c9e3e9b68ca22184d007c99f3b0507ce4eba700be90da24ae6d26c5d80e1cb"
@@ -182,7 +167,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-10-07T12:23:00.019+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/0ec684ef-3442-4bd5-bc10-3d7e415c8a85",
    "description_sha256": "9e4d614c196ff1cadc93e355d83ea703a6bc4b3b9ad125af4ccc6af184fda3d1"
@@ -197,7 +182,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-14T13:56:27.431+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/14d645f7-56c1-4834-ad04-32d5f0405669",
    "description_sha256": "a66331a2edd84fb3458a862e9b6fd7547199eac58cc2d6e342787225a1b69f4c"
@@ -212,7 +197,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-10-12T13:31:31.632+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/15151504-9995-4025-9d94-a31ef624a838",
    "description_sha256": "4efa48031d4c9b96f4ace7f30c507cb9417fc41a8ca1a15def00bb542638a72e"
@@ -242,7 +227,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-12T14:58:15.439+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/16540ac0-553b-46fc-9e40-cf2b94676845",
    "description_sha256": "31b513a8d3d7508c3a89d813b80eff02082daa024a9c3de0d4de7852f79ead09"
@@ -272,7 +257,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-08-06T10:28:27.747+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/19d29db2-9a39-4e9b-967a-c63105c1eeaa",
    "description_sha256": "01eafcb09671328f8e5f2dcac9fec3d6784674b8901778a62b8f9110ac3ae621"
@@ -287,7 +272,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-19T11:19:26.661+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/1ad8ffe4-7981-43a6-8395-fd5a8040937f",
    "description_sha256": "d6e8d217fd62accb3d99435b185c0e58df052e03fcc1857e757f2686955dd5e2"
@@ -302,25 +287,10 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-04T16:05:17.119+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/1b8939d2-4db1-46b8-97ed-a5cc248ad67c",
    "description_sha256": "2e0d5975c5eb7d0630671585d25cf2f6e188f2f002107bc6fa6e9266ed637b69"
-  },
-  {
-   "job_id": "1bf1edd5-1fc2-4e9b-a6d6-f0b34bda1fcc",
-   "lineage_key": "senior-ap-specialist-senior-supplier-finance-specialist@espoo",
-   "title": "Senior AP Specialist (Senior Supplier Finance Specialist)",
-   "department": "Finance",
-   "team": "Finance",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-11-24T11:53:19.083+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/1bf1edd5-1fc2-4e9b-a6d6-f0b34bda1fcc",
-   "description_sha256": "d3b1d7e503a5a57800573b160a72f55a6785d2c4fc276de41d5758711c84ae01"
   },
   {
    "job_id": "1dd48b2e-7a42-42bb-8731-f9fc8b32c528",
@@ -332,7 +302,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-10-21T13:52:00.117+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/1dd48b2e-7a42-42bb-8731-f9fc8b32c528",
    "description_sha256": "3675d3815cf456ca5d0da80ae2ef4f9a7a8f02823dde007ef997af5dc7af6b35"
@@ -347,7 +317,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-09-29T11:57:45.151+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/1e29609f-111a-453f-a557-bac520a88783",
    "description_sha256": "469628cf4adfc012334aa160b7e503dccdd78f03159b63450b65c1badd5b8e0b"
@@ -377,7 +347,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-06-02T08:05:25.484+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/1ffce4d4-4088-4336-9007-622dc10399fb",
    "description_sha256": "2be8740c61899be97b4abf1bbdae517f86c0a0b43dec3da580523c0a82c9b732"
@@ -407,7 +377,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-04-13T16:12:46.683+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/2048d1e8-7667-466a-a72a-d754cbcb42f2",
    "description_sha256": "7f99983f603ab05ffd206dd45834c7545a5e77f0a5f8020c9b73e25054df9fba"
@@ -422,7 +392,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-10-15T08:51:54.185+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/20f2a26f-9f84-4ece-b366-a5221fb8fc0d",
    "description_sha256": "a129cf611917ea4ab0c4d76858684dfeb89c6df6d1337c568cc574df47fde167"
@@ -452,7 +422,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-08-21T12:08:47.716+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/21b391ff-d574-48ec-8ca6-2bc0b97e9dd8",
    "description_sha256": "9efadeb4704765e03ff78324047ad3cd31e8e25ddb46a8edee6d379b1ec49fe6"
@@ -467,7 +437,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-02T09:16:21.307+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/2402c412-9942-4b61-8295-82c644bd6782",
    "description_sha256": "a7186bd176d063a0c402804b1682d00f46068bcaa78ef71084a4a1d7ff9af3fa"
@@ -482,7 +452,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-23T09:10:38.655+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/2741fc53-8979-47ff-9c7e-4b7ef9de81e4",
    "description_sha256": "8ed0ba8a815c5e6af4fb6d8ce234d1551a7b9820415c0de1043bb7a9697420a7"
@@ -497,7 +467,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-10-19T18:16:53.357+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/28910d93-1651-4b52-b724-02bd48024027",
    "description_sha256": "80998635e99b69c0457c0d468fe71777fa308fab68669754deb0fdbc3799d7b3"
@@ -512,7 +482,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-07-13T19:19:43.575+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/2a7fa616-d6b3-469d-a724-73150c417fac",
    "description_sha256": "37cbf51bc4b1a26b5d9c8aee5b32e63e7f47706111323e78d410dddd279138a2"
@@ -542,7 +512,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-23T07:38:09.644+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/2b6f4ed5-daee-4c4e-aa8f-1a441b600c45",
    "description_sha256": "f573343753c934f7251742e4d8a1c3b8a267877d3e06e48078deabbfa164b0e0"
@@ -557,7 +527,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-13T10:29:11.942+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/2b8752ff-5849-4de9-a01d-b736ea4b163c",
    "description_sha256": "fef81f85d9159cf293f7da343e2e3f576513718bd9b698324494290f2b55af88"
@@ -574,7 +544,7 @@
    ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-09T15:03:15.405+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/2dd441cd-718a-449b-9e5f-a9a0bbd91c23",
    "description_sha256": "c5b2111e669530cded839650fa7f5fa9f90800981e1b1db1db92d6fcd4ff088d"
@@ -634,7 +604,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-05-25T19:10:18.945+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/34f68a39-6743-4af1-ae67-bd0ef78c904e",
    "description_sha256": "38ee8a0e9d613a3e005f1004e0ee87954a767993a74aca145db44bbe21d523e5"
@@ -666,7 +636,7 @@
    ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-04-20T08:30:26.834+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/37ce25c9-e16c-45d7-8891-f808c76e1102",
    "description_sha256": "3a3a755a91720312751954f7b8aed0dcc82c0836935d34155025ced3a7acacc3"
@@ -681,7 +651,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-27T15:11:24.155+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/3ade39fd-352f-43b0-8ac3-b928f5c386c4",
    "description_sha256": "912663316a2d86940f7611df8fc668d90606119108c3bfb0dddb3e1dcd16a72c"
@@ -696,7 +666,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-10T15:39:11.892+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/3b2cdeac-3d89-432f-bbb0-b40b48fac409",
    "description_sha256": "5a9a13a9bd13396730c8c29841c3fcd0783e98af955f142128b4489809a20576"
@@ -726,7 +696,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-06-24T16:16:41.423+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/3eb0f7b1-ab19-4d41-b633-dfeea0990086",
    "description_sha256": "eb26642810f668ad0e5779dc9d63b5c81dcbdeb41b186dc3533712a63dd8e00e"
@@ -756,7 +726,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-09T15:20:06.687+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/425331d7-d08d-4a40-9873-053287dc3ac5",
    "description_sha256": "c517a06b69dc8b9b709297d24349263961ad7925787d43153f68feb538aa01ee"
@@ -786,7 +756,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-09T16:26:23.183+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/431baaab-347b-485b-a52a-67d18dcbc2be",
    "description_sha256": "55d7d9e38869cff3b500265fe5eade3fe988509085a05cdfa5f288e0ea7e9812"
@@ -803,7 +773,7 @@
    ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-10-06T09:21:12.922+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/4470b416-a308-41a3-a967-293389b62beb",
    "description_sha256": "d1aed79f34a0f70f470c9b1493c8eb31983a9b27dfb8c9d8eb2b38ec002e1079"
@@ -833,7 +803,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-07T07:51:17.523+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/44f6dbe9-e401-4e56-b419-c40726855da0",
    "description_sha256": "f7851ff3123280bdf98122b6786fed6692a274c0cedc61dd8e886d3fe848e8d5"
@@ -863,7 +833,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-09-17T07:10:12.980+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/4684576e-929f-4a2d-a39d-bbf90c9f399d",
    "description_sha256": "8a7a9a398a0512668542791f9a7e265e2ba47ac46c05b3c8eca4ac4ddca38b14"
@@ -878,7 +848,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-10T09:46:52.642+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/46e20f89-4110-4db0-839f-4b5994b0e14f",
    "description_sha256": "accc3162246b7426fb7f63d6bcfde3c76edcb87dbaf88338174eee0e93937bfe"
@@ -893,7 +863,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-24T12:12:09.126+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/46ea76b4-d6d3-4609-a311-0a39781403ed",
    "description_sha256": "d1b9176987395d758300fb345ab5c4741143b2fbabb4b2505c7bf014a73dc605"
@@ -908,7 +878,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-08-14T09:15:45.525+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/471cf438-9c29-4167-9c18-be4cc5f4e115",
    "description_sha256": "41f75b3787cba4b70c9429e3e74bcfc0dbce16d52c6ecf983ceb0d0f5d33e578"
@@ -953,7 +923,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-23T16:59:52.057+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/4abdc8a8-5bc1-4378-9a16-378e1e6da262",
    "description_sha256": "a08ca0a2389f3d077342508787c0bdfc1b0639b545849d477eb8ddd4a3d1b416"
@@ -968,7 +938,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-03T11:47:12.532+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/4ad31f8f-f544-4883-99bb-ddbb35c12ab2",
    "description_sha256": "8d4a3f3438f61178c48c2d9cf800b9d3febb001a00874316ba2aaaea606476ee"
@@ -985,7 +955,7 @@
    ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-10-14T09:00:20.664+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/4c630f65-1093-4a4a-a106-41cb47de7fa2",
    "description_sha256": "ca24f948c635173df5e3bd666c11749374a83a5dec07693269594bdcfc3c3d2d"
@@ -1021,21 +991,6 @@
    "description_sha256": "c098bd207c772b68ba3d7dc34035f4126a84556a32e486c02a1f151d7cc2d31c"
   },
   {
-   "job_id": "511f26c8-63cf-4689-9d8c-3abc7c0410e6",
-   "lineage_key": "director-learning-talent-development@espoo",
-   "title": "Director, Learning & Talent Development",
-   "department": "Operations",
-   "team": "Operations",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-10-14T11:43:56.711+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/511f26c8-63cf-4689-9d8c-3abc7c0410e6",
-   "description_sha256": "732e41980138b4a6b4015bad0ee6f40a781a219d19defbc61741726468f572a8"
-  },
-  {
    "job_id": "51a5d21b-80e2-420f-b7e2-ff031b42e836",
    "lineage_key": "staff-lead-product-designer-design-system@espoo",
    "title": "Staff/Lead Product Designer, Design System",
@@ -1045,7 +1000,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-08-20T11:34:52.186+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/51a5d21b-80e2-420f-b7e2-ff031b42e836",
    "description_sha256": "10b3c735e49594186ecdf01ec2b52b9ae050719d3ef39b16c04947760ea5083e"
@@ -1075,7 +1030,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-24T14:28:01.459+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/5613d6f6-24be-4ebf-9b0e-a2284fd21650",
    "description_sha256": "ef5dd5ff5f6019f0780f0982fee984e535f60c02c6122d0b077cad541d1a97a2"
@@ -1090,7 +1045,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-04-28T13:13:51.694+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/5bc4767f-7ae6-429a-a784-a9d260680462",
    "description_sha256": "79a7864f6be4e0f7bbdf1267c18215530c805ffe88998bcd478bc91fb7524c95"
@@ -1105,7 +1060,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-10T11:15:54.202+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/5befc085-a80e-4586-bf99-9a49450163ba",
    "description_sha256": "0c61928f3885216c6a72054c9ece649a1599d29ca893b25d99b32a0adcf126f6"
@@ -1120,7 +1075,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-07-13T19:14:52.436+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/5d1c9124-8b45-4b12-b3b4-8e91168afbbc",
    "description_sha256": "abb5533871bb7e3467edc685f4f5cc2141e9b2a93cbe198222555a6e20353bdb"
@@ -1135,7 +1090,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-10-05T10:38:53.035+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/5e2a3b45-7342-4f01-ba0b-330abe99f89e",
    "description_sha256": "8c5c751f74cb4be631bc3af018feb51d1ea73c3166e978752a61853d23200e99"
@@ -1182,7 +1137,7 @@
    ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-03T20:16:41.757+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/65672a82-d0bd-4f86-99d6-5d35432453fd",
    "description_sha256": "bac4f6de43a75974fdbbf2716fcbfc81d3f5ec7684572b42bb6411494c1e4bec"
@@ -1212,7 +1167,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-12T17:43:23.117+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/67928e92-3ef8-4028-83f5-325a420a0973",
    "description_sha256": "aa5936840832edcbdcc9baa3e9857c82cdb855407d40480b91ac490c0e26f105"
@@ -1227,7 +1182,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-09T03:25:48.364+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/67b84d2a-1f66-473a-b24c-b7ba35f02fe5",
    "description_sha256": "81743579a0c4de526e90f69b9ff9b51cfbff7a3f3614f651d1a2468cab389897"
@@ -1242,7 +1197,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-25T18:25:55.584+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/68505c4a-7251-4f06-90d4-51da45c27cce",
    "description_sha256": "37435aa62ab4bc6392cc8a8947413fa27cb4701d93bfff432e120862aa1071df"
@@ -1274,7 +1229,7 @@
    ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-11T12:13:18.537+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/6b02dba6-03aa-455d-b30e-ac23db3bbf5f",
    "description_sha256": "66a9a1e01bfa9eb73b6af0b477fd48868fba7e5906b9453f1622fd487558cfeb"
@@ -1289,7 +1244,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-02T08:04:14.302+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/6bbacedf-1114-4f9f-8713-ffe22b35eac8",
    "description_sha256": "1660cb6e6013ea694e05daca178fc708ee30607e28a270bab748e673bc9e4f2b"
@@ -1319,7 +1274,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-27T13:52:04.808+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/6f4bda4b-388e-40e5-b2ef-0e8a98eb18e3",
    "description_sha256": "a85043be38748cac92233155a68838e7e8fb61b285cd115a5717c6da322da59a"
@@ -1342,22 +1297,22 @@
    ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-10-23T09:51:55.809+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/6f4c8c5f-a335-4828-8826-e93e02700b34",
    "description_sha256": "044ad7920eb2fe4a218a06bb43397c8485d6ace40aecc88ecebb58b502716d0a"
   },
   {
    "job_id": "6ff3a63c-29b2-4652-83df-6546a875804e",
-   "lineage_key": "senior-electronics-engineer@warsaw",
-   "title": "Senior Electronics Engineer",
+   "lineage_key": "senior-electronics-engineer-embedded-electronics-hardware@warsaw",
+   "title": "Senior Electronics Engineer (Embedded Electronics Hardware)",
    "department": "Engineering",
    "team": "Attitude and Orbit Control System Hardware",
    "location": "Warsaw",
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-08-17T13:52:47.633+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/6ff3a63c-29b2-4652-83df-6546a875804e",
    "description_sha256": "c952966b6a0951f32f9fd0c91e1974a88010b6f48400eba51778a325dcbf2dc0"
@@ -1387,7 +1342,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-11T12:05:20.487+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/70f4bfc4-d4f9-46b0-a556-f82c710d6100",
    "description_sha256": "32e8e2a65cbc735b7cdcb5b2c9be0a07adfe6cf1cf05cc07b7cea994219e04da"
@@ -1402,7 +1357,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-10-28T11:51:22.313+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/71e209c3-f5ee-4267-8351-a68adac0b564",
    "description_sha256": "c7bb1cbff0fe83def5117c351c5e8f33e60ac9ff068ce69213b39be8694d0a35"
@@ -1447,7 +1402,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-06-10T08:09:37.953+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/76565bc2-919e-4acb-aa0a-96b93d3f4c39",
    "description_sha256": "e483a81732c0ab3e6aa098ab0dc803facd85e6a03daa4ea334cfd0a44420624d"
@@ -1462,7 +1417,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-12T17:05:58.105+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/77a37ccc-5fc4-4978-9882-e40436959d16",
    "description_sha256": "d24171bc10ad6e4dd870db1023105ba91b66afb96a15ba9d01328c9792f8c1cb"
@@ -1477,7 +1432,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-04T16:05:28.513+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/7a3f2f78-0cff-4956-9e83-21786d69a8dd",
    "description_sha256": "586434d66526c06f3b92811755b26d87362d3e3d04f00fdba6b54d2433dbb25a"
@@ -1492,7 +1447,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-02T07:51:49.490+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/7aa39b54-aa85-477f-962d-ce5925e554b4",
    "description_sha256": "631ae74815d78d91ed58423140d145c97b0525d2b8f2dbad40f5c4b55c175fa6"
@@ -1507,7 +1462,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-08T16:53:18.934+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/7b6576da-319d-4819-8aff-945974181b3b",
    "description_sha256": "3e00f00f8bd6729fe1727be306c76294c7b36052962f37148fbfa02640db7682"
@@ -1522,7 +1477,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-30T15:26:03.870+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/7cea5b4d-0431-4c60-b1e3-1d3d2b4ed9b0",
    "description_sha256": "a031f5a133900cb6500137d1b17296fcbd7e54b78590745c9fc279c75b543aff"
@@ -1537,7 +1492,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-06-01T11:19:46.709+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/7e1be691-32b2-4a35-9338-8fec83b67c55",
    "description_sha256": "508fdae7498f00268437b2133842bcd5e0dd9e101ef601bac8d94268ef19f01d"
@@ -1552,7 +1507,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-08-20T07:03:43.689+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/7efd1aea-7d35-4d3f-9ee1-01ca355f0f39",
    "description_sha256": "d4a5161073c3957f3b0d9014687c78c90e9456e9a8d004c75cb64d8a107e842d"
@@ -1582,7 +1537,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-08-21T11:28:12.084+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/8096ddfe-64c4-4555-87ad-45c4e9dc09cd",
    "description_sha256": "b816c8f2a7d28a3eefaefcc3ee319d8c5e2290f9086312566829a5aa68ecaa03"
@@ -1634,8 +1589,8 @@
   },
   {
    "job_id": "882b18aa-ac3a-4fb8-814c-a065343306c4",
-   "lineage_key": "lab-manager-epps-and-telescope@munich",
-   "title": "Lab Manager (EPPS and Telescope)",
+   "lineage_key": "lead-maite-facility-epps-and-telescope@munich",
+   "title": "Lead MAITE Facility - (EPPS and Telescope)",
    "department": "Global Manufacturing Organization",
    "team": "Production Germany",
    "location": "Munich",
@@ -1661,21 +1616,6 @@
    "published_at": "2026-10-05T07:28:44.750+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/89154c8e-6501-4012-b71b-8c6711588ffb",
    "description_sha256": "afe20f6220d1d2aa64298e83a364b24cbfff8ebe0e3feb2058d76cc081daefe9"
-  },
-  {
-   "job_id": "8bb9b7f6-bcc1-488f-8d3b-c03535d5888d",
-   "lineage_key": "senior-manager-total-rewards@espoo",
-   "title": "Senior Manager, Total Rewards",
-   "department": "Operations",
-   "team": "Operations",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-10-15T11:27:20.229+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/8bb9b7f6-bcc1-488f-8d3b-c03535d5888d",
-   "description_sha256": "297dcbc95721c09f6ec293a0adf787297bdb0a8c5b1611ff5f8ad0e511e237c2"
   },
   {
    "job_id": "8bbb61b2-e417-4d48-b6e2-45843174e21c",
@@ -1704,7 +1644,7 @@
    ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-09T12:21:43.489+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/8d4214f4-ee4a-4c8b-921d-ff08c00a4ffa",
    "description_sha256": "917e4b050ffd83326817185eeeed7656179211ee5312fd7274fa55b728e06901"
@@ -1736,7 +1676,7 @@
    ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-08-06T10:04:51.111+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/9291f281-9da4-482b-a7ce-bb6775668b3b",
    "description_sha256": "74ab8c536e38b18812d3e29de2f9c8826e719995b82b72507780bb937471b236"
@@ -1796,7 +1736,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-08T10:10:17.774+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/948517be-7169-46d5-a640-6c81fa7aaf3f",
    "description_sha256": "2683bb3d2b25ba97a179e8d85c3a75dbb5264fb90c0890b4a9e3ea1f5e7f6989"
@@ -1826,7 +1766,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-10-26T13:57:46.752+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/9c37d56f-492b-4167-809a-ebb61ef7d793",
    "description_sha256": "646b89dc6fd384cc067fb913b901468b0574962565b33cf5130179b452956404"
@@ -1871,7 +1811,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-16T13:55:29.970+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/a6db612f-b49f-4be4-a4d4-7639649a1cf7",
    "description_sha256": "f1a8f6720e6ef381928eafa5b1f0cb4ff7ba326d1a9a652c1b0a9bb6d4540875"
@@ -1888,7 +1828,7 @@
    ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-04T08:30:20.422+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/a758df0a-2db1-4c14-926f-2c87eaf33d6a",
    "description_sha256": "e05094d52d82a177f9bcbdafc64ee55cdc508513b2abac524d8fbee0f6533ce9"
@@ -1903,7 +1843,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-14T11:44:18.765+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/a7593d62-d5d5-4e15-b344-5d4eb334e293",
    "description_sha256": "9edc9df19a43a1dce53bd54814e14efc920be509462070c9479f326c784af623"
@@ -1918,7 +1858,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-13T10:01:32.882+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/a8458eff-8776-4e46-9e51-417011cb5858",
    "description_sha256": "f5b36443b5cd490701af7878091d72e719293c38d7aaece82a9a72cb6fe8ab9b"
@@ -1948,7 +1888,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-10-13T06:45:54.833+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/aa018e95-2d0b-4cff-b701-78f602f55927",
    "description_sha256": "a28c8da20929b22534643d8ba6b6115050b8c6e87e46573fa718d8c4b4b6c720"
@@ -1963,7 +1903,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-03T14:59:36.176+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/aa2dfe2f-a9aa-4f53-ac17-427b23dc5278",
    "description_sha256": "5299c96e9d0cc8b4c8b9ab171a573041cd18f51ebc3d54ace57723cbe463551e"
@@ -1980,7 +1920,7 @@
    ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-04T12:10:34.766+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/ab590e00-9074-4872-969e-36f2f5369f1a",
    "description_sha256": "f2ef0908ace819d35b4ae0e5ef25829221980bf80854447aeac13177364a9366"
@@ -2028,7 +1968,7 @@
    "is_remote": false,
    "published_at": "2026-12-14T11:02:05.283+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/af53e564-a0fd-460f-bb3f-9798795c6acd",
-   "description_sha256": "74338e1f3b880813004a3a4325c1f602cca2a2a724322e0eaebf19dd2fba0a05"
+   "description_sha256": "6b5a86942ab275b37aab932cd787c96f937c60ea55d5264eb68ad6e28d3034ce"
   },
   {
    "job_id": "b02ffc1c-503a-41e0-a693-b7e4ab9a45f6",
@@ -2040,7 +1980,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-11T13:56:19.716+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/b02ffc1c-503a-41e0-a693-b7e4ab9a45f6",
    "description_sha256": "be69b3d9d8900204280275e5cdf02b186c9e6cac8baf7245006ec78d489a3e78"
@@ -2085,7 +2025,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-09-29T15:25:31.420+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/b4432ff0-6b94-4630-a7f6-833415ae7d63",
    "description_sha256": "3da70c30e08660f7c9a2000da2f15bc4b65d776c75f01d2d133164162fa695ca"
@@ -2115,7 +2055,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-10-19T07:05:58.649+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/b6afce4f-317c-4154-82c6-dcd5fa9895ae",
    "description_sha256": "e0a83d2abdf6f071bb82e74006dba3b335902ca40c1d81d36bda99ccdf84389d"
@@ -2130,7 +2070,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-04T15:22:06.914+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/b6c72b2a-d448-4722-9ab8-4d608e3f7dd6",
    "description_sha256": "aaa985337fe4c72b8eff7a9ab2fc663635682f49e70de196c4dbadc9d352c7b5"
@@ -2145,7 +2085,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-11T05:53:22.539+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/bcb9940b-58cd-4c23-8671-7b67f011d07d",
    "description_sha256": "9a61af06b86689744832e74bb2f45d6ae79f08d521127fcb352ab7d959c68b59"
@@ -2175,7 +2115,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-10-12T13:49:02.079+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/bd3c5426-8a06-409b-b7f6-975112bbd958",
    "description_sha256": "417e9cb8dcd75ae9f07bb46733cc17335cd9f9493bdf1c2bbf9ccc39d2a6ed36"
@@ -2190,7 +2130,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-06-12T15:39:07.358+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/be2a2c66-275f-41b9-acc1-9073b27bfce8",
    "description_sha256": "cddc810be19771034b63a437536803b6ce58852230b2e1247c4184b6a807d17a"
@@ -2225,7 +2165,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-10-27T05:00:24.104+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/c1468ba6-40e3-4247-803f-8e5b951f208e",
    "description_sha256": "1360370080b19d22785c963767e5e33a853469c1c81555741b5ea6cde415da02"
@@ -2270,7 +2210,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-07-27T11:57:38.414+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/c589bb54-3684-4fc0-a923-867f40023aec",
    "description_sha256": "b465096867c4c77b2d5e5dadb263beddea0c54eafc6976e5be87956c32b7f09e"
@@ -2300,7 +2240,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-08T09:13:30.430+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/c880a66c-e686-4623-ac28-72926d73f06d",
    "description_sha256": "d19cf956e7488a64ccfad39645476c8f3a89c2d8802f1570a30b3220e10fa845"
@@ -2330,7 +2270,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-23T16:00:09.897+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/cb818b4c-b021-421a-8464-e4d60b41d62e",
    "description_sha256": "7b55af5a51635b7d96a271e8165ee9e5d8fbe2824bb0e41d5565270b61c0170a"
@@ -2345,7 +2285,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-07-20T06:01:05.344+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/cc0b017f-f910-4e64-9dd6-4b4da5538089",
    "description_sha256": "3623aaa42d3cf15507286af01b306e292156a18622b8ce45eb6f0e1321425afc"
@@ -2360,7 +2300,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-10-23T13:16:53.059+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/cc3bb0b2-e389-4059-8984-41c09a6aed4a",
    "description_sha256": "283685085745ada5941b73b17f1b84892a3e9d6843761cef971c909caa85c3d4"
@@ -2375,7 +2315,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-08-11T13:51:36.313+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/cd035996-66ce-478b-beb9-d42a69293946",
    "description_sha256": "65ebcec7a89f853ca681f8be30c1518d2180a888c5db27cf8dd9f53f13c072a0"
@@ -2422,7 +2362,7 @@
    ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-10-14T08:03:41.247+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/ce2358dd-63dd-401e-9bbf-61a4b94ad170",
    "description_sha256": "324be3496764a4037a94aa89bf5a2af462ed0e35be2f6b76c13cd61dcce26417"
@@ -2454,7 +2394,7 @@
    ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-04-08T07:32:56.461+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/cf6ba0e9-a750-4ee7-9b0a-8cb519cb7c39",
    "description_sha256": "1e1fa20838aaa659f467658b0e57f1c27abb133e0dcc0751f8957a13dcc40a72"
@@ -2469,7 +2409,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-08T17:02:44.573+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/cfc19497-d4ed-465d-9b7d-e2ed114c4ba4",
    "description_sha256": "c4bcb6dda65089d73e1e4cccc2161f34e4445c85eb6ca247e8a446850bb689dd"
@@ -2514,7 +2454,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-09-27T10:22:16.749+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/d99923a8-6a54-4968-9468-74dd064b953c",
    "description_sha256": "da31094a1450cc1af2e25339427dd70604660793cd0e11189964099c9e3a1147"
@@ -2531,7 +2471,7 @@
    ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-10T15:33:28.262+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/d9af7181-4e5c-4ab4-9bca-db371c5c19d6",
    "description_sha256": "d7eb4953d72fa29d31e28a630e85890ca195572b6d8d2b4c141a1940393a0976"
@@ -2546,7 +2486,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-08-10T07:05:44.916+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/d9c1cb3c-a38a-40d6-827e-ad42bec71684",
    "description_sha256": "1035293111a0a9b1e58284a289466e1346a2b2291bdbad0e2db8901e4c34a469"
@@ -2564,7 +2504,7 @@
    "is_remote": false,
    "published_at": "2026-12-14T11:06:23.480+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/dd29880d-97e5-4f01-b1c2-1abb6619fef6",
-   "description_sha256": "bf5c0ca9e2ffe52e93613f80956cf008d371bedf59e5c55ee2d82bf8f2e9f347"
+   "description_sha256": "616b625b884a72168166c26613210ca7ae9801315f1e994fa304cea44b92c570"
   },
   {
    "job_id": "ddf0adeb-7b7d-44f7-af8e-f81c15765337",
@@ -2579,7 +2519,7 @@
    ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-11T15:16:55.153+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/ddf0adeb-7b7d-44f7-af8e-f81c15765337",
    "description_sha256": "de97724635e90918657e82c74ff255b16f485fac35fae79e13d3f59fd6c1752e"
@@ -2594,7 +2534,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-20T09:45:17.604+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/de2950d6-f413-4e74-a1dd-4ef3c62b74ab",
    "description_sha256": "6dc9c93da332076a6e018872e77403223e9b96301e31100c95cb51a6d399bef8"
@@ -2639,7 +2579,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-20T13:16:52.999+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/e358575f-01c4-40ce-aac5-68f7255fce67",
    "description_sha256": "2bced256d44452103e0e41cb9b9c7cfd57047004b160c94827a0df4def4c50e2"
@@ -2653,11 +2593,11 @@
    "location": "Valencia",
    "secondary_locations": [],
    "employment_type": "FullTime",
-   "workplace_type": "OnSite",
+   "workplace_type": "Hybrid",
    "is_remote": false,
    "published_at": "2026-12-14T10:52:28.313+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/e4352b9f-b2e4-461f-a486-9073f0fe889f",
-   "description_sha256": "d6c755a98c46893ba46c3379c7117190025200bb7a2e0da3f832f2602cc8a1bc"
+   "description_sha256": "10815414a7d1fed2cf799be0901159fb6d8d6a61967ab30776182d6d79ba91ba"
   },
   {
    "job_id": "e4d89d32-5bee-4090-8bd0-5634803b6d3f",
@@ -2669,7 +2609,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-08-20T09:18:26.835+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/e4d89d32-5bee-4090-8bd0-5634803b6d3f",
    "description_sha256": "ced3990252b49a1e9b7ceb1238de3e3ac4d332332b1ab386aa11e4bd2ebcc3c3"
@@ -2699,7 +2639,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-08-04T07:37:48.416+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/e7d59b96-29fb-4d6c-8e4b-4cdb4e38da1b",
    "description_sha256": "933ba0c37d0b3f5bc10e6ab0e6d5553c5f3265d22be686996c160e06eac1c3b2"
@@ -2729,7 +2669,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-09-10T20:32:26.977+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/ec3f4a74-8f55-4286-9237-9c0d998cc098",
    "description_sha256": "896e2f8094c2067474bbe593cc8aaffabee9c9c6af907ead94b19fab03674a1e"
@@ -2777,7 +2717,7 @@
    ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-08-21T08:52:23.628+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/f1923306-9ffa-4b2f-bee3-c7472c711167",
    "description_sha256": "2b2b8c0afcd75277f2d21eb7130940b4ff571a1d4469ef93e3c8557989caffea"
@@ -2792,7 +2732,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-24T07:15:37.111+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/f38baf0b-6f74-47c0-a3dd-5ae19a7798f4",
    "description_sha256": "bc02ffa1176c6e585051758379842eced0746a07a39352d29017bfc2301a5ace"
@@ -2807,7 +2747,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-04-08T07:27:00.327+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/f3a4e7d3-6099-470d-ac0c-e88a9dfc456f",
    "description_sha256": "272d3baba596f67805764f1c8eff3885cfb37474d437de14b3953766168b2f89"
@@ -2822,7 +2762,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-12-01T17:06:38.109+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/f57cfdfe-3f46-4488-af0e-8465b65efaaf",
    "description_sha256": "251e2e5ff780e1af7b984a9195bd0f7dfa8034d5ad45451f276081baad334b63"
@@ -2837,7 +2777,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-08-17T08:44:44.008+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/f806e6c7-0817-49fa-b8d5-55130ae45e3a",
    "description_sha256": "a5e73c8a97daf4c0547d24e89d071b886b5a9fb6ee955a69031b506a5d58cbac"
@@ -2852,7 +2792,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-02T09:48:02.038+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/f918a82e-d1c5-4482-9d1c-f3f29040c3bb",
    "description_sha256": "541bb465c3650bd8c229e8f3803dbf4e265f4f0c0b9917a39bae8f2a8dbac404"
@@ -2867,7 +2807,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-08-14T06:28:35.941+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/fa7cbdf7-5c86-48b7-84f8-12c3476113e7",
    "description_sha256": "f577ca9d6522ab0a87ab547fd36d6e6af2bc296483d94682161a170059ca08db"
@@ -2882,7 +2822,7 @@
    "secondary_locations": [],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
-   "is_remote": true,
+   "is_remote": false,
    "published_at": "2026-11-13T12:37:39.046+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/fb48d8a8-a747-4df7-9f43-91cec3bdd87e",
    "description_sha256": "e36cf24a223bb54611a6b6c5c83a409220db4702bfb73d351f9b30bfa486b12c"

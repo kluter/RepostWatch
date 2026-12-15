@@ -2,7 +2,7 @@
  "company": "kpler",
  "source": "lever",
  "board": "kpler",
- "fetched_at": "2026-12-15T12:59:57+00:00",
+ "fetched_at": "2026-12-15T22:35:20+00:00",
  "job_count": 95,
  "jobs": [
   {
@@ -641,8 +641,8 @@
   },
   {
    "job_id": "6c1c276c-13f9-4c17-8a3c-276a9226b0cb",
-   "lineage_key": "engineering-manager-commodities@london",
-   "title": "Engineering Manager - Commodities",
+   "lineage_key": "senior-engineering-manager-commodities@london",
+   "title": "Senior Engineering Manager - Commodities",
    "department": "Engineering",
    "team": "Engineering Commodities",
    "location": "London",

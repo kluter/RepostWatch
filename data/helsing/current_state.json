@@ -2,8 +2,8 @@
  "company": "helsing",
  "source": "greenhouse",
  "board": "helsing",
- "fetched_at": "2026-12-14T06:44:22+00:00",
- "job_count": 165,
+ "fetched_at": "2026-12-15T07:54:03+00:00",
+ "job_count": 164,
  "jobs": [
   {
    "job_id": "4125061101",
@@ -498,21 +498,6 @@
    "is_remote": false,
    "published_at": "2026-06-15T05:41:28-04:00",
    "url": "https://helsing.ai/jobs/4893273101?gh_jid=4893273101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4895594101",
-   "lineage_key": "navigation-engineer@washington-dc",
-   "title": "Navigation Engineer",
-   "department": "Hardware",
-   "team": "",
-   "location": "Washington, DC",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-06-11T10:07:27-04:00",
-   "url": "https://helsing.ai/jobs/4895594101?gh_jid=4895594101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1837,8 +1822,8 @@
   },
   {
    "job_id": "5029924101",
-   "lineage_key": "systems-engineer-land-system-architecture-and-information-security@munich",
-   "title": "Systems Engineer (Land) - System Architecture and Information Security",
+   "lineage_key": "systems-engineer-land-information-security@munich",
+   "title": "Systems Engineer - Land (Information Security)",
    "department": "Market",
    "team": "",
    "location": "Munich",
@@ -2466,18 +2451,18 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "5076170101",
-   "lineage_key": "finance-working-student@munich",
-   "title": "Finance Working Student",
-   "department": "Finance",
+   "job_id": "5078270101",
+   "lineage_key": "configuration-manager@london",
+   "title": "Configuration Manager",
+   "department": "Hardware",
    "team": "",
-   "location": "Munich",
+   "location": "London",
    "secondary_locations": [],
    "employment_type": "",
    "workplace_type": "",
    "is_remote": false,
-   "published_at": "2026-12-11T08:55:21-05:00",
-   "url": "https://helsing.ai/jobs/5076170101?gh_jid=5076170101",
+   "published_at": "2026-12-14T11:13:58-05:00",
+   "url": "https://helsing.ai/jobs/5078270101?gh_jid=5078270101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

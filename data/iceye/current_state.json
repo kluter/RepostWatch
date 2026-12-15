@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-14T02:08:29+00:00",
- "job_count": 192,
+ "fetched_at": "2026-12-15T07:54:03+00:00",
+ "job_count": 196,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -63,7 +63,7 @@
    "is_remote": false,
    "published_at": "2026-10-28T07:50:56.195+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/09d02ba3-5ba6-4a11-bb30-74e42c22c485",
-   "description_sha256": "e5c6d7a2b636df46b36054fb528562017f7654a3b5f652df38be3dc64282ed89"
+   "description_sha256": "d004f45d45b90aa41ba523319c50d0e3657cf1abd33add3bfef4ee372142245a"
   },
   {
    "job_id": "09ff648d-b16a-46f4-8258-052fea06502f",
@@ -188,6 +188,21 @@
    "description_sha256": "9e4d614c196ff1cadc93e355d83ea703a6bc4b3b9ad125af4ccc6af184fda3d1"
   },
   {
+   "job_id": "14d645f7-56c1-4834-ad04-32d5f0405669",
+   "lineage_key": "finance-manager@warsaw",
+   "title": "Finance Manager",
+   "department": "Finance",
+   "team": "Finance",
+   "location": "Warsaw",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-14T13:56:27.431+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/14d645f7-56c1-4834-ad04-32d5f0405669",
+   "description_sha256": "a66331a2edd84fb3458a862e9b6fd7547199eac58cc2d6e342787225a1b69f4c"
+  },
+  {
    "job_id": "15151504-9995-4025-9d94-a31ef624a838",
    "lineage_key": "engineering-supply-chain-manager-electronics@espoo",
    "title": "Engineering Supply Chain Manager (Electronics)",
@@ -245,7 +260,7 @@
    "is_remote": false,
    "published_at": "2026-11-27T16:40:59.895+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/18952119-94cf-46c8-a6b8-9c05df99dd34",
-   "description_sha256": "d25c1ddf65fb461e9d72fd729946fcc9e573c0a6983cb65ff5538e939fd86f1e"
+   "description_sha256": "b551c6d802ad4804cfdc6284e8ec875d1f0fdf58155b87d53c04bed538a6ed37"
   },
   {
    "job_id": "19d29db2-9a39-4e9b-967a-c63105c1eeaa",
@@ -747,6 +762,21 @@
    "description_sha256": "20c437eae5fa33b5570317b3774730d4cd80f06102cb58558ab153d729709c1a"
   },
   {
+   "job_id": "425331d7-d08d-4a40-9873-053287dc3ac5",
+   "lineage_key": "technical-sales-lead-iceye-india@new-delhi",
+   "title": "Technical Sales Lead, ICEYE India",
+   "department": "Missions",
+   "team": "Local Subsidiary, India",
+   "location": "New Delhi",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-09T15:20:06.687+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/425331d7-d08d-4a40-9873-053287dc3ac5",
+   "description_sha256": "59b4b3fb7038985ef422d10ec2952abc258e4289eb71cc5b255462ce932fffc4"
+  },
+  {
    "job_id": "42d95b7e-c150-4ebd-8814-5993dbafb921",
    "lineage_key": "satellite-rf-senior-technician@valencia",
    "title": "Satellite RF Senior Technician",
@@ -759,7 +789,7 @@
    "is_remote": false,
    "published_at": "2026-10-05T06:52:02.538+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/42d95b7e-c150-4ebd-8814-5993dbafb921",
-   "description_sha256": "da9567fd356d416775fe2a40a913221bf2e29ac84f58df5997dd0c05bc49f6e0"
+   "description_sha256": "f02b610b217684d82f2984c030046555ed1174c690ddf15f058d3ac678915fcf"
   },
   {
    "job_id": "431baaab-347b-485b-a52a-67d18dcbc2be",
@@ -986,7 +1016,7 @@
    "employment_type": "FullTime",
    "workplace_type": "OnSite",
    "is_remote": false,
-   "published_at": "2026-11-13T10:07:20.456+00:00",
+   "published_at": "2026-12-14T16:07:43.869+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/4d7e8a9b-a659-409b-83fb-07e4b10313f0",
    "description_sha256": "8fc17f9adb47fe30f23680e6ad586e8c8edde86e901c2876b348808c321dc0b9"
   },
@@ -1378,21 +1408,6 @@
    "description_sha256": "c952966b6a0951f32f9fd0c91e1974a88010b6f48400eba51778a325dcbf2dc0"
   },
   {
-   "job_id": "7072cbcc-12a0-4ee5-a9ff-cbd6dd3d4764",
-   "lineage_key": "isr-cell-operator-germany@berlin",
-   "title": "ISR Cell Operator - Germany",
-   "department": "CEO Office",
-   "team": "CEO Office",
-   "location": "Berlin",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-03T08:20:49.044+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/7072cbcc-12a0-4ee5-a9ff-cbd6dd3d4764",
-   "description_sha256": "d9574cff2781cc0d7ce894fc9930a86a154914d9840e8459e79053525e2d1b09"
-  },
-  {
    "job_id": "70a60904-6a6a-4cc8-9427-f64f35046cae",
    "lineage_key": "chief-of-staff-japan@tokyo",
    "title": "Chief of Staff, Japan",
@@ -1463,7 +1478,7 @@
    "employment_type": "FullTime",
    "workplace_type": "OnSite",
    "is_remote": false,
-   "published_at": "2026-11-16T10:47:14.054+00:00",
+   "published_at": "2026-12-14T16:07:41.531+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/728ba3dc-5ab4-4f86-b7cc-5bd24c37f2d4",
    "description_sha256": "7b84e32bc481518c8c328c960b6daec413b348237e77e782648d441dc3aa1f0d"
   },
@@ -1526,6 +1541,21 @@
    "published_at": "2026-11-02T07:51:49.490+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/7aa39b54-aa85-477f-962d-ce5925e554b4",
    "description_sha256": "631ae74815d78d91ed58423140d145c97b0525d2b8f2dbad40f5c4b55c175fa6"
+  },
+  {
+   "job_id": "7b6576da-319d-4819-8aff-945974181b3b",
+   "lineage_key": "harness-manufacturing-team-lead@espoo",
+   "title": "Harness Manufacturing Team Lead",
+   "department": "Global Manufacturing Organization",
+   "team": "Production Finland",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-08T16:53:18.934+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/7b6576da-319d-4819-8aff-945974181b3b",
+   "description_sha256": "3e00f00f8bd6729fe1727be306c76294c7b36052962f37148fbfa02640db7682"
   },
   {
    "job_id": "7cea5b4d-0431-4c60-b1e3-1d3d2b4ed9b0",
@@ -1646,6 +1676,21 @@
    "published_at": "2026-06-26T12:18:45.905+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/879b620d-c9c0-4d71-b642-814fc3996688",
    "description_sha256": "d63df699aa5127c99eff6eb7f7e9959337a759a9abdac8d5ed9f2f2ead33d9c1"
+  },
+  {
+   "job_id": "882b18aa-ac3a-4fb8-814c-a065343306c4",
+   "lineage_key": "lab-manager-epps-and-telescope@munich",
+   "title": "Lab Manager (EPPS and Telescope)",
+   "department": "Global Manufacturing Organization",
+   "team": "Production Germany",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-14T11:01:56.543+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/882b18aa-ac3a-4fb8-814c-a065343306c4",
+   "description_sha256": "d2d9214c12b5216061af4f8896b649b3bc30fe17054058e8452a146aa49c6448"
   },
   {
    "job_id": "89154c8e-6501-4012-b71b-8c6711588ffb",
@@ -1894,6 +1939,21 @@
    "description_sha256": "e05094d52d82a177f9bcbdafc64ee55cdc508513b2abac524d8fbee0f6533ce9"
   },
   {
+   "job_id": "a7593d62-d5d5-4e15-b344-5d4eb334e293",
+   "lineage_key": "management-assistant@warsaw",
+   "title": "Management Assistant",
+   "department": "Missions",
+   "team": "Local Subsidiary, Poland",
+   "location": "Warsaw",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": true,
+   "published_at": "2026-12-14T11:44:18.765+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/a7593d62-d5d5-4e15-b344-5d4eb334e293",
+   "description_sha256": "9edc9df19a43a1dce53bd54814e14efc920be509462070c9479f326c784af623"
+  },
+  {
    "job_id": "a8458eff-8776-4e46-9e51-417011cb5858",
    "lineage_key": "transformation-growth-partner@valencia",
    "title": "Transformation & Growth Partner",
@@ -1999,6 +2059,21 @@
    "published_at": "2026-11-10T08:47:51.647+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/ade33296-95c8-410c-9f08-62cf09fb1999",
    "description_sha256": "fcbd2601dd29fa19fd8b6b3c67515b42f13dde43f38990fbd3f2e1b4eba2bf6c"
+  },
+  {
+   "job_id": "af53e564-a0fd-460f-bb3f-9798795c6acd",
+   "lineage_key": "integration-technician-epps@munich",
+   "title": "Integration Technician - EPPS",
+   "department": "Global Manufacturing Organization",
+   "team": "Production Germany",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-14T11:02:05.283+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/af53e564-a0fd-460f-bb3f-9798795c6acd",
+   "description_sha256": "d868902abaffbafedcc80e59fb483783b0e217a7d0cbda9ad29f4a5b6c0e1a37"
   },
   {
    "job_id": "b02ffc1c-503a-41e0-a693-b7e4ab9a45f6",
@@ -2366,6 +2441,21 @@
    "description_sha256": "65ebcec7a89f853ca681f8be30c1518d2180a888c5db27cf8dd9f53f13c072a0"
   },
   {
+   "job_id": "cd2ed476-7edf-4701-bc9a-42698151d992",
+   "lineage_key": "production-engineer-epps@munich",
+   "title": "Production Engineer - EPPS",
+   "department": "Global Manufacturing Organization",
+   "team": "Production Germany",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-14T10:57:31.967+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/cd2ed476-7edf-4701-bc9a-42698151d992",
+   "description_sha256": "be4b56435ce7938b3176c0d9d317cc7d371758196c9feba78e0fa32a85410f2e"
+  },
+  {
    "job_id": "cd7e0449-3f24-45ed-8c09-6153c0d02980",
    "lineage_key": "rf-hardware-engineer-constellation-x-lab@valencia",
    "title": "RF / Hardware Engineer Constellation X-Lab",
@@ -2475,36 +2565,6 @@
    "description_sha256": "0a6b5a546c690ff7be2484808269a92933c8bfd4a46939bafe55da20bf28d70e"
   },
   {
-   "job_id": "d455c559-b560-4a25-86aa-fd27522214b4",
-   "lineage_key": "gmo-strategy-execution-associate@espoo",
-   "title": "GMO Strategy & Execution Associate",
-   "department": "Global Manufacturing Organization",
-   "team": "Global Manufacturing Organization Management",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-11-18T21:09:46.571+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/d455c559-b560-4a25-86aa-fd27522214b4",
-   "description_sha256": "35d6600e847db92b272c433969931a4c6c1ac847b7aa75e1ae4e88aaa3931056"
-  },
-  {
-   "job_id": "d54bd3a6-eaca-4969-a6fc-7da77ce27fc6",
-   "lineage_key": "stock-logistics-manager@lisbon",
-   "title": "Stock & Logistics Manager",
-   "department": "Global Manufacturing Organization",
-   "team": "PT Stock Management",
-   "location": "Lisbon",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": true,
-   "published_at": "2026-08-13T13:47:41.225+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/d54bd3a6-eaca-4969-a6fc-7da77ce27fc6",
-   "description_sha256": "06662ba8a9fb956ea3df108242d4502a1a7ddf8839a83b52d2d18ebac80ab8ab"
-  },
-  {
    "job_id": "d70b37ae-2d50-429d-97d5-6e791659da90",
    "lineage_key": "vp-operations@munich",
    "title": "VP Operations",
@@ -2517,7 +2577,7 @@
    "is_remote": true,
    "published_at": "2026-12-04T09:52:30.518+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/d70b37ae-2d50-429d-97d5-6e791659da90",
-   "description_sha256": "3e7ed1b94dee637b43150b6c688589a26638398358de652ba8ed977621b9e6ee"
+   "description_sha256": "8a85e915ba38f90df97cbc7fb89a83a42c4d4d14fe05d36ee09b59cf62d8c4f4"
   },
   {
    "job_id": "d99923a8-6a54-4968-9468-74dd064b953c",
@@ -2567,19 +2627,37 @@
    "description_sha256": "1035293111a0a9b1e58284a289466e1346a2b2291bdbad0e2db8901e4c34a469"
   },
   {
+   "job_id": "dd29880d-97e5-4f01-b1c2-1abb6619fef6",
+   "lineage_key": "logistics-stock-management-team-lead@munich",
+   "title": "Logistics & Stock Management Team Lead",
+   "department": "Global Manufacturing Organization",
+   "team": "Production Germany",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-14T11:06:23.480+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/dd29880d-97e5-4f01-b1c2-1abb6619fef6",
+   "description_sha256": "bf5c0ca9e2ffe52e93613f80956cf008d371bedf59e5c55ee2d82bf8f2e9f347"
+  },
+  {
    "job_id": "ddf0adeb-7b7d-44f7-af8e-f81c15765337",
    "lineage_key": "senior-people-partner-global-manufacturing@espoo",
    "title": "Senior People Partner, Global Manufacturing",
    "department": "Operations",
    "team": "HR Business Partnering",
    "location": "Espoo",
-   "secondary_locations": [],
+   "secondary_locations": [
+    "Valencia",
+    "Warsaw"
+   ],
    "employment_type": "FullTime",
    "workplace_type": "Hybrid",
    "is_remote": true,
    "published_at": "2026-12-11T15:16:55.153+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/ddf0adeb-7b7d-44f7-af8e-f81c15765337",
-   "description_sha256": "a9adf226b6ec0930e02991efb321ea23604dea70f44fb35b2f91026ad8e34c1e"
+   "description_sha256": "de97724635e90918657e82c74ff255b16f485fac35fae79e13d3f59fd6c1752e"
   },
   {
    "job_id": "de2950d6-f413-4e74-a1dd-4ef3c62b74ab",
@@ -2640,6 +2718,21 @@
    "published_at": "2026-11-20T13:16:52.999+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/e358575f-01c4-40ce-aac5-68f7255fce67",
    "description_sha256": "2bced256d44452103e0e41cb9b9c7cfd57047004b160c94827a0df4def4c50e2"
+  },
+  {
+   "job_id": "e4352b9f-b2e4-461f-a486-9073f0fe889f",
+   "lineage_key": "engineering-operations-manager@valencia",
+   "title": "Engineering Operations Manager",
+   "department": "Engineering",
+   "team": "SIGINT",
+   "location": "Valencia",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-14T10:52:28.313+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/e4352b9f-b2e4-461f-a486-9073f0fe889f",
+   "description_sha256": "d6c755a98c46893ba46c3379c7117190025200bb7a2e0da3f832f2602cc8a1bc"
   },
   {
    "job_id": "e4d89d32-5bee-4090-8bd0-5634803b6d3f",
@@ -2729,7 +2822,7 @@
    "is_remote": false,
    "published_at": "2026-11-27T16:41:24.485+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/ef4c789d-85da-466c-ac71-0c20cc5a8023",
-   "description_sha256": "f119d18e67d22fb630ecd8f4bcc44b91f16fe22c0b1d28d212849bea7ec155d0"
+   "description_sha256": "d03caa50417e6bab5e900a3df7b52b5628e21c1d25fd0821804114b1357c9acc"
   },
   {
    "job_id": "ef9b96f4-b5b2-403c-9bb7-b07a339a5c82",
@@ -2793,21 +2886,6 @@
    "published_at": "2026-04-08T07:27:00.327+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/f3a4e7d3-6099-470d-ac0c-e88a9dfc456f",
    "description_sha256": "272d3baba596f67805764f1c8eff3885cfb37474d437de14b3953766168b2f89"
-  },
-  {
-   "job_id": "f3bec424-a9e4-47b9-8377-e1c1ff80aa61",
-   "lineage_key": "engineering-intern-haps@valencia",
-   "title": "Engineering Intern - HAPS",
-   "department": "Engineering",
-   "team": "HAPS",
-   "location": "Valencia",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "OnSite",
-   "is_remote": false,
-   "published_at": "2026-12-01T15:13:20.304+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/f3bec424-a9e4-47b9-8377-e1c1ff80aa61",
-   "description_sha256": "68853790d1839fc3b25ce58ea2a11009837b66d3426eb0febe9276469e20f8a9"
   },
   {
    "job_id": "f57cfdfe-3f46-4488-af0e-8465b65efaaf",
@@ -2898,21 +2976,6 @@
    "published_at": "2026-10-28T11:49:30.334+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/fe0001f5-f3c9-4df7-b968-23451c9b4b1d",
    "description_sha256": "69f87e0a78a6209df9245bd9cd579a9776d3e75748ba120c9c8d56a2b29d8f74"
-  },
-  {
-   "job_id": "fec79d94-ccd5-409a-81ae-182a9eafc208",
-   "lineage_key": "facility-lab-manager@lisbon",
-   "title": "Facility & Lab Manager",
-   "department": "Global Manufacturing Organization",
-   "team": "PT Facility Management",
-   "location": "Lisbon",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "OnSite",
-   "is_remote": false,
-   "published_at": "2026-08-13T13:40:10.185+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/fec79d94-ccd5-409a-81ae-182a9eafc208",
-   "description_sha256": "b608dd3483f5a194f5e9437d15218cac7f653985393358d0951405a62f89076c"
   },
   {
    "job_id": "ffa2458c-cb86-4c8f-83e4-baf60f7b613b",

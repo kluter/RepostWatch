@@ -2,8 +2,8 @@
  "company": "kpler",
  "source": "lever",
  "board": "kpler",
- "fetched_at": "2026-12-12T03:39:30+00:00",
- "job_count": 98,
+ "fetched_at": "2026-12-15T07:54:03+00:00",
+ "job_count": 94,
  "jobs": [
   {
    "job_id": "01b41ab1-7860-43b2-a0be-bc2c974b1686",
@@ -34,21 +34,6 @@
    "published_at": "2026-10-09T14:35:46.255000+00:00",
    "url": "https://jobs.lever.co/kpler/04129e3c-8390-4ce7-9e7f-30787378caf5",
    "description_sha256": "bae9243e7694ea388efa225d1e8eb78b1377d15bda7bf875962397059808073d"
-  },
-  {
-   "job_id": "05358726-3031-4db6-b78a-a584d4c23830",
-   "lineage_key": "ai-solutions-specialist@london",
-   "title": "AI Solutions Specialist",
-   "department": "Commercial",
-   "team": "Technical Customer Experience",
-   "location": "London",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-10-30T12:07:30.708000+00:00",
-   "url": "https://jobs.lever.co/kpler/05358726-3031-4db6-b78a-a584d4c23830",
-   "description_sha256": "be33e3ef506d8313b17e10bd11f86f32aeec7c542e297a7604c06c8f58a1b8ed"
   },
   {
    "job_id": "05f76103-21ef-40af-b6f8-05413b27af04",
@@ -93,7 +78,7 @@
    "is_remote": false,
    "published_at": "2026-11-24T11:56:40.361000+00:00",
    "url": "https://jobs.lever.co/kpler/0706ffe4-e52f-473b-9a0d-c3921cd7a639",
-   "description_sha256": "2f3054c9eff5e525a312670a17a85476b710d6471dbd101dfb00f874e89e8dae"
+   "description_sha256": "2cd425f2f2007f8c030aac4a6733b745a04bdb5bde43823b4a5542c8909786c9"
   },
   {
    "job_id": "0b2a75d9-931d-4424-8454-6128aa486401",
@@ -139,21 +124,6 @@
    "published_at": "2026-09-23T12:07:21.680000+00:00",
    "url": "https://jobs.lever.co/kpler/10105b9b-ed9c-4ebe-8f3b-76b18edeccb8",
    "description_sha256": "60141ba414a7b114fc66a6de969f2e0735a3b5ba4925679ec42f9d84d09631f5"
-  },
-  {
-   "job_id": "15474088-c317-42ba-bb01-502a4b1617d3",
-   "lineage_key": "senior-data-visualisation-designer@london",
-   "title": "Senior Data Visualisation Designer",
-   "department": "Product",
-   "team": "Product Data Platform",
-   "location": "London",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-08-06T16:13:23.938000+00:00",
-   "url": "https://jobs.lever.co/kpler/15474088-c317-42ba-bb01-502a4b1617d3",
-   "description_sha256": "79dea0ebf8df1bfea94c1e7c87cb60b8aacaf3b4369e29a64ddfcd6134a1fac3"
   },
   {
    "job_id": "1632bc19-f4dc-4103-bd5f-5a8eecab1480",
@@ -248,6 +218,21 @@
    "description_sha256": "fb08cce57e0ce670c330434ea577f1eafad15a086fa4ec2122e44ae54a3de59d"
   },
   {
+   "job_id": "2a712efa-d12b-4442-8eba-8d734a164029",
+   "lineage_key": "commercial-development-manager-dry-europe@geneva",
+   "title": "Commercial Development Manager - Dry - Europe",
+   "department": "Commercial",
+   "team": "Sales - Mid Market EMEA",
+   "location": "Geneva",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-14T13:34:13.977000+00:00",
+   "url": "https://jobs.lever.co/kpler/2a712efa-d12b-4442-8eba-8d734a164029",
+   "description_sha256": "faa02d3bc2d466181913f21757621913eee1802d86c9f48e7f2063577466e28d"
+  },
+  {
    "job_id": "2dd05b03-da4d-492c-81b2-750466495281",
    "lineage_key": "accounting-manager-german-speaking@hungary",
    "title": "Accounting Manager (German Speaking)",
@@ -309,21 +294,6 @@
    "published_at": "2026-12-08T11:01:57.896000+00:00",
    "url": "https://jobs.lever.co/kpler/3f36a7b7-5254-44ee-95ae-ae1f53640630",
    "description_sha256": "2f55213c35c5ae745ad5c87fd73bf08615fb6da2bc2162e6dd7bacd38240a439"
-  },
-  {
-   "job_id": "44e7bec0-ef24-4358-b0a7-957e1f5af6f9",
-   "lineage_key": "talent-acquisition-partner@singapore",
-   "title": "Talent Acquisition Partner",
-   "department": "People",
-   "team": "People",
-   "location": "Singapore",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-11-27T18:24:24.991000+00:00",
-   "url": "https://jobs.lever.co/kpler/44e7bec0-ef24-4358-b0a7-957e1f5af6f9",
-   "description_sha256": "e39e8b0e95c3e8a85cafbdf256456183ddaf7c6ff2bad9add9d879e8054a059b"
   },
   {
    "job_id": "4510b4e9-9a89-4e35-9bcd-818164d12c2d",
@@ -873,7 +843,10 @@
    "department": "Commercial",
    "team": "Sales - Mid Market EMEA",
    "location": "Athens",
-   "secondary_locations": [],
+   "secondary_locations": [
+    "London",
+    "Dubai"
+   ],
    "employment_type": "",
    "workplace_type": "hybrid",
    "is_remote": false,
@@ -957,21 +930,6 @@
    "published_at": "2026-09-18T10:00:15.960000+00:00",
    "url": "https://jobs.lever.co/kpler/a35396e8-6cec-4095-83ab-5384353728c2",
    "description_sha256": "745bedf8e7993792bf75b8acdbc4c20a60ce2dccc3768652862190021d484c59"
-  },
-  {
-   "job_id": "a68b2429-bd36-4c7b-a9fd-8c2138fc4daa",
-   "lineage_key": "commercial-manager-logistic-automotive@singapore",
-   "title": "Commercial Manager, Logistic & Automotive",
-   "department": "Commercial",
-   "team": "Sales - Mid Market APAC",
-   "location": "Singapore",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-10-09T14:54:50.334000+00:00",
-   "url": "https://jobs.lever.co/kpler/a68b2429-bd36-4c7b-a9fd-8c2138fc4daa",
-   "description_sha256": "fb08cce57e0ce670c330434ea577f1eafad15a086fa4ec2122e44ae54a3de59d"
   },
   {
    "job_id": "ac538a08-baee-4949-a055-32ceed587d7f",
@@ -1296,21 +1254,6 @@
    "published_at": "2026-11-10T10:15:52.552000+00:00",
    "url": "https://jobs.lever.co/kpler/db52ce61-a62a-4cc9-a8a0-6663e74665c8",
    "description_sha256": "f5b4e3fab3512dc174dffb104d7c1889f8676ac59c02cb02161241e915054684"
-  },
-  {
-   "job_id": "ddd03a08-f4ad-43b1-9813-93c38ad30392",
-   "lineage_key": "insight-sales-specialist-mea@dubai",
-   "title": "Insight Sales Specialist (MEA)",
-   "department": "Commercial",
-   "team": "Sales Specialist",
-   "location": "Dubai",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-10-21T12:14:36.095000+00:00",
-   "url": "https://jobs.lever.co/kpler/ddd03a08-f4ad-43b1-9813-93c38ad30392",
-   "description_sha256": "161a2919156463733aceee2eb0810daf1b8a6ae3f4678d6a87f2ea4f90220788"
   },
   {
    "job_id": "e61ceaf6-c5b2-4eff-a38e-93922cc5d373",

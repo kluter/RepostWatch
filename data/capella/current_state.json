@@ -2,7 +2,7 @@
  "company": "capella",
  "source": "greenhouse",
  "board": "capellaspace",
- "fetched_at": "2026-12-13T02:12:56+00:00",
+ "fetched_at": "2026-12-15T07:54:03+00:00",
  "job_count": 14,
  "jobs": [
   {
@@ -157,8 +157,8 @@
   },
   {
    "job_id": "6284284004",
-   "lineage_key": "electrical-technician@louisville-colorado-united-states",
-   "title": "Electrical Technician",
+   "lineage_key": "electrical-technician-iii@louisville-colorado-united-states",
+   "title": "Electrical Technician III",
    "department": "Capella",
    "team": "",
    "location": "Louisville, Colorado, United States",
@@ -172,8 +172,8 @@
   },
   {
    "job_id": "6284286004",
-   "lineage_key": "senior-spacecraft-technician@louisville-colorado-united-states",
-   "title": "Senior Spacecraft Technician",
+   "lineage_key": "spacecraft-technician-iii@louisville-colorado-united-states",
+   "title": "Spacecraft Technician III",
    "department": "Capella",
    "team": "",
    "location": "Louisville, Colorado, United States",

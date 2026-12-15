@@ -739,6 +739,11 @@
    "lat": 32.2228765,
    "lon": -110.974847,
    "label": "Tucson"
+  },
+  "singapore, australia": {
+   "lat": -29.6632273,
+   "lon": 150.4151121,
+   "label": "Singapore"
   }
  }
 }

@@ -2,8 +2,8 @@
  "company": "isar",
  "source": "greenhouse",
  "board": "isaraerospace",
- "fetched_at": "2026-12-12T03:39:30+00:00",
- "job_count": 149,
+ "fetched_at": "2026-12-15T07:54:03+00:00",
+ "job_count": 150,
  "jobs": [
   {
    "job_id": "4206414101",
@@ -607,8 +607,8 @@
   },
   {
    "job_id": "4940613101",
-   "lineage_key": "senior-quality-engineer-m-f-d@parsdorf-bavaria-germany",
-   "title": "Senior Quality Engineer (m/f/d)",
+   "lineage_key": "quality-engineer-m-f-d@parsdorf-bavaria-germany",
+   "title": "Quality Engineer (m/f/d)",
    "department": "Production, Operations & Quality",
    "team": "",
    "location": "Parsdorf, Bavaria, Germany",
@@ -922,8 +922,8 @@
   },
   {
    "job_id": "4974682101",
-   "lineage_key": "combustion-equipment-engineer-m-f-d@parsdorf-bavaria-germany",
-   "title": "Combustion Equipment Engineer (m/f/d)",
+   "lineage_key": "propulsion-development-engineer-m-f-d@parsdorf-bavaria-germany",
+   "title": "Propulsion Development Engineer (m/f/d)",
    "department": "Propulsion",
    "team": "",
    "location": "Parsdorf, Bavaria, Germany",
@@ -1791,21 +1791,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "5024656101",
-   "lineage_key": "product-assurance-engineer-structures-cfrp-m-f-d@parsdorf-bavaria-germany",
-   "title": "Product Assurance Engineer - Structures & CFRP (m/f/d)",
-   "department": "Production, Operations & Quality",
-   "team": "",
-   "location": "Parsdorf, Bavaria, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-02T04:31:02-05:00",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5024656101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "5024660101",
    "lineage_key": "senior-talent-attraction-specialist-early-careers-university-relations-m-f-d@parsdorf-bavaria-germany",
    "title": "(Senior) Talent Attraction Specialist - Early Careers & University Relations (m/f/d)",
@@ -1938,6 +1923,21 @@
    "is_remote": false,
    "published_at": "2026-11-23T10:44:41-05:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5043163101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5043515101",
+   "lineage_key": "project-manager-global-operations-m-f-d@parsdorf-bavaria-germany",
+   "title": "Project Manager, Global Operations (m/f/d)",
+   "department": "Production, Operations & Quality",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-11-20T08:40:37-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5043515101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -2121,6 +2121,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "5072731101",
+   "lineage_key": "junior-manufacturing-engineer-global-operations-m-f-d@parsdorf-bavaria-germany",
+   "title": "(Junior) Manufacturing Engineer, Global Operations(m/f/d)",
+   "department": "Production, Operations & Quality",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-08T11:33:05-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5072731101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "5075372101",
    "lineage_key": "working-student-propulsion-f-m-d@parsdorf-bavaria-germany",
    "title": "Working Student, Propulsion (f/m/d)",
@@ -2151,21 +2166,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "5076119101",
-   "lineage_key": "mechanic-m-w-d@parsdorf-bavaria-germany",
-   "title": "Mechanic (m/w/d)",
-   "department": "Production, Operations & Quality",
-   "team": "",
-   "location": "Parsdorf, Bavaria, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-11T09:07:55-05:00",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5076119101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "5076155101",
    "lineage_key": "mechanic-maintenance-m-w-d@parsdorf-bavaria-germany",
    "title": "Mechanic, Maintenance (m/w/d)",
@@ -2181,9 +2181,9 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "5076157101",
-   "lineage_key": "mechanic-maintenance-m-w-d@parsdorf-bavaria-germany",
-   "title": "Mechanic, Maintenance (m/w/d)",
+   "job_id": "5076180101",
+   "lineage_key": "measurement-technician-m-w-d@parsdorf-bavaria-germany",
+   "title": "Measurement Technician (m/w/d)",
    "department": "Production, Operations & Quality",
    "team": "",
    "location": "Parsdorf, Bavaria, Germany",
@@ -2191,8 +2191,8 @@
    "employment_type": "",
    "workplace_type": "",
    "is_remote": false,
-   "published_at": "2026-12-11T09:08:35-05:00",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5076157101",
+   "published_at": "2026-12-14T09:26:36-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5076180101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -2238,6 +2238,21 @@
    "is_remote": false,
    "published_at": "2026-12-11T14:38:20-05:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5077474101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5077856101",
+   "lineage_key": "working-student-internal-communications-m-f-d@parsdorf-bavaria-germany",
+   "title": "Working Student Internal Communications (m/f/d)",
+   "department": "Communication",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-14T04:07:13-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5077856101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

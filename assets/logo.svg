@@ -1,9 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
-  <circle cx="32" cy="32" r="31.5" fill="#00aaff"/>
-  <g fill="#ffffff" transform="translate(32 32) scale(0.74) translate(-32 -32)">
-    <polygon points="7,27 31,27 19,12"/>
-    <path d="M14.5,27 h9 v7 h7 v9 h-16 Z"/>
-    <polygon points="57,37 33,37 45,52"/>
-    <path d="M49.5,37 h-9 v-7 h-7 v-9 h16 Z"/>
-  </g>
+  <!-- a posting, and its echo behind it: the thing RepostWatch watches -->
+  <rect x="4" y="4" width="38" height="38" rx="3" fill="none" stroke="#3cc8ff" stroke-width="4" stroke-dasharray="7 5" opacity="0.7"/>
+  <rect x="22" y="22" width="38" height="38" rx="3" fill="#3cc8ff"/>
+  <rect x="30" y="33" width="22" height="4" rx="1" fill="#0d1526"/>
+  <rect x="30" y="42" width="14" height="4" rx="1" fill="#0d1526"/>
 </svg>

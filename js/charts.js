@@ -211,6 +211,65 @@ const Charts = (() => {
         legend(container, series, "rect");
     }
 
+    // ================= diverging columns (in above, out below, net tick) =================
+    // up / down: {name, color, values[]} aligned to categories. A short tick in the text color
+    // marks each category's net (up − down), so growth vs contraction reads at a glance.
+    function diverging(container, categories, up, down, opts = {}) {
+        const maxUp = Math.max(0, ...up.values), maxDn = Math.max(0, ...down.values);
+        if (!categories.length || maxUp + maxDn === 0) return emptyNote(container, opts.emptyMsg || "No data yet.");
+
+        const width = Math.max(280, container.clientWidth || 320);
+        const height = opts.height || 200;
+        const padL = 30, padR = 8, padT = 8, padB = 20;
+        const plotW = width - padL - padR, plotH = height - padT - padB;
+        const s = svgRoot(container, width, height);
+
+        const step = niceStep(Math.max(maxUp, maxDn), 2);
+        const top = Math.max(step, Math.ceil(maxUp / step) * step);
+        const bot = Math.max(step, Math.ceil(maxDn / step) * step);
+        const y = v => padT + ((top - v) / (top + bot)) * plotH;
+        for (let t = -bot; t <= top + 1e-9; t += step) {
+            el("line", { x1: padL, x2: width - padR, y1: y(t), y2: y(t), stroke: tok("--grid"), "stroke-width": 1 }, s);
+            el("text", { x: padL - 5, y: y(t) + 3, "text-anchor": "end", class: "axis-label" }, s).textContent = fmt(Math.abs(t));
+        }
+        const y0 = y(0);
+        el("line", { x1: padL, x2: width - padR, y1: y0, y2: y0, stroke: tok("--baseline"), "stroke-width": 1 }, s);
+
+        const band = plotW / categories.length;
+        const colW = Math.min(24, band * 0.62);
+        const labelEvery = Math.ceil(categories.length / Math.max(1, Math.floor(plotW / 52)));
+        const ink = tok("--text");
+        categories.forEach((cat, i) => {
+            const x = padL + i * band + (band - colW) / 2;
+            const u = up.values[i] || 0, d = down.values[i] || 0, net = u - d;
+            const marks = [];
+            if (u > 0) marks.push(el("path", { d: colPath(x, y(u), colW, Math.max(1, y0 - y(u) - 1), true), fill: up.color }, s));
+            if (d > 0) {
+                const yb = Math.max(y(-d), y0 + 2), r = Math.max(0, Math.min(4, yb - y0 - 1, colW / 2));
+                // mirror of colPath: square at the baseline, rounded data-end at the bottom
+                marks.push(el("path", {
+                    d: `M${x},${y0 + 1} H${x + colW} V${yb - r} A${r},${r} 0 0 1 ${x + colW - r},${yb} H${x + r} A${r},${r} 0 0 1 ${x},${yb - r} Z`,
+                    fill: down.color,
+                }, s));
+            }
+            if (u || d) el("line", { x1: x - 3, x2: x + colW + 3, y1: y(net), y2: y(net), stroke: ink, "stroke-width": 2, "stroke-linecap": "round" }, s);
+            if (i % labelEvery === 0)
+                el("text", { x: x + colW / 2, y: height - 6, "text-anchor": "middle", class: "axis-label" }, s)
+                    .textContent = opts.catLabel ? opts.catLabel(cat) : cat;
+            const hit = el("rect", { x: padL + i * band, y: padT, width: band, height: plotH, fill: "transparent" }, s);
+            hit.addEventListener("pointermove", e => {
+                marks.forEach(m => m.setAttribute("opacity", "0.82"));
+                showTooltip(e.clientX, e.clientY, opts.catTitle ? opts.catTitle(cat) : cat, [
+                    { color: up.color, value: fmt(u), name: up.name },
+                    { color: down.color, value: fmt(d), name: down.name },
+                    { color: ink, value: (net > 0 ? "+" : net < 0 ? "−" : "±") + fmt(Math.abs(net)), name: "net" },
+                ]);
+            });
+            hit.addEventListener("pointerleave", () => { marks.forEach(m => m.removeAttribute("opacity")); hideTooltip(); });
+        });
+        legend(container, [up, down, { name: "net", color: ink }], "rect");
+    }
+
     // ================= line (time series) =================
     // series: [{name, color, points: [{t: Date, v: number}]}]
     function timeLine(container, series, opts = {}) {
@@ -441,5 +500,5 @@ const Charts = (() => {
         if (opts.legendItems) legend(container, opts.legendItems, "rect");
     }
 
-    return { barsH, columns, timeLine, scatter, emptyNote, showTooltip, hideTooltip };
+    return { barsH, columns, diverging, timeLine, scatter, emptyNote, showTooltip, hideTooltip };
 })();

@@ -11,7 +11,7 @@
     const tok = name => CSS.getPropertyValue(name).trim();
     const C = {
         blue: tok("--s-blue"), blueRing: tok("--s-blue-ring"), aqua: tok("--s-aqua"), yellow: tok("--s-yellow"),
-        red: tok("--s-red"), gray: tok("--s-gray"),
+        red: tok("--s-red"), gray: tok("--s-gray"), violet: tok("--s-violet"),
     };
 
     // ---- tiny DOM helpers (textContent only — data is untrusted) ----
@@ -110,7 +110,7 @@
             fetchOk(`data/${slug}/current_state.json`).then(r => r.json()),
             fetchOk(`data/${slug}/events.jsonl`).then(r => r.text()),
         ]);
-        const events = evText.split("\n").filter(Boolean).map(l => JSON.parse(l));
+        const events = normalizeEvents(evText.split("\n").filter(Boolean).map(l => JSON.parse(l)));
         return (cache[slug] = { state, events });
     }
 
@@ -161,11 +161,11 @@
         const deltaByDay = new Map();
         for (const ev of events) {
             const day = fmtDate(ev.date);
-            // a new-id republish is a listing that (re)appeared, offsetting its own close;
-            // a published_at bump keeps the same listing, so it's net zero.
+            // a relist / new-id repost is a listing that (re)appeared, offsetting its own close;
+            // a published_at refresh or an edit keeps the same listing, so it's net zero.
             const d = ev.type === "closed" ? -1
                 : (ev.type === "opened" || ev.type === "initialized") ? 1
-                : (ev.type === "republished" && ev.mechanism === "new_job_id") ? 1 : 0;
+                : (ev.type === "republished" && ev.mechanism !== "published_at_changed") ? 1 : 0;
             if (d) deltaByDay.set(day, (deltaByDay.get(day) || 0) + d);
         }
         let acc = 0;
@@ -208,7 +208,7 @@
     // pill label: the event type by default (its class picks the color), or any class + label
     function chip(cls, label = cls) { return h("span", { class: `chip ${cls}` }, label); }
 
-    const CHANGE_TYPES = ["opened", "closed", "republished"];   // observed changes (excludes the initial import)
+    const CHANGE_TYPES = ["opened", "closed", "republished", "edited"];   // observed changes (excludes the initial import)
     const LIFECYCLE_TYPES = [...CHANGE_TYPES, "initialized"];   // events about a posting (not manual notes)
     const SEV = ["fresh", "aging", "stale", "flagged"];
     const SEV_RULES = {
@@ -265,44 +265,47 @@
     }
 
     const SEV_RANK = { fresh: 1, aging: 2, stale: 3, flagged: 4 };
+    // open-roles roster columns; a row is { j: current job, ev: its latest event, sev, history, prior, evergreen }
     const LOG_COLS = [
         { label: "Observed",  w: 150, val: r => r.ev.date || "",                  defDir: -1 },
-        { label: "Type",      w: 112, val: r => r.ev.type,                        defDir: 1 },
-        { label: "Title",     w: 0,   val: r => (r.ev.title || "").toLowerCase(), defDir: 1 },
-        { label: "Location",  w: 118, val: r => r.ev.location || "",              defDir: 1 },
+        { label: "Type",      w: 112, val: r => r.ev.kind || r.ev.type,           defDir: 1 },
+        { label: "Title",     w: 0,   val: r => (r.j.title || "").toLowerCase(),  defDir: 1 },
+        { label: "Location",  w: 118, val: r => r.j.location || "",               defDir: 1 },
         { label: "Severity",  w: 92,  val: r => SEV_RANK[r.sev] || 0,             defDir: -1 },
-        { label: "Published", w: 196, val: r => r.ev.published_at || "",          defDir: -1 },
-        { label: "ATS id",    w: 88,  val: r => r.ev.job_id || "",                defDir: 1 },
+        { label: "Published", w: 196, val: r => r.j.published_at || "",          defDir: -1 },
+        { label: "ATS id",    w: 88,  val: r => r.j.job_id || "",                 defDir: 1 },
     ];
 
-    // Renders an already-sorted, already-paged list of { ev, sev, history } rows. Sorting and
-    // paging live in refreshLog so a header click stays local (no full re-render). A posting
-    // with more than one lifecycle event gets a caret that expands an inline history row.
+    // Renders an already-sorted, already-paged list of roster rows. Sorting and paging live in
+    // refreshLog so a header click stays local (no full re-render). Title, location and link come
+    // from the CURRENT feed snapshot (postings get relabelled in place), the type and observed
+    // time from the posting's latest event. A posting with more than one event gets a caret
+    // that expands its history inline.
     function logTable(rows, onSort, onToggle, heightPx) {
         const head = LOG_COLS.map((c, i) => h("th", {
             class: "sortable",
             onclick: () => onSort(i),
         }, c.label, logSort.col === i ? h("span", { class: "sort-arrow" }, logSort.dir === 1 ? "▲" : "▼") : null));
         const body = [];
-        for (const { ev, sev, history } of rows) {
+        for (const { j, ev, sev, history, prior, evergreen } of rows) {
             const expandable = (history || []).length > 1;
-            const open = expandable && logOpen.has(ev.job_id);
+            const open = expandable && logOpen.has(j.job_id);
             const toggle = expandable
-                ? rowToggle(open, `Show history (${history.length} events)`, () => onToggle(ev.job_id))
+                ? rowToggle(open, `Show history (${history.length} events)`, () => onToggle(j.job_id))
                 : h("span", { class: "row-toggle-gap" });
             body.push(h("tr", { class: expandable ? "has-history" : "" },
                 h("td", { class: "dt" }, fmtStamp(ev.date)),
-                h("td", {}, chip(ev.type)),
-                h("td", { class: "wrap", title: ev.title || "" },
+                h("td", {}, eventChip(ev)),
+                h("td", { class: "wrap", title: [j.title, ...prior.map(l => `was: ${l}`)].join("\n") },
                     toggle,
-                    ev.type === "headcount_manual" ? `headcount = ${ev.value} (${ev.source})`
-                    : ev.type === "noted_manual" ? h("span", {}, jobLink(ev), `, first seen ${ev.first_seen} (${ev.source})`)
-                    : jobLink(ev)),
-                h("td", {}, ev.location || ""),
+                    prior.length ? h("span", { class: "relabel", title: prior.map(l => `was: ${l}`).join("\n") }, "✎") : null,
+                    evergreen ? h("span", { class: "chip evergreen", title: `listed ${EVERGREEN_DAYS}+ days, never closed or reposted` }, "evergreen") : null,
+                    jobLink(j)),
+                h("td", { title: j.location || "" }, j.location || ""),
                 h("td", {}, sev ? chip(`sev-${sev}`, sev) : ""),
-                h("td", { class: "dt" }, fmtPublished(ev.published_at)),
-                atsIdCell(ev.job_id)));
-            if (open) body.push(historyRow(LOG_COLS.length, history, false));   // one posting: its id is the row's
+                h("td", { class: "dt" }, fmtPublished(j.published_at)),
+                atsIdCell(j.job_id)));
+            if (open) body.push(historyRow(LOG_COLS.length, history, false, labelOf(j)));   // one posting: its id is the row's
         }
         return fixedTable(LOG_COLS, head, body, heightPx);
     }
@@ -319,15 +322,21 @@
         }, "▸");
     }
 
-    // inline expanded row under a table row: one line per event (date, type, optionally its ATS id)
-    function historyRow(colspan, hist, withId) {
+    // inline expanded row under a table row: one line per event (date, type, what it said or
+    // changed, optionally its ATS id). The label is shown when it differs from the current one,
+    // so the history doubles as the posting's label history.
+    function historyRow(colspan, hist, withId, currentLabel) {
+        const note = hv => hv.type === "edited" ? editSummary(hv)
+            : hv.type === "noted_manual" ? `first seen ${hv.first_seen} (${hv.source})`
+            : labelOf(hv) && labelOf(hv) !== currentLabel ? `as “${labelOf(hv)}”` : "";
         return h("tr", { class: "log-detail-row" },
             h("td", { colspan },
                 h("ol", { class: "log-history" }, hist.map(hv =>
                     h("li", {},
                         h("span", { class: "dt log-history-date" }, fmtStamp(hv.date)),
-                        chip(hv.type),
-                        withId ? h("span", { class: "log-history-id", title: hv.job_id || "" }, hv.job_id || "") : null)))));
+                        eventChip(hv),
+                        h("span", { class: "log-history-note", title: note(hv) }, note(hv)),
+                        withId ? h("span", { class: "log-history-id", title: hv.job_id || "" }, hv.job_id || "") : h("span"))))));
     }
 
     // fixed-layout table; cols carry pixel widths (w: 0 = flexible). minHeight reserves a full
@@ -364,6 +373,212 @@
             : null;
     }
     const present = list => list.filter(Boolean);
+
+    // =====================================================================================
+    // ANALYSIS: one pass per company, shared by the company page, the overview and the
+    // league table, so every view agrees on identity, ages and repost counts.
+    // =====================================================================================
+
+    // How a republish happened. All three are reposts (HR touched the posting); the kind
+    // only says how.
+    const REPOST_KINDS = {
+        relisted: "unlisted, then put back up under the same ATS id",
+        refreshed: "publish date refreshed while it stayed listed",
+        "new id": "closed, then posted again under a new ATS id",
+    };
+    const MIN_DAY = (a, b) => (!a ? b : !b ? a : a < b ? a : b);   // ISO strings compare as dates
+    const median = xs => {
+        if (!xs.length) return null;
+        const s = [...xs].sort((a, b) => a - b), m = s.length >> 1;
+        return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
+    };
+    const EVERGREEN_DAYS = 120;   // listed this long without ever closing or being reposted
+
+    // Display-only normalisation; the log on disk is append-only and never rewritten.
+    //  - order by observation time (a union merge or a backdated manual line can land out of order)
+    //  - an older poller filed a posting that came back >60 days after closing as `initialized`
+    //    (a baseline straggler). We watched it close and return, so it is a republish.
+    //  - tag each republish with its kind (relisted / refreshed / new id)
+    function normalizeEvents(events) {
+        events.sort((a, b) => (Date.parse(a.date) || 0) - (Date.parse(b.date) || 0));   // stable
+        const closedIds = new Set();
+        for (const e of events) {
+            if (e.type === "closed") { if (e.job_id) closedIds.add(e.job_id); continue; }
+            if (e.type === "initialized" && e.job_id && closedIds.has(e.job_id)) {
+                e.type = "republished"; e.mechanism = "same_job_id"; e.reclassified = true;
+            }
+            if (e.type === "republished")
+                e.kind = e.mechanism === "published_at_changed" ? "refreshed"
+                    : e.mechanism === "same_job_id" || closedIds.has(e.job_id) ? "relisted" : "new id";
+        }
+        return events;
+    }
+
+    // A role is everything connected by a shared ATS id or a shared title+location: a posting
+    // keeps its identity through in-place relabels (same id, new label) and through reposts
+    // under a fresh id (same label, new id). Union-find over "id:" and "lk:" nodes.
+    function roleIndex(events, jobs) {
+        const parent = new Map();
+        const find = x => {
+            if (!parent.has(x)) parent.set(x, x);
+            while (parent.get(x) !== x) { parent.set(x, parent.get(parent.get(x))); x = parent.get(x); }
+            return x;
+        };
+        const union = (a, b) => { const ra = find(a), rb = find(b); if (ra !== rb) parent.set(ra, rb); };
+        const link = (id, lk) => {
+            if (id && lk) union(`id:${id}`, `lk:${lk}`);
+            else if (id) find(`id:${id}`);
+            else if (lk) find(`lk:${lk}`);
+        };
+        for (const e of events) {
+            if (e.type === "headcount_manual") continue;
+            link(e.job_id, e.lineage_key);
+            if (e.previous_lineage_key) link(e.job_id, e.previous_lineage_key);
+        }
+        for (const j of jobs) link(j.job_id, j.lineage_key);
+        return {
+            ofEvent: e => e.job_id ? find(`id:${e.job_id}`) : find(`lk:${e.lineage_key || ""}`),
+            ofId: id => find(`id:${id}`),
+        };
+    }
+
+    // Workable (and maybe others) fill department with the company's own name when HR never
+    // set one ("Capella" at Capella Space). That says nothing, so treat it as no department.
+    const squash = s => (s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+    function deptOf(cfg, j) {
+        const d = squash(j.department);
+        if (!d) return "";
+        const names = [cfg.slug, cfg.name, cfg.board].map(squash).filter(Boolean);
+        return names.some(n => n === d || n.startsWith(d)) ? "" : j.department;
+    }
+    // hybrid binds you to an office: only a fully remote role counts (older snapshots carry
+    // Ashby's isRemote, which is true for hybrid, so prefer the workplace type when present)
+    const isRemote = j => j.workplace_type ? j.workplace_type === "Remote" : !!j.is_remote;
+    const isHybrid = j => j.workplace_type === "Hybrid";
+    const labelOf = e => [e.title, e.location].filter(Boolean).join(" · ");
+
+    function analyze(cfg, state, events) {
+        const jobs = state.jobs || [];
+        const now = Date.now();
+        const idx = roleIndex(events, jobs);
+        const roles = new Map();     // role key -> aggregate
+        const postings = new Map();  // job_id   -> aggregate
+        const getRole = k => {
+            let r = roles.get(k);
+            if (!r) roles.set(k, r = { key: k, reposts: 0, repostEvents: [], kinds: {}, first: "", last: "",
+                title: "", location: "", job_id: "", noted: "", events: [], lastDate: "" });
+            return r;
+        };
+        const getPosting = id => {
+            let p = postings.get(id);
+            if (!p) postings.set(id, p = { id, events: [], firstPub: "", viaNewId: false, closes: 0, labels: [] });
+            return p;
+        };
+        for (const e of events) {
+            if (e.type === "headcount_manual") continue;
+            const r = getRole(idx.ofEvent(e));
+            r.events.push(e);
+            if (e.date > r.lastDate) r.lastDate = e.date;
+            if (e.type === "noted_manual") { r.noted = MIN_DAY(r.noted, e.first_seen); continue; }
+            if (e.type !== "closed") {
+                const p = e.published_at || e.date;
+                r.first = MIN_DAY(r.first, p);
+                if (p >= r.last) { r.last = p; r.title = e.title; r.location = e.location; r.job_id = e.job_id; }
+            }
+            if (e.type === "republished") {
+                r.reposts++; r.repostEvents.push(e); r.kinds[e.kind] = (r.kinds[e.kind] || 0) + 1;
+            }
+            if (!e.job_id) continue;
+            const p = getPosting(e.job_id);
+            p.events.push(e);
+            p.firstPub = MIN_DAY(p.firstPub, e.published_at || "");
+            if (e.type === "closed") p.closes++;
+            if (e.type === "republished" && e.kind === "new id") p.viaNewId = true;
+            const lab = labelOf(e);
+            if (lab && !p.labels.includes(lab)) p.labels.push(lab);
+        }
+        const openRoleKeys = new Set();
+        for (const j of jobs) {
+            const p = getPosting(j.job_id);
+            p.firstPub = MIN_DAY(p.firstPub, j.published_at || "");
+            const k = idx.ofId(j.job_id);
+            openRoleKeys.add(k);
+            const r = getRole(k);
+            // the open posting's current label names the role
+            r.title = j.title; r.location = j.location; r.job_id = j.job_id;
+        }
+        for (const p of postings.values()) p.events.sort((a, b) => Date.parse(b.date) - Date.parse(a.date));
+        for (const r of roles.values()) r.events.sort((a, b) => Date.parse(b.date) - Date.parse(a.date));
+
+        const roleOfId = id => roles.get(idx.ofId(id)) || getRole(idx.ofId(id));
+        // When a posting really started. Its own earliest publish date; a posting that came
+        // back under a new id inherits its role's first sighting (a repost is the same role, so
+        // the clock does not restart); a hand-noted first sighting extends it further back.
+        const postingStart = id => {
+            const p = postings.get(id), r = roleOfId(id);
+            let s = p ? p.firstPub : "";
+            if (p && p.viaNewId) s = MIN_DAY(s, r.first);
+            return MIN_DAY(s, r.noted);
+        };
+        const daysListed = ev => (ev.date ? Math.max(0, ageDays(postingStart(ev.job_id) || ev.published_at, Date.parse(ev.date))) : 0);
+        const repostsOfId = id => roleOfId(id).reposts;
+        const jobAge = j => ageDays(postingStart(j.job_id) || j.published_at, now);
+        const jobSev = j => sevByDays(jobAge(j), repostsOfId(j.job_id));
+        const isEvergreen = j => {
+            const p = postings.get(j.job_id);
+            return jobAge(j) >= EVERGREEN_DAYS && repostsOfId(j.job_id) === 0 && !(p && p.closes);
+        };
+        // cadence: median days between consecutive publishes of a role (first sighting, then
+        // each repost). Only meaningful from two reposts on.
+        const cadence = r => {
+            if (r.reposts < 2) return null;
+            const ts = [r.first, ...r.repostEvents.map(e => e.date)].map(Date.parse).filter(Number.isFinite).sort((a, b) => a - b);
+            const gaps = ts.slice(1).map((t, i) => (t - ts[i]) / DAY_MS);
+            const m = median(gaps);
+            return m == null ? null : Math.max(1, Math.round(m));
+        };
+
+        // ---- momentum: what came into the feed vs what left it ----
+        const arrives = e => e.type === "opened"
+            || (e.type === "republished" && e.kind !== "refreshed");   // back in the feed
+        const within = (e, days) => now - Date.parse(e.date) <= days * DAY_MS;
+        const lifecycle = events.filter(e => ["opened", "closed", "republished", "initialized"].includes(e.type));
+        const seed = lifecycle.length ? lifecycle[0].date : null;
+        const in30 = lifecycle.filter(e => within(e, 30)), in42 = lifecycle.filter(e => within(e, 42));
+        const opened30 = in30.filter(arrives).length, closed30 = in30.filter(e => e.type === "closed").length;
+        const opened42 = in42.filter(arrives).length, closed42 = in42.filter(e => e.type === "closed").length;
+        const net30 = opened30 - closed30;
+        const tracked = seed && now - Date.parse(seed) > 42 * DAY_MS;   // too young to judge otherwise
+        const openN = jobs.length;
+        const signal = !tracked ? "new"
+            : opened42 <= 1 && closed42 >= 3 ? "freeze"
+            : net30 <= -Math.max(3, openN * 0.1) ? "shrinking"
+            : net30 >= Math.max(3, openN * 0.1) ? "growing"
+            : "steady";
+
+        const sev = tallySev(jobs, jobSev);
+        const closes = events.filter(e => e.type === "closed");
+        const lastHc = [...events].reverse().find(e => e.type === "headcount_manual") || null;
+        return {
+            cfg, state, events, jobs, roles, postings, openRoleKeys, roleOfId, postingStart, daysListed,
+            repostsOfId, jobAge, jobSev, isEvergreen, cadence, arrives,
+            opened30, closed30, net30, signal, sev, seed,
+            headcount: lastHc ? lastHc.value : null, lastHc,
+            medianClose: median(closes.map(daysListed)),
+            reposts90: events.filter(e => e.type === "republished" && within(e, 90)).length,
+            evergreen: jobs.filter(isEvergreen).length,
+        };
+    }
+
+    const SIGNALS = {
+        freeze: "at most one role came in over 6 weeks while several closed",
+        shrinking: "closed clearly more roles than it opened in the last 30 days",
+        growing: "opened clearly more roles than it closed in the last 30 days",
+        steady: "openings and closures roughly balance over the last 30 days",
+        new: "tracked for under 6 weeks, too early to call",
+    };
+    const signalChip = s => h("span", { class: `chip sig-${s}`, title: SIGNALS[s] }, s === "freeze" ? "hiring freeze?" : s);
+    const kindsText = kinds => Object.entries(kinds).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${n} ${k}`).join(" · ");
 
     // Overview map: one marker per resolved location, sized by open-role count.
     // Coordinates come from the committed geocache (data/geocache.json); the
@@ -412,10 +627,23 @@
         setTimeout(() => map.invalidateSize(), 60);
     }
 
-    function renderSidebar(slug, state, events) {
-        const cfg = companies.find(c => c.slug === slug) || {};
-        const jobs = state.jobs;
-        const factRow = (k, v) => h("div", { class: "row" },
+    // pill for an event: republishes show HOW they happened, edits show WHAT changed
+    function editSummary(ev) {
+        return Object.entries(ev.changes || {}).map(([f, v]) => f === "description"
+            ? "description rewritten"
+            : `${f.replace("_", " ")}: ${v.from || "(none)"} → ${v.to || "(none)"}`).join("; ");
+    }
+    function eventChip(ev) {
+        if (ev.type === "republished")
+            return h("span", { class: "chip republished", title: `republished: ${REPOST_KINDS[ev.kind] || "posted again"}` },
+                ev.kind || "republished");
+        if (ev.type === "edited") return h("span", { class: "chip edited", title: editSummary(ev) }, "edited");
+        return chip(ev.type);
+    }
+
+    function renderSidebar(slug, A) {
+        const { cfg, state, jobs } = A;
+        const factRow = (k, v, help) => h("div", { class: "row", title: help || null },
             h("dt", {}, k), h("dd", {}, v instanceof Node ? v : String(v)));
 
         // dark/black logos get inverted to white on the dark sidebar; colored logos
@@ -430,22 +658,30 @@
         };
 
         // "ATS response": the status code the feed returned on the last poll (no error == it answered
-        // 200; an outage carries the error code), stamped with the bot's run time. This proves the
-        // feed is reachable regardless of whether any job data changed.
-        const err = state.feed_error;
-        const feedStatus = h("span", { class: "feed-pill " + (err ? "bad" : "ok"), title: err ? err.message : "OK" },
-            (err ? (err.code ? String(err.code) : err.message) : "200")
+        // 200; an outage carries the error code), stamped with the bot's run time. A feed that
+        // answered with an empty board is shown as such while the poller confirms it.
+        const err = state.feed_error, empty = state.empty_polls;
+        const feedStatus = h("span", {
+            class: "feed-pill " + (err ? "bad" : empty ? "warn" : "ok"),
+            title: err ? err.message : empty ? `The feed listed no jobs on the last ${empty} poll(s). Roles are only closed once it stays empty for 3 polls in a row.` : "OK",
+        }, (err ? (err.code ? String(err.code) : err.message) : empty ? `empty ${empty}/3` : "200")
             + (polledAt ? ` · ${fmtStamp(polledAt)}` : ""));
 
+        const depts = new Set(jobs.map(j => deptOf(cfg, j)).filter(Boolean)).size;
+        const hybrid = jobs.filter(isHybrid).length;
         const derived = [
-            ["Departments", new Set(jobs.map(j => j.department).filter(Boolean)).size],
+            ["Departments", depts || "not published", depts ? "" : "This feed does not say which department a role belongs to."],
             ["Locations", new Set(jobs.map(j => j.location).filter(Boolean)).size],
-            ["Remote roles", jobs.filter(j => j.is_remote).length],
-            ["Tracking since", events.length ? fmtDate(events[0].date) : "n/a"],
+            ["Remote roles", jobs.filter(isRemote).length, "Fully remote only. Hybrid roles still bind you to an office."],
+            hybrid ? ["Hybrid roles", hybrid] : null,
+            ["Evergreen roles", A.evergreen, `Listed ${EVERGREEN_DAYS}+ days without ever closing or being reposted: often a standing talent-pipeline ad rather than a live vacancy.`],
+            ["Last 30 days", `+${A.opened30} / −${A.closed30}`, "Roles that came into the feed (new or back) vs roles that left it."],
+            ["Momentum", signalChip(A.signal), SIGNALS[A.signal]],
+            ["Tracking since", A.seed ? fmtDate(A.seed) : "n/a"],
             ["Feed", `${cap(state.source)} (public)`],
             ["ATS response", feedStatus],
             ["Last change", state.fetched_at ? fmtStamp(state.fetched_at) : "n/a"],
-        ];
+        ].filter(Boolean);
 
         document.getElementById("detail").replaceChildren(
             logoBox,
@@ -458,58 +694,34 @@
                         h("dd", {}, cfg.partners.map(p => h("div", {}, p))))
                     : null),
             h("div", { class: "side-sect" }, "Hiring footprint"),
-            h("dl", { class: "side-facts" }, derived.map(([k, v]) => factRow(k, v))));
+            h("dl", { class: "side-facts" }, derived.map(([k, v, help]) => factRow(k, v, help))));
     }
 
-    function renderCompany(slug, { state, events }) {
-        const app = document.getElementById("app");
-        const jobs = state.jobs;
-        const republishes = events.filter(e => e.type === "republished").length;
-        const headcounts = events.filter(e => e.type === "headcount_manual");
-        const lastHc = headcounts[headcounts.length - 1];
-        const firstPoll = events.length ? fmtDate(events[0].date) : "n/a";
-
-        // --- role lineage (identity across republishes) ---
-        // republishes = number of actual `republished` events for the role (a fresh
-        // publish date or a new id after closing). Concurrent, distinct roles that merely
-        // share a title+location are NOT counted as republishes of one another.
-        const lineage = new Map();
-        const getLin = (k, ev) => {
-            let r = lineage.get(k);
-            if (!r) { r = { title: ev.title, location: ev.location, republishes: 0, first: "", last: "" }; lineage.set(k, r); }
-            return r;
-        };
-        for (const ev of events) {
-            if (!ev.lineage_key) continue;
-            if (ev.type === "noted_manual") {
-                // hand-logged observation (e.g. seen before tracking began): extends age only
-                const r = getLin(ev.lineage_key, ev);
-                if (ev.first_seen && (!r.first || ev.first_seen < r.first)) r.first = ev.first_seen;
-                continue;
-            }
-            if (!["opened", "republished", "initialized"].includes(ev.type)) continue;
-            const r = getLin(ev.lineage_key, ev);
-            if (ev.type === "republished") r.republishes++;
-            const p = ev.published_at || ev.date;
-            if (!r.first || p < r.first) r.first = p;
-            if (p > r.last) { r.last = p; r.title = ev.title; r.location = ev.location; r.job_id = ev.job_id; }
+    // monthly in/out of the feed for the momentum chart (last 12 months of observations)
+    function monthlyFlow(A) {
+        const inM = new Map(), outM = new Map();
+        for (const e of A.events) {
+            if (!e.date) continue;
+            const m = monthKey(e.date);
+            if (A.arrives(e)) inM.set(m, (inM.get(m) || 0) + 1);
+            else if (e.type === "closed") outM.set(m, (outM.get(m) || 0) + 1);
         }
-        const openKeys = new Set(jobs.map(j => j.lineage_key));
-        const republishesOf = k => (lineage.get(k) || {}).republishes || 0;
+        const months = monthRange([...inM.keys(), ...outM.keys()].map(m => ({ published_at: m })));
+        return { months, opened: months.map(m => inM.get(m) || 0), closed: months.map(m => outM.get(m) || 0) };
+    }
 
-        // --- repost severity ---
-        // Judged PER POSTING: age from this posting's own publish date, plus how many times
-        // the role (lineage) has actually been republished. So several distinct, concurrent
-        // roles that merely share a title+location never drag each other's severity — a
-        // brand-new posting reads fresh even if an older sibling has lingered for months.
+    function renderCompany(slug, A) {
+        const app = document.getElementById("app");
+        const { cfg, state, events, jobs } = A;
+        const republishes = events.filter(e => e.type === "republished");
+        const kindTotals = {};
+        for (const e of republishes) kindTotals[e.kind] = (kindTotals[e.kind] || 0) + 1;
+        const edits = events.filter(e => e.type === "edited").length;
+        const lastHc = A.lastHc;
         const nowMs = Date.now();
-        const sevFor = (publishedAt, reposts) => sevByDays(ageDays(publishedAt, nowMs), reposts);
-        const jobSev = j => sevFor(j.published_at, republishesOf(j.lineage_key));
-        const eventSev = ev => LIFECYCLE_TYPES.includes(ev.type)
-            ? sevFor(ev.published_at, republishesOf(ev.lineage_key)) : null;
-        const sevCounts = tallySev(jobs, jobSev);
-        // click a pill to filter the event log to that severity (multiple active)
-        const logLegend = severityLegend(sevCounts, logSev, () => { logPage = 0; refreshLog(); });
+
+        // click a pill to filter the open-roles table to that severity (multiple active)
+        const logLegend = severityLegend(A.sev, logSev, () => { logPage = 0; refreshLog(); });
 
         const meta = document.getElementById("poll-meta");
         const ranAt = polledAt ? `${fmtStamp(polledAt)} ${zoneLabel()}` : "";
@@ -520,23 +732,23 @@
             meta.textContent = ranAt ? `Last bot run: ${ranAt}` : "";
             meta.classList.remove("feed-down");
         }
-        renderSidebar(slug, state, events);
+        renderSidebar(slug, A);
 
         // --- hero: stat tiles column + overview map ---
         const tiles = h("section", { id: "tiles" },
             tile(state.job_count, "open roles", null, "briefcase",
                 "Positions currently listed in the company's public feed."),
-            tile(republishes, "republishes observed", null, "repost",
-                "Times a listed role got a fresh publish date or reappeared under a new id since tracking began."),
-            tile(events.length, "events logged", `since ${firstPoll}`, "list",
-                "Every change recorded (opened, closed, republished) since tracking began."),
+            tile(republishes.length, "republishes observed", kindsText(kindTotals) || null, "repost",
+                "Times HR put a role back up since tracking began: relisted under the same id, refreshed publish date, or reposted under a new id."),
+            tile(events.length, "events logged", `since ${A.seed ? fmtDate(A.seed) : "n/a"}${edits ? ` · ${edits} edits` : ""}`, "list",
+                "Every line in the log: opens, closes, republishes and in-place edits, plus the initial import and any manual notes."),
             lastHc ? tile(lastHc.value.toLocaleString("en-US"), "headcount",
                 `${lastHc.source}, ${fmtDate(lastHc.date)}, manual`, "users",
                 "Most recent headcount, entered by hand from a public source. Never scraped or automated.") : null);
         const mapEl = h("div", { id: "map" });
         const introCard = h("div", { class: "hero-intro" },
             h("div", { class: "hero-intro-head" }, "What is RepostWatch?"),
-            h("div", { class: "hero-intro-body" }, introParagraphs(companies.find(c => c.slug === slug) || {}, slug)));
+            h("div", { class: "hero-intro-body" }, introParagraphs(cfg, slug)));
         const hero = h("div", { class: "hero" },
             introCard,
             h("div", { class: "map-card" }, h("span", { class: "map-badge" }, "Open roles by location"), mapEl),
@@ -545,12 +757,15 @@
         // --- current picture ---
         const months = monthRange(jobs);
         const perMonth = months.map(m => jobs.filter(j => monthKey(j.published_at) === m).length);
+        const hasDepts = jobs.some(j => deptOf(cfg, j));
         const gridNow = h("div", { class: "chart-grid" },
             card("Postings published per month", "Publish dates of currently listed roles. Republishing refreshes the date.",
                 p => Charts.columns(p, months, [{ name: "postings", color: C.blue, values: perMonth }],
                     { catLabel: monthLabel, catTitle: monthTitle })),
             card("Open roles by department", "currently listed",
-                p => Charts.barsH(p, countBy(jobs, j => j.department, 10), { color: C.blue, unit: "roles" })),
+                p => hasDepts
+                    ? Charts.barsH(p, countBy(jobs, j => deptOf(cfg, j), 10), { color: C.blue, unit: "roles" })
+                    : Charts.emptyNote(p, "This company's feed does not publish departments.")),
             card("Open roles by location", "primary location of currently listed roles",
                 p => Charts.barsH(p, countBy(jobs, j => j.location, 10), { color: C.aqua, unit: "roles" })));
 
@@ -573,6 +788,7 @@
         const wkSeries = [
             { name: "opened", color: C.aqua },
             { name: "republished", color: C.yellow },
+            { name: "edited", color: C.violet },
             { name: "closed", color: C.red },
         ].map(s => ({ ...s, values: weeks.map(w => weekCounts.get(`${w}|${s.name}`) || 0) }));
 
@@ -583,49 +799,48 @@
                     : Charts.timeLine(p, [{ name: "open roles", color: C.blue, points: oot }], { area: true, zeroBase: false })),
             card("Events per week", "Stacked by type. Initial import excluded.",
                 p => Charts.columns(p, weeks, wkSeries,
-                    { emptyMsg: "No post-import events yet. Fills in as the daily polls observe changes." })),
-            card("Time to close", "how long roles stayed listed before they closed",
+                    { emptyMsg: "No post-import events yet. Fills in as the polls observe changes." })),
+            card("Time to close", "how long roles stayed listed before they closed, counted from first sighting (reposts don't restart the clock)",
                 p => {
-                    const closes = events.filter(e => e.type === "closed" && e.published_at && e.date);
+                    const closes = events.filter(e => e.type === "closed" && e.date);
                     if (closes.length < 3)
                         return Charts.emptyNote(p, closes.length
                             ? `Only ${closes.length} closed role${closes.length === 1 ? "" : "s"} so far; the spread fills in as more close.`
                             : "No roles have closed since tracking began.");
                     const bins = [["<1mo", 30], ["1-2mo", 60], ["2-3mo", 90], ["3-6mo", 180], ["6mo+", Infinity]];
                     const counts = bins.map(() => 0);
-                    for (const e of closes) {
-                        const d = Math.max(0, ageDays(e.published_at, Date.parse(e.date)));
-                        counts[bins.findIndex(([, max]) => d < max)]++;
-                    }
+                    for (const e of closes) counts[bins.findIndex(([, max]) => A.daysListed(e) < max)]++;
                     return Charts.columns(p, bins.map(([lab]) => lab), [{ name: "roles", color: C.blue, values: counts }]);
                 }));
 
-        // full lineage history (every posting under a role, across reposts / new ids), newest first,
-        // so a republished row can expand to show the id history of that role's repeat postings.
-        const historyByLineage = new Map();
-        for (const e of events) {
-            if (!e.lineage_key || e.type === "headcount_manual") continue;
-            let list = historyByLineage.get(e.lineage_key);
-            if (!list) historyByLineage.set(e.lineage_key, list = []);
-            list.push(e);
-        }
-        for (const list of historyByLineage.values())
-            list.sort((a, b) => Date.parse(b.date) - Date.parse(a.date));
+        // --- hiring momentum --- (full width: monthly in vs out of the feed, net marked)
+        const flow = monthlyFlow(A);
+        const momentumPlot = h("div", { class: "plot" });
+        const momentumCard = h("div", { class: "pcard" },
+            h("div", { class: "pcard-head" }, h("h3", {}, "Hiring momentum"), signalChip(A.signal)),
+            h("p", { class: "caption" },
+                `Roles coming into the feed (new, or back after a close) above the line, roles leaving it below, per month; the tick marks the net. Last 30 days: +${A.opened30} / −${A.closed30}.`),
+            momentumPlot);
+        momentumCard._render = () => Charts.diverging(momentumPlot, flow.months,
+            { name: "came in", color: C.aqua, values: flow.opened },
+            { name: "left", color: C.red, values: flow.closed },
+            { catLabel: monthLabel, catTitle: monthTitle, emptyMsg: "No movement observed yet." });
 
         // --- republished roles --- (the flagship view; only shown once there is data)
-        const repeats = [...lineage.entries()].filter(([, r]) => r.republishes > 0)
-            .sort((a, b) => b[1].republishes - a[1].republishes);
+        const repeats = [...A.roles.values()].filter(r => r.reposts > 0)
+            .sort((a, b) => b.reposts - a.reposts || (a.title || "").localeCompare(b.title || ""));
         let repSection = null;
         if (repeats.length) {
             const REP_COLS = [
-                { label: "Role", w: 0 }, { label: "Location", w: 130 }, { label: "Times published", w: 124 },
-                { label: "First seen", w: 104 }, { label: "Last published", w: 120 }, { label: "Status", w: 88 },
+                { label: "Role", w: 0 }, { label: "Location", w: 130 }, { label: "Times", w: 64 },
+                { label: "How", w: 190 }, { label: "Cadence", w: 82 },
+                { label: "First seen", w: 104 }, { label: "Status", w: 80 },
                 { label: "ATS id", w: 88 },   // the latest posting's id (a republished role may have had several)
             ];
-            const repMatch = ([, r]) => {
+            const repMatch = r => {
                 const q = repQuery.trim().toLowerCase();
-                return !q || (r.title || "").toLowerCase().includes(q) || (r.location || "").toLowerCase().includes(q)
-                    || (r.job_id || "").toLowerCase().includes(q);
+                return !q || r.events.some(e => `${e.title || ""} ${e.location || ""} ${e.job_id || ""}`.toLowerCase().includes(q))
+                    || `${r.title} ${r.location}`.toLowerCase().includes(q);
             };
             const repBody = h("div");
             const repPager = h("div");
@@ -634,21 +849,24 @@
                 const filtered = repeats.filter(repMatch);
                 const pg = pageOf(filtered, repPage, repSize);
                 repPage = pg.page;
-                repBody.replaceChildren(fixedTable(REP_COLS, plainHead(REP_COLS), pg.shown.flatMap(([key, r]) => {
-                    const hist = historyByLineage.get(key) || [];
-                    const open = repOpen.has(key);
+                repBody.replaceChildren(fixedTable(REP_COLS, plainHead(REP_COLS), pg.shown.flatMap(r => {
+                    const hist = r.events;
+                    const open = repOpen.has(r.key);
                     const toggle = rowToggle(open, `Show posting history (${hist.length} events)`,
-                        () => { repOpen.has(key) ? repOpen.delete(key) : repOpen.add(key); refreshRep(); });
-                    const isOpen = openKeys.has(key);
+                        () => { repOpen.has(r.key) ? repOpen.delete(r.key) : repOpen.add(r.key); refreshRep(); });
+                    const isOpen = A.openRoleKeys.has(r.key);
+                    const cad = A.cadence(r);
                     const rows = [h("tr", { class: "has-history" },
-                        h("td", { class: "wrap", title: r.title || "" }, toggle, chip("republished"), " ", r.title),
+                        h("td", { class: "wrap", title: r.title || "" }, toggle, r.title),
                         h("td", {}, r.location || ""),
-                        h("td", { class: "num" }, String(r.republishes + 1)),
-                        h("td", { class: "dt" }, fmtDate(r.first)),
-                        h("td", { class: "dt" }, fmtDate(r.last)),
+                        h("td", { class: "num" }, String(r.reposts + 1)),
+                        h("td", { title: Object.keys(r.kinds).map(k => `${k}: ${REPOST_KINDS[k]}`).join("\n") }, kindsText(r.kinds)),
+                        h("td", { class: "num", title: cad ? `put back up about every ${cad} days` : "needs two reposts to tell" },
+                            cad ? `~${cad}d` : ""),
+                        h("td", { class: "dt" }, fmtDate(MIN_DAY(r.first, r.noted))),
                         h("td", {}, chip(isOpen ? "opened" : "closed", isOpen ? "open" : "closed")),
                         atsIdCell(r.job_id))];
-                    if (open) rows.push(historyRow(REP_COLS.length, hist, true));   // a role may span several ids
+                    if (open) rows.push(historyRow(REP_COLS.length, hist, true, labelOf(r)));   // a role may span several ids
                     return rows;
                 }), bodyHeight(Math.min(repSize, filtered.length))));
                 repControls.replaceChildren(...present([
@@ -673,38 +891,28 @@
         // ICEYE role posted as "...Berlin"/Berlin was later retitled "...Germany"/Munich on the same
         // job id, then closed), so it must still be findable by its original "Berlin" label.
         const jobHistoryText = new Map();
-        for (const e of events) {
-            if (!e.job_id) continue;
-            jobHistoryText.set(e.job_id,
-                `${jobHistoryText.get(e.job_id) || ""} ${e.title || ""} ${e.location || ""} ${e.job_id}`.toLowerCase());
-        }
+        const addText = (id, s) => jobHistoryText.set(id, `${jobHistoryText.get(id) || ""} ${s}`.toLowerCase());
+        for (const e of events) if (e.job_id) addText(e.job_id, `${e.title || ""} ${e.location || ""} ${e.job_id}`);
+        for (const j of jobs) addText(j.job_id, `${j.title || ""} ${j.location || ""}`);
 
-        // --- event log ---
-        // the event log is the live roster: one row per posting still in the feed, showing that
-        // posting's most recent non-closed event (its current status). the full lifecycle of each
-        // posting — including its closures and reopens — is kept in historyByJob, so a row with
-        // more than one event can be expanded inline to show that specific listing's story.
-        const openJobIds = new Set(jobs.map(j => j.job_id));
-        const historyByJob = new Map();          // job_id -> its events, newest first
-        for (const e of events) {
-            if (e.type === "headcount_manual" || !openJobIds.has(e.job_id)) continue;
-            let list = historyByJob.get(e.job_id);
-            if (!list) historyByJob.set(e.job_id, list = []);
-            list.push(e);
-        }
-        const allLogEvents = [];                 // one roster row per posting: its latest non-closed event
-        for (const list of historyByJob.values()) {
-            list.sort((a, b) => Date.parse(b.date) - Date.parse(a.date));   // newest first
-            const latest = list.find(e => e.type !== "closed");             // roster row = current status
-            if (latest) allLogEvents.push(latest);
-        }
-        const matchQuery = ev => {
+        // --- open roles --- (the live roster: one row per posting in the feed, labelled as it
+        // reads NOW, with the type of its latest event; the full lifecycle of that listing,
+        // closures, reopens and edits included, expands inline)
+        const rosterRows = jobs.map(j => {
+            const p = A.postings.get(j.job_id);
+            const history = p ? p.events : [];
+            const ev = history.find(e => e.type !== "closed") || { type: "initialized", date: state.fetched_at };
+            const prior = (p ? p.labels : []).filter(l => l !== labelOf(j));
+            return { j, ev, history, prior, sev: A.jobSev(j), evergreen: A.isEvergreen(j) };
+        });
+        const matchQuery = r => {
             const q = logQuery.trim().toLowerCase();
             if (!q) return true;
-            return (ev.title || "").toLowerCase().includes(q)
-                || (ev.location || "").toLowerCase().includes(q)
-                || (ev.type || "").toLowerCase().includes(q)
-                || (jobHistoryText.get(ev.job_id) || "").includes(q);   // match any past label
+            return (r.j.title || "").toLowerCase().includes(q)
+                || (r.j.location || "").toLowerCase().includes(q)
+                || (r.ev.kind || r.ev.type || "").toLowerCase().includes(q)
+                || (q === "evergreen" && r.evergreen)
+                || (jobHistoryText.get(r.j.job_id) || "").includes(q);   // match any past label
         };
         const onSort = i => {
             if (logSort.col === i) logSort.dir *= -1;
@@ -721,10 +929,7 @@
         const bottomWrap = h("div");
         function refreshLog() {
             const col = LOG_COLS[logSort.col];
-            const decorated = allLogEvents
-                .filter(matchQuery)
-                .map(ev => ({ ev, sev: eventSev(ev), history: historyByJob.get(ev.job_id) || [] }))
-                .filter(r => logSev.size === 0 || logSev.has(r.sev));
+            const decorated = rosterRows.filter(r => matchQuery(r) && (logSev.size === 0 || logSev.has(r.sev)));
             decorated.sort((a, b) => {
                 const va = col.val(a), vb = col.val(b);
                 return (va < vb ? -1 : va > vb ? 1 : 0) * logSort.dir;
@@ -744,13 +949,12 @@
                 modified ? h("button", { class: "mini-btn", onclick: () => { resetLogState(); route(); } }, "Reset") : null,
             ]));
 
-            // bottom: Prev/Next pager, matching Closed roles (shown when more than one page)
             bottomWrap.replaceChildren(...present([
                 pager(logPage, pg.pages, logSize, total, p => { logPage = p; refreshLog(); })]));
         }
         const searchInput = h("input", {
-            class: "log-search", type: "search", placeholder: "Filter by title…",
-            value: logQuery, "aria-label": "Filter event log",
+            class: "log-search", type: "search", placeholder: "Filter by title, past titles…",
+            value: logQuery, "aria-label": "Filter open roles",
             oninput: e => { logQuery = e.target.value; logPage = 0; refreshLog(); },
         });
         refreshLog();
@@ -758,7 +962,7 @@
             h("div", { class: "log-grid" },
                 h("div", { class: "log-main" },
                     h("div", { class: "sect-head" },
-                        h("h2", {}, "Event log"),
+                        h("h2", {}, `Open roles (${jobs.length})`),
                         searchInput,
                         logControls),
                     logBody),
@@ -768,14 +972,10 @@
         // --- closed roles --- (searchable, paginated log of jobs that left the feed)
         const closedAll = events.filter(e => e.type === "closed")
             .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
-        // days a posting was listed = publish date -> the poll that saw it drop out
-        const daysListedNum = ev => (ev.published_at && ev.date)
-            ? Math.max(0, ageDays(ev.published_at, Date.parse(ev.date))) : 0;
-        const daysListed = ev => (ev.published_at && ev.date) ? String(daysListedNum(ev)) : "";
-        // severity a role had WHEN IT CLOSED (from how long it was listed, not "now"); fixed per
-        // event, so it is computed once here rather than on every filter / render pass
+        // severity a role had WHEN IT CLOSED (how long it had been listed since first sighting,
+        // not "now"); fixed per event, so computed once rather than on every filter / render pass
         const closedSevMap = new Map(closedAll.map(ev =>
-            [ev, sevByDays(daysListedNum(ev), republishesOf(ev.lineage_key))]));
+            [ev, sevByDays(A.daysListed(ev), A.repostsOfId(ev.job_id))]));
         const closedSevOf = ev => closedSevMap.get(ev);
         const CLOSED_COLS = [
             { label: "Closed", w: 150 }, { label: "Title", w: 0 }, { label: "Location", w: 118 },
@@ -807,7 +1007,8 @@
                     h("td", {}, ev.location || ""),
                     h("td", {}, chip(`sev-${closedSevOf(ev)}`, closedSevOf(ev))),
                     h("td", { class: "dt" }, fmtPublished(ev.published_at)),
-                    h("td", { class: "num" }, daysListed(ev)),
+                    h("td", { class: "num", title: `from first sighting ${fmtDate(A.postingStart(ev.job_id) || ev.published_at)}` },
+                        String(A.daysListed(ev))),
                     atsIdCell(ev.job_id))), bodyHeight(Math.min(closedSize, filtered.length))));
                 closedControls.replaceChildren(...present([
                     sizeToggle(closedSize, filtered.length, n => { closedSize = n; closedPage = 0; refreshClosed(); })]));
@@ -831,12 +1032,11 @@
         }
 
         // --- lingering vs reposting --- (each role: how long it has been alive vs times posted)
-        const scatterPts = [...lineage.entries()].map(([key, r]) => {
-            const open = openKeys.has(key);
-            const hist = historyByLineage.get(key) || [];
-            const start = Date.parse(r.first);
-            const end = open ? nowMs : (hist.length ? Date.parse(hist[0].date) : nowMs);
-            return { x: Math.round((end - start) / DAY_MS), y: r.republishes + 1, label: r.title,
+        const scatterPts = [...A.roles.values()].map(r => {
+            const open = A.openRoleKeys.has(r.key);
+            const start = Date.parse(MIN_DAY(r.first, r.noted));
+            const end = open ? nowMs : Date.parse(r.lastDate);
+            return { x: Math.round((end - start) / DAY_MS), y: r.reposts + 1, label: r.title,
                 color: open ? C.blue : C.gray };
         }).filter(p => Number.isFinite(p.x) && p.x >= 0);
         // full-width, non-collapsible panel; rendered after attach (below) so it sizes to the real width
@@ -871,16 +1071,18 @@
 
         app.replaceChildren(...[
             hero,
-            logSection,                                                   // event log up top
-            repSection,                                                   // republished roles — flagship view, above the graphs
+            logSection,                                                   // open roles up top
+            repSection,                                                   // republished roles, flagship view, above the graphs
             h("section", {}, h("h2", {}, "Current picture"), gridNow),    // stat graphs below
             h("section", {}, h("h2", {}, "Over time"), gridTime),
+            h("section", {}, momentumCard),
             scatterSection,                                               // role lifespan vs repost count
             closedSection,                                                // closed-jobs log at the bottom
         ].filter(Boolean));
 
         setupMap(mapEl, jobs);   // must run after the element is attached to the DOM
-        // render the scatter now that its plot is attached, so it uses the real (full) width
+        // render the full-width panels now that they are attached, so they use the real width
+        momentumCard._render();
         scatterCard._render();
     }
 
@@ -898,7 +1100,7 @@
                 "It reads only public applicant-tracking feeds, never LinkedIn or anything behind a login."),
             h("p", {},
                 h("b", {}, name), " runs its hiring on ", h("b", {}, ats),
-                ", the recruiting platform behind its public careers page. RepostWatch polls that feed a couple of times a day ",
+                ", the recruiting platform behind its public careers page. RepostWatch polls that feed several times a day ",
                 "and logs every change, so a role that quietly reappears month after month, or lingers open far too long, ",
                 "surfaces here instead of blending in."),
         ];
@@ -914,7 +1116,8 @@
             return;
         }
         try {
-            renderCompany(slug, await loadCompany(slug));
+            const { state, events } = await loadCompany(slug);
+            renderCompany(slug, analyze(companies.find(c => c.slug === slug) || { slug }, state, events));
         } catch (err) {
             document.getElementById("app").replaceChildren(
                 h("p", { class: "caption" }, `Failed to load data for ${slug}: ${err.message}`));
@@ -936,18 +1139,62 @@
         return `${Math.floor(d / 365)}y ago`;
     }
 
-    function summarize(cfg, state, events) {
-        const reps = new Map();   // lineage_key -> republish count
-        let lastHc = null;
-        for (const ev of events) {
-            if (ev.type === "republished") reps.set(ev.lineage_key, (reps.get(ev.lineage_key) || 0) + 1);
-            if (ev.type === "headcount_manual") lastHc = ev.value;
-        }
-        const now = Date.now();
-        const sev = tallySev(state.jobs, j => sevByDays(ageDays(j.published_at, now), reps.get(j.lineage_key) || 0));
+    // overview row for one company, built on the same analysis as its own page
+    function summarize(A) {
+        const { sev } = A;
         // "repost pressure": how stale/recycled the roster reads, used to rank the companies
         const score = sev.flagged * 3 + sev.stale * 2 + sev.aging;
-        return { cfg, jobs: state.job_count, sev, score, headcount: lastHc, reps };
+        const jobs = A.state.job_count || 0;
+        return {
+            A, cfg: A.cfg, jobs, sev, score, headcount: A.headcount,
+            per100: A.headcount ? jobs / A.headcount * 100 : null,
+            staleShare: jobs ? (sev.stale + sev.flagged) / jobs : null,
+        };
+    }
+
+    // ---- company league table ---- one row per company, sortable, click through to its page
+    const LEAGUE_COLS = [
+        { label: "Company", w: 0, val: r => (r.cfg.name || r.cfg.slug).toLowerCase(), dir: 1,
+            cell: r => h("a", { href: `#${r.cfg.slug}` }, r.cfg.name || r.cfg.slug) },
+        { label: "Open", w: 70, num: true, val: r => r.jobs, cell: r => String(r.jobs),
+            help: "roles listed right now" },
+        { label: "Per 100 staff", w: 112, num: true, val: r => r.per100 ?? -1,
+            cell: r => r.per100 == null ? "" : r.per100.toFixed(1),
+            help: "open roles per 100 employees (hand-entered headcount): how hard it hires for its size" },
+        { label: "Net 30d", w: 84, num: true, val: r => r.A.net30,
+            cell: r => (r.A.net30 > 0 ? "+" : r.A.net30 < 0 ? "−" : "±") + Math.abs(r.A.net30),
+            help: "roles that came into the feed minus roles that left it, last 30 days" },
+        { label: "Days to close", w: 108, num: true, val: r => r.A.medianClose ?? -1,
+            cell: r => r.A.medianClose == null ? "" : String(Math.round(r.A.medianClose)),
+            help: "median days a role stayed listed before closing, from first sighting" },
+        { label: "Stale share", w: 96, num: true, val: r => r.staleShare ?? -1,
+            cell: r => r.staleShare == null ? "" : `${Math.round(r.staleShare * 100)}%`,
+            help: "share of open roles rated stale or flagged" },
+        { label: "Evergreen", w: 88, num: true, val: r => r.A.evergreen, cell: r => String(r.A.evergreen),
+            help: `open roles listed ${EVERGREEN_DAYS}+ days that never closed or got reposted` },
+        { label: "Reposts 90d", w: 98, num: true, val: r => r.A.reposts90, cell: r => String(r.A.reposts90),
+            help: "republishes observed in the last 90 days (relisted, refreshed or new id)" },
+        { label: "Signal", w: 128, val: r => ["freeze", "shrinking", "steady", "growing", "new"].indexOf(r.A.signal),
+            cell: r => signalChip(r.A.signal), help: "hiring momentum read from the last 30 to 42 days" },
+    ];
+    function leagueTable(rows) {
+        let sort = { col: 3, dir: 1 };   // Net 30d, most shrinking first
+        const wrap = h("div");
+        const paint = () => {
+            const col = LEAGUE_COLS[sort.col];
+            const sorted = [...rows].sort((a, b) => {
+                const va = col.val(a), vb = col.val(b);
+                return (va < vb ? -1 : va > vb ? 1 : 0) * sort.dir;
+            });
+            const head = LEAGUE_COLS.map((c, i) => h("th", {
+                class: "sortable" + (c.num ? " num" : ""), title: c.help || null,
+                onclick: () => { sort = sort.col === i ? { col: i, dir: -sort.dir } : { col: i, dir: c.dir || -1 }; paint(); },
+            }, c.label, sort.col === i ? h("span", { class: "sort-arrow" }, sort.dir === 1 ? "▲" : "▼") : null));
+            wrap.replaceChildren(fixedTable(LEAGUE_COLS, head, sorted.map(r => h("tr", {},
+                LEAGUE_COLS.map(c => h("td", { class: c.num ? "num" : "" }, c.cell(r)))))));
+        };
+        paint();
+        return wrap;
     }
 
     const sevColor = s => tok({ fresh: "--st-good", aging: "--st-warning", stale: "--st-serious", flagged: "--st-critical" }[s]);
@@ -1005,7 +1252,7 @@
             try { const { state, events } = await loadCompany(c.slug); return { cfg: c, state, events }; }
             catch { return { cfg: c, state: { jobs: [], job_count: 0 }, events: [] }; }
         }));
-        for (const d of loaded) d.summary = summarize(d.cfg, d.state, d.events);
+        for (const d of loaded) d.summary = summarize(analyze(d.cfg, d.state, d.events));
         const rows = loaded.map(d => d.summary).sort((a, b) => b.score - a.score || b.jobs - a.jobs);
 
         // the bot's last run time (index.json polled_at), same stamp as on the company pages
@@ -1019,11 +1266,12 @@
         // ---- recent movement (day / week window, paginated, expandable to 25) ----
         const mvAll = [];
         for (const d of loaded) {
-            const reps = d.summary.reps;   // for "times published"
+            const A = d.summary.A;   // for "times published" (per role, across ids and relabels)
             for (const e of d.events)
                 if (CHANGE_TYPES.includes(e.type))
-                    mvAll.push({ type: e.type, title: e.title, date: e.date, company: d.cfg.name || d.cfg.slug,
-                        slug: d.cfg.slug, url: e.url, location: e.location, times: (reps.get(e.lineage_key) || 0) + 1 });
+                    mvAll.push({ ev: e, type: e.type, title: e.title, date: e.date, company: d.cfg.name || d.cfg.slug,
+                        slug: d.cfg.slug, url: e.url, location: e.location,
+                        times: (e.job_id ? A.repostsOfId(e.job_id) : 0) + 1 });
         }
         mvAll.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));   // newest first
 
@@ -1053,12 +1301,13 @@
             const total = list.length;
 
             const win = mvWin === "day" ? "last 24 hours" : "last 7 days";
-            mvCaption.textContent = `opens, closes and reposts ${mvCompany ? `at ${mvCompany}` : "across every company"}, ${win}`
+            mvCaption.textContent = `opens, closes, reposts and edits ${mvCompany ? `at ${mvCompany}` : "across every company"}, ${win}`
                 + (mvQuery ? ` matching "${mvQuery}"` : "");
             const toggleType = t => { mvType = mvType === t ? "" : t; mvPage = 0; refreshMovement(); };
             mvStats.replaceChildren(
                 moveStat(count("opened"), "opened", sevColor("fresh"), mvType, toggleType),
                 moveStat(count("republished"), "republished", sevColor("aging"), mvType, toggleType),
+                moveStat(count("edited"), "edited", C.violet, mvType, toggleType),
                 moveStat(count("closed"), "closed", sevColor("flagged"), mvType, toggleType));
 
             const pg = pageOf(list, mvPage, mvSize);
@@ -1068,7 +1317,7 @@
                 // reserve a whole page of height so the footer never jumps on a short last page
                 mvBody.style.minHeight = `${Math.min(mvSize, total) * MV_ROW}px`;
                 mvBody.replaceChildren(h("ul", { class: "move-feed" }, pg.shown.map(f => h("li", {},
-                    chip(f.type),
+                    eventChip(f.ev),
                     f.type !== "closed" && safeUrl(f.url)
                         ? h("a", { class: "mf-role", href: safeUrl(f.url), target: "_blank", rel: "noopener" }, f.title)
                         : h("span", { class: "mf-role", title: f.type === "closed" ? "this role has since closed" : "" }, f.title),
@@ -1147,11 +1396,24 @@
                 ` is hiring hardest for its size (${Math.round(topHi.per)} open roles per 100 staff) and carries the most stale or reposted roles (${topFl.sev.flagged} flagged).`]
             : [...(topHi ? [h("b", {}, topHi.cfg.name || topHi.cfg.slug), ` is hiring hardest for its size, ${Math.round(topHi.per)} open roles per 100 staff. `] : []),
                 ...(topFl ? [h("b", {}, topFl.cfg.name || topFl.cfg.slug), ` carries the most stale or reposted roles, ${topFl.sev.flagged} flagged.`] : [])];
+        // companies whose feed has gone quiet: at most one role in, several out, over 6 weeks
+        const frozen = rows.filter(r => r.A.signal === "freeze");
+        if (frozen.length) callout.push(" ", ...frozen.flatMap((r, i) => [
+            i ? (i === frozen.length - 1 ? " and " : ", ") : "",
+            h("b", {}, r.cfg.name || r.cfg.slug)]),
+            frozen.length === 1 ? " looks like a hiring freeze: hardly anything new in six weeks while roles keep closing."
+                : " look like hiring freezes: hardly anything new in six weeks while roles keep closing.");
         const hero = h("section", { class: "home-hero-lead" },
             h("h1", {}, "The hiring pulse of space and defence tech"),
             h("p", { class: "hero-callout" }, callout));
 
-        app.replaceChildren(hero, h("hr", { class: "home-rule" }), movement, charts);
+        const league = h("section", {},
+            h("div", { class: "home-cards-head" },
+                h("h2", {}, "Company league"),
+                h("span", { class: "caption" }, "every tracked company side by side; click a header to sort, a name to open it")),
+            leagueTable(rows));
+
+        app.replaceChildren(hero, h("hr", { class: "home-rule" }), movement, league, charts);
     }
 
     function initTz() {
@@ -1188,10 +1450,19 @@
                 vx: (Math.random() - 0.5) * 0.14, vy: (Math.random() - 0.5) * 0.14,
             }));
         };
-        const draw = () => {
+        // ~24 fps is plenty for a drift this slow and halves the work of a 60 fps loop. Motion is
+        // scaled by elapsed time, so the speed is the same at any frame rate. (rAF itself
+        // already stops while the tab is hidden.)
+        const FRAME_MS = 1000 / 24;
+        let lastT = 0;
+        const tick = t => {
+            if (t - lastT >= FRAME_MS) { draw(lastT ? Math.min(4, (t - lastT) / (1000 / 60)) : 1); lastT = t; }
+            requestAnimationFrame(tick);
+        };
+        const draw = (steps = 1) => {
             ctx.clearRect(0, 0, cw, ch);
             for (const p of pts) {
-                if (!reduce) { p.x += p.vx; p.y += p.vy; }
+                if (!reduce) { p.x += p.vx * steps; p.y += p.vy * steps; }
                 if (p.x < 0 || p.x > cw) p.vx *= -1;
                 if (p.y < 0 || p.y > ch) p.vy *= -1;
             }
@@ -1210,10 +1481,10 @@
             }
             ctx.lineWidth = 1;
             paths.forEach((path, k) => { ctx.strokeStyle = bucketStyle[k]; ctx.stroke(path); });
-            if (!reduce) requestAnimationFrame(draw);
         };
         seed();
         draw();
+        if (!reduce) requestAnimationFrame(tick);
         let rt = null;
         // resizing the canvas clears it; the animated loop repaints on its own, a static one must redraw
         addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { seed(); if (reduce) draw(); }, 200); });

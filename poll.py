@@ -23,12 +23,31 @@ from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
+# Feeds are untrusted XML: defusedxml refuses entity-expansion / external-entity tricks.
+# Its parse errors are still ET.ParseError; a refused construct raises DefusedXmlException.
+from defusedxml import DefusedXmlException
+from defusedxml.ElementTree import fromstring as xml_fromstring
+
 ROOT = Path(__file__).resolve().parent
 DATA_DIR = ROOT / "data"
 GEOCACHE_PATH = DATA_DIR / "geocache.json"
 
-# A close followed by a matching reappearance within this window counts as a republish.
+# A close followed by a reappearance of the same TITLE+LOCATION (under a different job id)
+# within this window counts as a republish. The same job id coming back is always a
+# republish, however long it was gone: that is the identical posting, observed returning.
 REPUBLISH_WINDOW_DAYS = 60
+
+# A healthy feed that suddenly lists zero jobs is usually a hiccup. Only after this many
+# consecutive empty polls is the empty board believed and every listed role closed.
+EMPTY_CONFIRM_POLLS = 3
+
+# Fields whose change on the same job id is recorded as an `edited` event (an HR touch).
+# Department is left out on purpose: adapters re-derive it (e.g. Workable's function
+# fallback), so a change there is as likely ours as theirs.
+EDIT_FIELDS = ("title", "location", "workplace_type", "description_sha256")
+# If more than this share of a company's postings change description in a single poll,
+# it is a feed-wide template change (boilerplate footer, encoding), not per-role edits.
+TEMPLATE_CHANGE_SHARE = 0.5
 
 USER_AGENT = "RepostWatch (public ATS metadata poller; github.com/kluter/RepostWatch)"
 
@@ -152,13 +171,17 @@ def fetch_ashby(board: str) -> list[dict]:
     for j in raw.get("jobs", []):
         if not j.get("isListed", True):
             continue
+        wt = j.get("workplaceType") or ""
+        # Ashby's isRemote is also true for Hybrid; only a fully remote role counts as remote
+        # (hybrid still binds you to an office). Fall back to isRemote when no workplaceType.
+        remote = (wt == "Remote") if wt else bool(j.get("isRemote"))
         job = normalize_job(
             j.get("id"), j.get("title"), j.get("location"), j.get("publishedAt"), j.get("jobUrl"),
-            department=j.get("department"), team=j.get("team"), is_remote=j.get("isRemote"),
+            department=j.get("department"), team=j.get("team"), is_remote=remote,
             desc=j.get("descriptionPlain"))
         job["secondary_locations"] = [s.get("location", "") for s in j.get("secondaryLocations") or []]
         job["employment_type"] = j.get("employmentType") or ""
-        job["workplace_type"] = j.get("workplaceType") or ""
+        job["workplace_type"] = wt
         jobs.append(job)
     jobs.sort(key=lambda j: j["job_id"])
     return jobs
@@ -200,16 +223,20 @@ def fetch_recruitee(board: str) -> list[dict]:
         pub = o.get("published_at") or o.get("created_at") or ""
         if pub.endswith(" UTC"):        # "2026-07-02 13:00:52 UTC" -> ISO
             pub = pub[:-4].strip().replace(" ", "T") + "+00:00"
-        jobs.append(normalize_job(
+        # Recruitee flags remote / hybrid / on_site separately; a hybrid role is not remote.
+        wt = "Hybrid" if o.get("hybrid") else "Remote" if o.get("remote") else "OnSite" if o.get("on_site") else ""
+        job = normalize_job(
             o.get("id"), o.get("title"), loc, pub, o.get("careers_url"),
-            department=o.get("department"), is_remote=bool(o.get("remote")),
-            desc=o.get("description")))
+            department=o.get("department"), is_remote=(wt == "Remote"),
+            desc=o.get("description"))
+        job["workplace_type"] = wt
+        jobs.append(job)
     jobs.sort(key=lambda j: j["job_id"])
     return jobs
 
 
 def fetch_personio(board: str) -> list[dict]:
-    root = ET.fromstring(http_get_bytes(f"https://{board}.jobs.personio.de/xml"))
+    root = xml_fromstring(http_get_bytes(f"https://{board}.jobs.personio.de/xml"))
     positions = root.findall(".//position")
 
     # offices are labels like "LiveEO GmbH Berlin (Onsite)"; strip the shared company
@@ -219,10 +246,16 @@ def fetch_personio(board: str) -> list[dict]:
     for p in positions:
         jid, office = _xml_text(p, "id"), _xml_text(p, "office")
         url = f"https://{board}.jobs.personio.de/job/{jid}" if jid else ""
-        jobs.append(normalize_job(
+        # the office label carries the mode in parentheses: "(Onsite)", "(Hybrid)", "(Remote)"
+        mode = re.search(r"\((remote|hybrid|on-?site)\)", office, re.I)
+        wt = {"remote": "Remote", "hybrid": "Hybrid"}.get(mode.group(1).lower(), "OnSite") if mode else ""
+        job = normalize_job(
             jid, _xml_text(p, "name"), _clean_office(office, prefix_n), _xml_text(p, "createdAt"), url,
-            department=_xml_text(p, "department"), is_remote="remote" in office.lower(),
-            desc=_xml_text(p, "jobDescriptions")))
+            department=_xml_text(p, "department"),
+            is_remote=(wt == "Remote") if wt else ("remote" in office.lower() and "hybrid" not in office.lower()),
+            desc=_xml_text(p, "jobDescriptions"))
+        job["workplace_type"] = wt
+        jobs.append(job)
     jobs.sort(key=lambda j: j["job_id"])
     return jobs
 
@@ -230,7 +263,7 @@ def fetch_personio(board: str) -> list[dict]:
 def fetch_teamtailor(board: str) -> list[dict]:
     # board is the careers host, e.g. "careers.open-cosmos.com"
     TT = "{https://teamtailor.com/locations}"
-    root = ET.fromstring(http_get_bytes(f"https://{board}/jobs.rss"))
+    root = xml_fromstring(http_get_bytes(f"https://{board}/jobs.rss"))
     jobs = []
     for it in root.findall(".//item"):
         pub = _xml_text(it, "pubDate")
@@ -250,11 +283,16 @@ def fetch_teamtailor(board: str) -> list[dict]:
                     city = _xml_text(first, TT + "city")
                     country = _xml_text(first, TT + "country")
                     loc = ", ".join(x for x in (city, country) if x)
-        remote = _xml_text(it, "remoteStatus")
-        jobs.append(normalize_job(
+        # remoteStatus is none | hybrid | temporary | fully. Only "fully" is a remote role:
+        # hybrid binds you to an office, and "temporary" remote ends at one.
+        remote = _xml_text(it, "remoteStatus").lower()
+        wt = {"none": "OnSite", "hybrid": "Hybrid", "temporary": "Hybrid", "fully": "Remote"}.get(remote, "")
+        job = normalize_job(
             _xml_text(it, "guid"), _xml_text(it, "title"), primary_location(loc), pub, _xml_text(it, "link"),
-            department=_xml_text(it, TT + "department"), is_remote=remote not in ("", "none"),
-            desc=_xml_text(it, "description")))
+            department=_xml_text(it, TT + "department"), is_remote=(wt == "Remote"),
+            desc=_xml_text(it, "description"))
+        job["workplace_type"] = wt
+        jobs.append(job)
     jobs.sort(key=lambda j: j["job_id"])
     return jobs
 
@@ -266,8 +304,26 @@ def fetch_workable(board: str) -> list[dict]:
     # into a single posting per shortcode so one role isn't counted several times (and its id
     # can't collide in the diff). Cities are merged; the alphabetically-first is the primary
     # location (stable regardless of feed order), the rest become secondary.
+    # Some accounts leave Workable's department at its default, the company's own name
+    # ("Capella" at Capella Space), which says nothing. Then fall back to the job function
+    # (Engineering, Project Management, ...), which Workable always asks for.
+    company = norm(data.get("name") or "")
+    squash = lambda s: s.replace("-", "")
+    board_key = squash(norm(board))                  # "capellaspace"
+
+    def department_of(j: dict) -> str:
+        dept = (j.get("department") or "").strip()
+        d = norm(dept)
+        # placeholder = empty, or the company's own name, matched against the account name
+        # ("Capella Space") and, in case the response omits it, the board slug ("capellaspace")
+        placeholder = (not d or d == company or company.startswith(d + "-")
+                       or board_key.startswith(squash(d)))
+        return (j.get("function") or "").strip() if placeholder else dept
+
     grouped, order = {}, []
     for j in data.get("jobs", []):
+        if j.get("hidden"):
+            continue
         code = j.get("shortcode") or ""
         if code not in grouped:
             grouped[code] = []
@@ -294,7 +350,7 @@ def fetch_workable(board: str) -> list[dict]:
         job = normalize_job(
             code, j.get("title"), location, pub,
             j.get("url") or j.get("shortlink") or f"https://apply.workable.com/j/{code}",
-            department=j.get("department") or "", is_remote=remote,
+            department=department_of(j), is_remote=remote,
             desc=j.get("description") or "")
         job["secondary_locations"] = cities[1:]
         jobs.append(job)
@@ -407,15 +463,29 @@ def diff_events(company, source, prev_jobs, cur_jobs, closes_by_lineage, closes_
             closes_by_lineage[lineage_key(job)] = now
             closes_by_id[jid] = now
 
+    # A feed-wide description change (template/boilerplate) would read as an edit of every
+    # role; measure it first so it can be told apart from genuine per-role edits.
+    common = [jid for jid in cur_by_id if jid in prev_by_id]
+    desc_changed = sum(1 for jid in common
+                       if prev_by_id[jid].get("description_sha256") != cur_by_id[jid].get("description_sha256"))
+    template_change = len(common) >= 5 and desc_changed > len(common) * TEMPLATE_CHANGE_SHARE
+    if template_change:
+        print(f"  {company}: {desc_changed}/{len(common)} descriptions changed at once; "
+              f"treating it as a feed-wide template change, not per-role edits", file=sys.stderr)
+
     for jid, job in cur_by_id.items():
         if jid not in prev_by_id:
             pub = parse_ts(job.get("published_at"))
-            # observed close of this role, by its lineage or by its exact id (survives a rename)
-            prior = [c for c in (closes_by_lineage.get(lineage_key(job)), closes_by_id.get(jid)) if c is not None]
-            closed_at = max(prior) if prior else None
-            if closed_at is not None and now - closed_at <= timedelta(days=REPUBLISH_WINDOW_DAYS):
-                # only an observed repost: we watched this exact role leave the feed and
-                # reappear. we never guess a repost from an old posting date.
+            id_closed_at = closes_by_id.get(jid)
+            lin_closed_at = closes_by_lineage.get(lineage_key(job))
+            if id_closed_at is not None:
+                # the very same posting (same ATS id) left the feed and came back: someone
+                # unlisted and relisted it. Observed, so a republish, however long it was gone.
+                events.append(make_event("republished", company, source, job, now_iso,
+                                         mechanism="same_job_id"))
+            elif lin_closed_at is not None and now - lin_closed_at <= timedelta(days=REPUBLISH_WINDOW_DAYS):
+                # a role with this exact title+location closed recently and returns under a new
+                # id. Only an observed repost: we never guess a repost from an old posting date.
                 events.append(make_event("republished", company, source, job, now_iso,
                                          mechanism="new_job_id"))
             elif seed is not None and pub is not None and pub.date() < seed.date():
@@ -425,13 +495,34 @@ def diff_events(company, source, prev_jobs, cur_jobs, closes_by_lineage, closes_
             else:
                 events.append(make_event("opened", company, source, job, now_iso))
         else:
-            prev_pub = prev_by_id[jid]["published_at"]
+            prev = prev_by_id[jid]
+            prev_pub = prev["published_at"]
             if prev_pub and job["published_at"] != prev_pub:
                 # The observed ICEYE mechanism: the job never leaves the feed,
                 # it just gets a fresh publishedAt.
                 events.append(make_event("republished", company, source, job, now_iso,
                                          mechanism="published_at_changed",
                                          previous_published_at=prev_pub))
+            changes = {}
+            for field in EDIT_FIELDS:
+                old, new = prev.get(field, ""), job.get(field, "")
+                if old == new:
+                    continue
+                if field == "workplace_type" and not (old and new):
+                    continue        # a field we only started reading, not an HR change
+                if field == "description_sha256":
+                    if template_change or not old:
+                        continue
+                    changes["description"] = {"from": old[:12], "to": new[:12]}
+                else:
+                    changes[field] = {"from": old, "to": new}
+            if changes:
+                # edited in place: same id, so no open/close, but HR touched the posting.
+                # The stable identity is the job id; a role stays findable by every label it had.
+                extra = {"changes": changes}
+                if lineage_key(prev) != lineage_key(job):
+                    extra["previous_lineage_key"] = lineage_key(prev)
+                events.append(make_event("edited", company, source, job, now_iso, **extra))
 
     return events
 
@@ -445,7 +536,7 @@ def record_feed_outage(slug, source, board, state_path, exc, now_iso) -> dict:
     code = getattr(exc, "code", None)                      # HTTPError carries .code (404, 500, …)
     if code:
         message = f"HTTP {code}"
-    elif isinstance(exc, (json.JSONDecodeError, ET.ParseError)):
+    elif isinstance(exc, (json.JSONDecodeError, ET.ParseError, DefusedXmlException)):
         message = "invalid response"
     elif isinstance(exc, TimeoutError):
         message = "timed out"
@@ -479,7 +570,7 @@ def run_company(cfg: dict, now: datetime) -> dict:
 
     try:
         cur_jobs = fetch(board)
-    except (OSError, json.JSONDecodeError, ET.ParseError) as exc:
+    except (OSError, json.JSONDecodeError, ET.ParseError, DefusedXmlException) as exc:
         # any feed problem — unreachable, HTTP error (capella hit 404), timeout, or a garbage
         # response — is an external outage, not our bug: record it for the dashboard and keep
         # polling the rest. OSError covers HTTPError / URLError / timeouts / connection resets;
@@ -494,19 +585,30 @@ def run_company(cfg: dict, now: datetime) -> dict:
 
     prev_jobs = None
     had_error = False                       # a prior outage we're now recovering from
+    had_flags = False                       # a stale empty-feed counter to clear
     if prev_state is not None:
         prev_jobs = prev_state["jobs"]
         had_error = "feed_error" in prev_state
+        had_flags = "empty_polls" in prev_state
         if not cur_jobs and prev_jobs and not had_error:
             # A *healthy* feed suddenly returning empty is far more likely a transient
-            # outage than every role closing at once, so skip to avoid a false wave of
-            # closes. But if the feed was already flagged as erroring and now returns a
-            # clean (reachable) empty board, trust it: fall through so the diff closes the
-            # gone roles and the rewrite below clears the stale feed_error. Otherwise a
-            # 404-then-empty recovery would leave the outage banner stuck forever.
-            print(f"  {slug}: feed returned 0 listed jobs while {len(prev_jobs)} were known; "
-                  f"skipping diff, keeping previous state", file=sys.stderr)
-            return {"slug": slug, "skipped": True, "locations": [j["location"] for j in prev_jobs]}
+            # outage than every role closing at once, so hold off: count consecutive empty
+            # polls and only believe the empty board once it has persisted for
+            # EMPTY_CONFIRM_POLLS runs (a company that genuinely stops hiring must still
+            # show up as closures eventually, not be skipped forever).
+            # A feed already flagged as erroring that now returns a clean empty board is
+            # trusted at once, so a 404-then-empty recovery clears the outage banner.
+            streak = int(prev_state.get("empty_polls", 0)) + 1
+            if streak < EMPTY_CONFIRM_POLLS:
+                prev_state["empty_polls"] = streak
+                state_path.write_text(json.dumps(prev_state, indent=1, ensure_ascii=False) + "\n",
+                                      encoding="utf-8")
+                print(f"  {slug}: feed returned 0 listed jobs while {len(prev_jobs)} were known "
+                      f"(empty poll {streak}/{EMPTY_CONFIRM_POLLS}); keeping previous state",
+                      file=sys.stderr)
+                return {"slug": slug, "skipped": True, "locations": [j["location"] for j in prev_jobs]}
+            print(f"  {slug}: feed empty for {streak} polls in a row; accepting it, closing "
+                  f"{len(prev_jobs)} roles", file=sys.stderr)
         closes_by_lineage, closes_by_id, seed = load_history(events_path)
         events = diff_events(slug, ats, prev_jobs, cur_jobs, closes_by_lineage, closes_by_id, seed, now)
     else:
@@ -517,9 +619,9 @@ def run_company(cfg: dict, now: datetime) -> dict:
 
     events.sort(key=lambda e: (e["type"] != "closed", e["published_at"], e["title"]))
 
-    # Rewrite the snapshot when the jobs changed, or to clear a prior feed_error on recovery.
-    # (Otherwise a no-op poll would bump fetched_at and make an empty daily commit.)
-    if prev_jobs is None or cur_jobs != prev_jobs or had_error:
+    # Rewrite the snapshot when the jobs changed, or to clear a prior feed_error / empty-poll
+    # counter. (Otherwise a no-op poll would bump fetched_at for nothing.)
+    if prev_jobs is None or cur_jobs != prev_jobs or had_error or had_flags:
         state = {
             "company": slug,
             "source": ats,

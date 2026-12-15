@@ -2,10 +2,14 @@ name: poll
 
 on:
   schedule:
-    # odd, off-peak minutes on purpose: GitHub delays scheduled runs most at :00/:30,
-    # so we avoid those popular boundaries to get picked up sooner.
-    - cron: "37 10 * * *"  # ~12:37 CEST (11:37 CET in winter) — midday, catches same-day churn
-    - cron: "43 16 * * *"  # ~18:43 CEST (17:43 CET in winter) — after HR wraps up
+    # Every ~6 hours, at odd off-peak minutes: GitHub delays scheduled runs most at :00/:30,
+    # and on a quiet repo it routinely starts them 6 to 14 hours late (seen Nov/Dec 2026).
+    # Four slots keep the gap between real runs short even when some start late, which tightens
+    # the observed time of every open/close/repost.
+    - cron: "41 4 * * *"
+    - cron: "37 10 * * *"
+    - cron: "43 16 * * *"
+    - cron: "47 22 * * *"
   workflow_dispatch:
   push:
     branches: [main]

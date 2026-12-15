@@ -204,6 +204,7 @@ body.home main { max-width: 1400px; }   /* the overview has no detail panel, so 
 }
 .feed-pill.ok  { color: var(--st-good);     background: #0ca30c1e; }
 .feed-pill.bad { color: var(--st-critical); background: #d03b3b22; }
+.feed-pill.warn { color: var(--st-warning); background: #fab2191a; }
 
 @media (max-width: 900px) {
     #layout, body.home #layout { grid-template-columns: 1fr; }   /* stack: rail, content, detail */
@@ -298,6 +299,16 @@ section h2 {
 .chip.initialized      { color: var(--s-gray);   background: #89878122; }
 .chip.headcount_manual { color: var(--s-violet); background: #9085e922; }
 .chip.noted_manual     { color: var(--accent);   background: #00aaff1c; }
+.chip.edited           { color: var(--s-violet); background: #9085e922; }
+.chip.evergreen        { color: var(--st-serious); background: #ec835a1a; margin-right: 6px; font-weight: 500; }
+/* hiring-momentum signal */
+.chip.sig-freeze    { color: var(--st-critical); background: #d03b3b22; }
+.chip.sig-shrinking { color: var(--st-serious);  background: #ec835a1e; }
+.chip.sig-steady    { color: var(--text-2);      background: #ffffff10; }
+.chip.sig-growing   { color: var(--st-good);     background: #0ca30c1e; }
+.chip.sig-new       { color: var(--faint);       background: #ffffff0a; }
+/* relabelled-in-place marker before a roster title (old labels on hover) */
+.relabel { color: var(--s-violet); margin-right: 6px; cursor: help; }
 .chip.sev-fresh   { color: var(--st-good);     background: #0ca30c1e; }
 .chip.sev-aging   { color: var(--st-warning);  background: #fab2191a; }
 .chip.sev-stale   { color: var(--st-serious);  background: #ec835a1e; }
@@ -388,9 +399,10 @@ section h2 {
 }
 .log-history { list-style: none; margin: 0; padding: 6px 14px 8px 33px; display: flex; flex-direction: column; gap: 5px; }
 /* fixed columns so date / type / id line up no matter how wide the type chip is */
-.log-history li { display: grid; grid-template-columns: 116px 98px 1fr; align-items: center; justify-items: start; column-gap: 10px; font-size: 11px; }
+.log-history li { display: grid; grid-template-columns: 116px 98px minmax(0, 1fr) auto; align-items: center; justify-items: start; column-gap: 10px; font-size: 11px; }
 .log-history-date { color: var(--text-2); }
 .log-history-id { color: var(--faint); font-size: 10.5px; }   /* ATS id of that posting in the lineage */
+.log-history-note { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; }
 
 /* sortable table headers */
 th.sortable { cursor: pointer; user-select: none; }
@@ -490,6 +502,9 @@ a.mf-co:hover { color: var(--accent); text-decoration: underline; }
 .pcard { background: var(--panel); border: 1px solid var(--border); border-radius: 6px; padding: 12px 14px; min-width: 0; }
 .pcard .sevbar-track { height: 16px; margin-top: 2px; }
 .pcard .sevbar-legend { margin-top: 12px; }
+.pcard-head { display: flex; align-items: center; gap: 10px; }
+.pcard-head h3 { margin: 0; }
+th.num { text-align: right; }
 
 /* persistent left rail: company nav as centered-logo menu buttons */
 .co-nav { display: flex; flex-direction: column; gap: 5px; margin-bottom: 8px; }

@@ -2,8 +2,8 @@
  "company": "helsing",
  "source": "greenhouse",
  "board": "helsing",
- "fetched_at": "2026-12-16T09:58:32+00:00",
- "job_count": 158,
+ "fetched_at": "2026-12-16T15:37:42+00:00",
+ "job_count": 157,
  "jobs": [
   {
    "job_id": "4125061101",
@@ -651,21 +651,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "4939612101",
-   "lineage_key": "security-manager@paris",
-   "title": "Security Manager",
-   "department": "Corporate Security",
-   "team": "",
-   "location": "Paris",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-07-28T07:31:54-04:00",
-   "url": "https://helsing.ai/jobs/4939612101?gh_jid=4939612101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "4941957101",
    "lineage_key": "ai-research-intern-phd-3d-computer-vision@barcelona",
    "title": "AI Research Intern (PhD) – 3D Computer Vision",
@@ -1176,21 +1161,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "4980357101",
-   "lineage_key": "treasury-specialist@munich",
-   "title": "Treasury Specialist",
-   "department": "Finance",
-   "team": "",
-   "location": "Munich",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-18T08:35:30-04:00",
-   "url": "https://helsing.ai/jobs/4980357101?gh_jid=4980357101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "4981556101",
    "lineage_key": "simulation-engineer@berlin",
    "title": "Simulation Engineer",
@@ -1473,21 +1443,6 @@
    "is_remote": false,
    "published_at": "2026-10-20T04:28:11-04:00",
    "url": "https://helsing.ai/jobs/5010746101?gh_jid=5010746101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "5013785101",
-   "lineage_key": "junior-customs-manager@munich",
-   "title": "(Junior) Customs Manager",
-   "department": "Legal",
-   "team": "",
-   "location": "Munich",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-23T03:44:01-04:00",
-   "url": "https://helsing.ai/jobs/5013785101?gh_jid=5013785101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -2031,21 +1986,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "5040443101",
-   "lineage_key": "senior-warhead-engineer-lethality-centre-of-excellence@munich",
-   "title": "Senior Warhead Engineer – Lethality Centre of Excellence",
-   "department": "Physical Products",
-   "team": "",
-   "location": "Munich",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-17T10:57:22-05:00",
-   "url": "https://helsing.ai/jobs/5040443101?gh_jid=5040443101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "5041713101",
    "lineage_key": "mechanical-cad-designer@martinsburg-wv",
    "title": "Mechanical CAD Designer",
@@ -2361,6 +2301,36 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "5078192101",
+   "lineage_key": "gnc-flight-controls-engineer@washington-dc",
+   "title": "GNC Flight Controls Engineer",
+   "department": "Hardware",
+   "team": "",
+   "location": "Washington, DC",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-16T06:27:04-05:00",
+   "url": "https://helsing.ai/jobs/5078192101?gh_jid=5078192101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5078211101",
+   "lineage_key": "firmware-engineer@washington-dc",
+   "title": "Firmware Engineer",
+   "department": "Hardware",
+   "team": "",
+   "location": "Washington, DC",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-16T06:19:17-05:00",
+   "url": "https://helsing.ai/jobs/5078211101?gh_jid=5078211101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "5078270101",
    "lineage_key": "configuration-manager@london",
    "title": "Configuration Manager",
@@ -2373,6 +2343,21 @@
    "is_remote": false,
    "published_at": "2026-12-14T11:13:58-05:00",
    "url": "https://helsing.ai/jobs/5078270101?gh_jid=5078270101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5080876101",
+   "lineage_key": "gnc-hardware-sensors-engineer-fixed-wing@washington-dc",
+   "title": "GNC Hardware & Sensors Engineer (Fixed-Wing)",
+   "department": "Hardware",
+   "team": "",
+   "location": "Washington, DC",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-16T08:55:46-05:00",
+   "url": "https://helsing.ai/jobs/5080876101?gh_jid=5080876101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

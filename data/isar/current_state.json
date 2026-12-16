@@ -2,7 +2,7 @@
  "company": "isar",
  "source": "greenhouse",
  "board": "isaraerospace",
- "fetched_at": "2026-12-16T07:46:28+00:00",
+ "fetched_at": "2026-12-16T15:37:42+00:00",
  "job_count": 152,
  "jobs": [
   {
@@ -636,6 +636,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "4940762101",
+   "lineage_key": "lab-technician-m-f-d@ottobrunn-bavaria-germany",
+   "title": "Lab Technician (m/f/d)",
+   "department": "Production, Operations & Quality",
+   "team": "",
+   "location": "Ottobrunn, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-07-30T02:26:53-04:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4940762101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "4940784101",
    "lineage_key": "ndt-inspector-m-f-d@ottobrunn-bavaria-germany",
    "title": "NDT Inspector (m/f/d)",
@@ -738,21 +753,6 @@
    "is_remote": false,
    "published_at": "2026-08-11T12:18:40-04:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4950964101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4950974101",
-   "lineage_key": "senior-mechanical-engineer-f-m-d@parsdorf-bavaria-germany",
-   "title": "Senior Mechanical Engineer (f/m/d)",
-   "department": "Ground Systems",
-   "team": "",
-   "location": "Parsdorf, Bavaria, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-08-11T12:23:56-04:00",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4950974101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -892,8 +892,8 @@
   },
   {
    "job_id": "4974646101",
-   "lineage_key": "thrust-chamber-assembly-engineer-m-f-d@parsdorf-bavaria-germany",
-   "title": "Thrust Chamber Assembly Engineer (m/f/d)",
+   "lineage_key": "senior-propulsion-design-engineer-thrust-chamber-assembly@parsdorf-bavaria-germany",
+   "title": "Senior Propulsion Design Engineer - Thrust Chamber Assembly",
    "department": "Propulsion",
    "team": "",
    "location": "Parsdorf, Bavaria, Germany",
@@ -1008,21 +1008,6 @@
    "is_remote": false,
    "published_at": "2026-09-18T09:46:40-04:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4980390101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4982632101",
-   "lineage_key": "senior-mechanism-engineer-lv-structures@parsdorf-bavaria-germany",
-   "title": "Senior Mechanism Engineer, LV Structures",
-   "department": "Launch Vehicle Structures",
-   "team": "",
-   "location": "Parsdorf, Bavaria, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-05T09:08:44-04:00",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4982632101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1732,8 +1717,8 @@
   },
   {
    "job_id": "5020639101",
-   "lineage_key": "regional-security-specialist-northern-europe-f-m-d@andenes-nordland-norway",
-   "title": "Regional Security Specialist - Northern Europe (f/m/d)",
+   "lineage_key": "regional-security-manager-northern-europe-f-m-d@andenes-nordland-norway",
+   "title": "Regional Security Manager Northern Europe (f/m/d)",
    "department": "Infrastructure, Safety & Service",
    "team": "",
    "location": "Andenes, Nordland, Norway",
@@ -1926,21 +1911,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "5043515101",
-   "lineage_key": "project-manager-global-operations-m-f-d@parsdorf-bavaria-germany",
-   "title": "Project Manager, Global Operations (m/f/d)",
-   "department": "Production, Operations & Quality",
-   "team": "",
-   "location": "Parsdorf, Bavaria, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-20T08:40:37-05:00",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5043515101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "5043842101",
    "lineage_key": "working-student-systems-engineering-m-f-d@parsdorf-bavaria-germany",
    "title": "Working Student Systems Engineering, (m/f/d)",
@@ -2064,7 +2034,7 @@
    "job_id": "5060140101",
    "lineage_key": "senior-systems-engineer-spectrum-engineering-m-f-d@parsdorf-bavaria-germany",
    "title": "(Senior) Systems Engineer, Spectrum Engineering (m/f/d)",
-   "department": "Template",
+   "department": "Spectrum",
    "team": "",
    "location": "Parsdorf, Bavaria, Germany",
    "secondary_locations": [],
@@ -2136,6 +2106,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "5072489101",
+   "lineage_key": "indirect-procurement-buyer-specialist-f-m-d@parsdorf-bavaria-germany",
+   "title": "Indirect Procurement Buyer / Specialist (f/m/d)",
+   "department": "Production, Operations & Quality",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-16T06:55:46-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5072489101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "5072731101",
    "lineage_key": "junior-manufacturing-engineer-global-operations-m-f-d@parsdorf-bavaria-germany",
    "title": "(Junior) Manufacturing Engineer, Global Operations(m/f/d)",
@@ -2154,7 +2139,7 @@
    "job_id": "5075372101",
    "lineage_key": "working-student-propulsion-f-m-d@parsdorf-bavaria-germany",
    "title": "Working Student, Propulsion (f/m/d)",
-   "department": "Template",
+   "department": "Propulsion",
    "team": "",
    "location": "Parsdorf, Bavaria, Germany",
    "secondary_locations": [],
@@ -2283,6 +2268,21 @@
    "is_remote": false,
    "published_at": "2026-12-15T05:04:58-05:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5077909101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5081462101",
+   "lineage_key": "analysis-engineer-engine-integration-propulsion-mid-level-f-m-d@parsdorf-bavaria-germany",
+   "title": "Analysis Engineer – Engine Integration, Propulsion (Mid-level) (f/m/d)",
+   "department": "Template",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-16T09:21:49-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5081462101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

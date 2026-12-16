@@ -2,8 +2,8 @@
  "company": "capella",
  "source": "greenhouse",
  "board": "capellaspace",
- "fetched_at": "2026-12-15T07:54:03+00:00",
- "job_count": 14,
+ "fetched_at": "2026-12-16T15:37:42+00:00",
+ "job_count": 15,
  "jobs": [
   {
    "job_id": "6267593004",
@@ -213,6 +213,21 @@
    "is_remote": false,
    "published_at": "2026-12-11T10:45:42-05:00",
    "url": "https://www.capellaspace.com/careers?gh_jid=6289699004",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "6293388004",
+   "lineage_key": "senior-technical-program-manager@louisville-colorado-united-states",
+   "title": "Senior Technical Program Manager",
+   "department": "Capella",
+   "team": "",
+   "location": "Louisville, Colorado, United States",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-16T10:18:39-05:00",
+   "url": "https://www.capellaspace.com/careers?gh_jid=6293388004",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-16T09:58:32+00:00",
- "job_count": 191,
+ "fetched_at": "2026-12-16T15:37:42+00:00",
+ "job_count": 195,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -171,6 +171,21 @@
    "published_at": "2026-10-07T12:23:00.019+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/0ec684ef-3442-4bd5-bc10-3d7e415c8a85",
    "description_sha256": "9e4d614c196ff1cadc93e355d83ea703a6bc4b3b9ad125af4ccc6af184fda3d1"
+  },
+  {
+   "job_id": "12b33d44-fcd2-4704-b231-cfd1d61920e9",
+   "lineage_key": "export-control-specialist@munich",
+   "title": "Export Control Specialist",
+   "department": "Global Manufacturing Organization",
+   "team": "Production Germany",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-16T14:47:35.138+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/12b33d44-fcd2-4704-b231-cfd1d61920e9",
+   "description_sha256": "87e60c1fc97f53fe589f7d9181a6690b1392f71d274e69e42763fe6899f1021f"
   },
   {
    "job_id": "14d645f7-56c1-4834-ad04-32d5f0405669",
@@ -473,6 +488,21 @@
    "description_sha256": "80998635e99b69c0457c0d468fe71777fa308fab68669754deb0fdbc3799d7b3"
   },
   {
+   "job_id": "28d074d5-b04c-4d0b-9364-c273f8f1d7e1",
+   "lineage_key": "remote-pilot-solar-stratospheric-aircraft-haps@valencia",
+   "title": "Remote Pilot, Solar Stratospheric Aircraft (HAPS)",
+   "department": "Engineering",
+   "team": "HAPS Avionics and Operations",
+   "location": "Valencia",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-16T15:19:53.978+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/28d074d5-b04c-4d0b-9364-c273f8f1d7e1",
+   "description_sha256": "77c0ea81ee7edb7746437ff9b5583e29801e542b4c08cd81e5c8ab2a6ec11663"
+  },
+  {
    "job_id": "2a7fa616-d6b3-469d-a724-73150c417fac",
    "lineage_key": "staff-optical-engineer@warsaw",
    "title": "Staff Optical Engineer",
@@ -534,8 +564,8 @@
   },
   {
    "job_id": "2dd441cd-718a-449b-9e5f-a9a0bbd91c23",
-   "lineage_key": "fp-a-analyst@espoo",
-   "title": "FP&A Analyst",
+   "lineage_key": "senior-fp-a-analyst@espoo",
+   "title": "Senior FP&A Analyst",
    "department": "Finance",
    "team": "FP&A",
    "location": "Espoo",
@@ -547,7 +577,7 @@
    "is_remote": false,
    "published_at": "2026-12-09T15:03:15.405+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/2dd441cd-718a-449b-9e5f-a9a0bbd91c23",
-   "description_sha256": "c5b2111e669530cded839650fa7f5fa9f90800981e1b1db1db92d6fcd4ff088d"
+   "description_sha256": "5384c3505f3f493d5c6a5587d200ae8958889c7542f0c9778a9b64a4d038bb33"
   },
   {
    "job_id": "2eaba1d2-8ed8-44f4-a769-31c9292cbe31",
@@ -717,6 +747,21 @@
    "description_sha256": "20c437eae5fa33b5570317b3774730d4cd80f06102cb58558ab153d729709c1a"
   },
   {
+   "job_id": "41f85e8c-a739-44df-8dc0-227de43176c0",
+   "lineage_key": "senior-mechanical-test-engineer@valencia",
+   "title": "Senior Mechanical Test Engineer",
+   "department": "Engineering",
+   "team": "SIGINT",
+   "location": "Valencia",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-16T11:25:32.891+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/41f85e8c-a739-44df-8dc0-227de43176c0",
+   "description_sha256": "bab3d3b110b01335ad9482a3e1f6f4ed908563671da8d7c76ae664f95f1750ef"
+  },
+  {
    "job_id": "425331d7-d08d-4a40-9873-053287dc3ac5",
    "lineage_key": "technical-sales-lead-iceye-india@new-delhi",
    "title": "Technical Sales Lead, ICEYE India",
@@ -760,6 +805,21 @@
    "published_at": "2026-12-09T16:26:23.183+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/431baaab-347b-485b-a52a-67d18dcbc2be",
    "description_sha256": "55d7d9e38869cff3b500265fe5eade3fe988509085a05cdfa5f288e0ea7e9812"
+  },
+  {
+   "job_id": "436ce3d4-64dd-49da-8f7c-594ae1bd292f",
+   "lineage_key": "senior-production-engineer-telescope@munich",
+   "title": "Senior Production Engineer - Telescope",
+   "department": "Global Manufacturing Organization",
+   "team": "Production Germany",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-16T14:51:39.235+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/436ce3d4-64dd-49da-8f7c-594ae1bd292f",
+   "description_sha256": "90998bdfc017a71272613f1418e3f424d8e7417dd8199c53dfe0f66f84e9b100"
   },
   {
    "job_id": "4470b416-a308-41a3-a967-293389b62beb",
@@ -852,21 +912,6 @@
    "published_at": "2026-11-10T09:46:52.642+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/46e20f89-4110-4db0-839f-4b5994b0e14f",
    "description_sha256": "accc3162246b7426fb7f63d6bcfde3c76edcb87dbaf88338174eee0e93937bfe"
-  },
-  {
-   "job_id": "46ea76b4-d6d3-4609-a311-0a39781403ed",
-   "lineage_key": "t-e-specialist-travel-and-expense@espoo",
-   "title": "T&E Specialist (Travel and Expense)",
-   "department": "Finance",
-   "team": "Finance",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": false,
-   "published_at": "2026-11-24T12:12:09.126+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/46ea76b4-d6d3-4609-a311-0a39781403ed",
-   "description_sha256": "d1b9176987395d758300fb345ab5c4741143b2fbabb4b2505c7bf014a73dc605"
   },
   {
    "job_id": "471cf438-9c29-4167-9c18-be4cc5f4e115",
@@ -1136,7 +1181,7 @@
    "employment_type": "FullTime",
    "workplace_type": "OnSite",
    "is_remote": false,
-   "published_at": "2026-08-26T13:17:19.779+00:00",
+   "published_at": "2026-12-16T14:32:04.164+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/60a82dbd-bc69-4de4-a133-c58ee0256716",
    "description_sha256": "5d00117bc2f6e0a6422f61133de9e1b4e5d76938d6811c00d5e006270169ba39"
   },
@@ -1308,29 +1353,6 @@
    "published_at": "2026-11-27T13:52:04.808+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/6f4bda4b-388e-40e5-b2ef-0e8a98eb18e3",
    "description_sha256": "a85043be38748cac92233155a68838e7e8fb61b285cd115a5717c6da322da59a"
-  },
-  {
-   "job_id": "6f4c8c5f-a335-4828-8826-e93e02700b34",
-   "lineage_key": "sar-training-specialist@espoo",
-   "title": "SAR Training Specialist",
-   "department": "Data",
-   "team": "Data Sales Engineering",
-   "location": "Espoo",
-   "secondary_locations": [
-    "Amsterdam",
-    "Lisbon",
-    "Valencia",
-    "UK",
-    "Berlin",
-    "Athens",
-    "Warsaw"
-   ],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": false,
-   "published_at": "2026-10-23T09:51:55.809+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/6f4c8c5f-a335-4828-8826-e93e02700b34",
-   "description_sha256": "044ad7920eb2fe4a218a06bb43397c8485d6ace40aecc88ecebb58b502716d0a"
   },
   {
    "job_id": "6ff3a63c-29b2-4652-83df-6546a875804e",
@@ -1600,7 +1622,7 @@
    "is_remote": false,
    "published_at": "2026-12-10T09:16:39.351+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/860f868a-3570-48cc-9e9d-c2122be60db1",
-   "description_sha256": "7cf61882eb957c1c5f4e6566f9672f9c2d0d810dace86f875345e3a7eecc0eed"
+   "description_sha256": "c3edbb3183b49aefcd038f0c9d650758dc086fcb8f0ccebd7dcb1e9b4ef16c30"
   },
   {
    "job_id": "879b620d-c9c0-4d71-b642-814fc3996688",
@@ -1800,6 +1822,21 @@
    "published_at": "2026-10-26T13:57:46.752+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/9c37d56f-492b-4167-809a-ebb61ef7d793",
    "description_sha256": "646b89dc6fd384cc067fb913b901468b0574962565b33cf5130179b452956404"
+  },
+  {
+   "job_id": "9dc49b37-2a22-4e94-9af3-d4312f366cd8",
+   "lineage_key": "ai-solutions-engineer@espoo",
+   "title": "AI Solutions Engineer",
+   "department": "Operations",
+   "team": "IT & Applications",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-16T12:50:26.644+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/9dc49b37-2a22-4e94-9af3-d4312f366cd8",
+   "description_sha256": "70915cf5d1fc50da5111390ed1c856041d7785842d7a0727600f64bb8c7a71fd"
   },
   {
    "job_id": "a060739a-5557-43a8-8e39-747763865e7d",
@@ -2306,21 +2343,6 @@
    "description_sha256": "1f7bdce3c58ef96063992a58c13ad451e52d900533d246447b998b0794d98af7"
   },
   {
-   "job_id": "cb818b4c-b021-421a-8464-e4d60b41d62e",
-   "lineage_key": "talent-attraction-coordinator@espoo",
-   "title": "Talent Attraction Coordinator",
-   "department": "Operations",
-   "team": "Operations",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": false,
-   "published_at": "2026-11-23T16:00:09.897+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/cb818b4c-b021-421a-8464-e4d60b41d62e",
-   "description_sha256": "7b55af5a51635b7d96a271e8165ee9e5d8fbe2824bb0e41d5565270b61c0170a"
-  },
-  {
    "job_id": "cc0b017f-f910-4e64-9dd6-4b4da5538089",
    "lineage_key": "senior-radio-frequency-engineer@valencia-spain",
    "title": "Senior Radio Frequency Engineer",
@@ -2378,7 +2400,7 @@
    "is_remote": false,
    "published_at": "2026-12-14T10:57:31.967+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/cd2ed476-7edf-4701-bc9a-42698151d992",
-   "description_sha256": "be4b56435ce7938b3176c0d9d317cc7d371758196c9feba78e0fa32a85410f2e"
+   "description_sha256": "576e8db3a0f63043d6056c09e35e162b390f5b827bc88f4220b5de44a84649ae"
   },
   {
    "job_id": "cd7e0449-3f24-45ed-8c09-6153c0d02980",
@@ -2535,6 +2557,24 @@
    "published_at": "2026-08-10T07:05:44.916+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/d9c1cb3c-a38a-40d6-827e-ad42bec71684",
    "description_sha256": "1035293111a0a9b1e58284a289466e1346a2b2291bdbad0e2db8901e4c34a469"
+  },
+  {
+   "job_id": "db2f7ca1-5a02-47ba-adaa-5fc9efc9286e",
+   "lineage_key": "global-qms-manager@espoo",
+   "title": "Global QMS Manager",
+   "department": "Global Manufacturing Organization",
+   "team": "Manufacturing Assurance",
+   "location": "Espoo",
+   "secondary_locations": [
+    "Valencia",
+    "Warsaw"
+   ],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-16T11:34:05.334+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/db2f7ca1-5a02-47ba-adaa-5fc9efc9286e",
+   "description_sha256": "84dc11b7597f7fe26e295bac10c52d8180f2c32806f7f491c5e885d4e8c65b49"
   },
   {
    "job_id": "dd29880d-97e5-4f01-b1c2-1abb6619fef6",
@@ -2721,6 +2761,21 @@
    "published_at": "2026-11-17T09:18:42.639+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/e8bba89b-1a9f-4b40-b476-454b43bb0244",
    "description_sha256": "4704a9a393e09f78369394e4ae619b6dd85a259481bba6b6bfc3456bbe3398f5"
+  },
+  {
+   "job_id": "ebacea57-35cd-454b-b86c-6c8a99b64dae",
+   "lineage_key": "production-team-lead-telescopes@munich",
+   "title": "Production Team Lead (Telescopes)",
+   "department": "Global Manufacturing Organization",
+   "team": "Production Germany",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-16T14:39:54.049+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/ebacea57-35cd-454b-b86c-6c8a99b64dae",
+   "description_sha256": "bc485a9a61e421816f77f73c77906ad7001a094edfe7f5e7cfbb26198c7c8538"
   },
   {
    "job_id": "ec3f4a74-8f55-4286-9237-9c0d998cc098",

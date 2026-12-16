@@ -557,12 +557,23 @@
             : net30 >= Math.max(3, openN * 0.1) ? "growing"
             : "steady";
 
+        // repost-free flow: a role really left only with its LAST close, when it never came back
+        // afterwards (any close followed by a relist or a new-id repost was a repost in progress)
+        const finalCloses = new Set();
+        for (const [k, r] of roles) {
+            if (openRoleKeys.has(k)) continue;
+            const back = r.events.filter(e => e.type === "opened" || e.type === "republished" || e.type === "initialized")
+                .reduce((m, e) => (e.date > m ? e.date : m), "");
+            for (const e of r.events) if (e.type === "closed" && e.date > back) finalCloses.add(e);
+        }
+        const isFinalClose = e => finalCloses.has(e);
+
         const sev = tallySev(jobs, jobSev);
         const closes = events.filter(e => e.type === "closed");
         const lastHc = [...events].reverse().find(e => e.type === "headcount_manual") || null;
         return {
             cfg, state, events, jobs, roles, postings, openRoleKeys, roleOfId, postingStart, daysListed,
-            repostsOfId, jobAge, jobSev, isGhost, cadence, arrives,
+            repostsOfId, jobAge, jobSev, isGhost, cadence, arrives, isFinalClose,
             opened30, closed30, net30, signal, sev, seed,
             headcount: lastHc ? lastHc.value : null, lastHc,
             medianClose: median(closes.map(daysListed)),
@@ -1322,9 +1333,10 @@
 
     const sevColor = s => tok({ fresh: "--st-good", aging: "--st-warning", stale: "--st-serious", flagged: "--st-critical" }[s]);
 
+    // drawn by its _render once it is on the page: charts size themselves to the plot's width,
+    // which is 0 while the card is still detached
     function plainCard(title, caption, render) {
         const plot = h("div", { class: "plot" });
-        render(plot);
         const c = h("div", { class: "pcard" }, h("h3", {}, title), h("p", { class: "caption" }, caption), plot);
         c._render = () => render(plot);
         return c;
@@ -1501,26 +1513,52 @@
                             SEV.map(s => tot[s] ? h("span", { class: `sevbar-seg sev-${s}`, style: `flex:${tot[s]}`, title: `${tot[s]} ${s}` }) : null).filter(Boolean)),
                         h("div", { class: "sevbar-legend" },
                             SEV.map(s => h("span", { class: "sevbar-key", title: SEV_RULES[s] },
-                                h("i", { class: `dot sev-${s}` }), h("b", {}, tot[s].toLocaleString("en-US")), " ", s))))),
-                // the whole watchlist's in/out of the feed per month (the per-company numbers are
-                // in the league table above, so this shows the sum, not a repeat of a column)
-                plainCard("Hiring momentum, all companies",
-                    "roles coming into the feeds (new, or back after a close) above the line, roles leaving below; the tick marks the net",
-                    p => {
-                        const inM = new Map(), outM = new Map();
-                        for (const r of rows) {
-                            const f = monthlyFlow(r.A);
-                            f.months.forEach((m, i) => {
-                                inM.set(m, (inM.get(m) || 0) + f.opened[i]);
-                                outM.set(m, (outM.get(m) || 0) + f.closed[i]);
-                            });
+                                h("i", { class: `dot sev-${s}` }), h("b", {}, tot[s].toLocaleString("en-US")), " ", s)))))));
+
+        // ---- coming and going ---- the whole watchlist's in/out of the feeds over the entire
+        // history, one line each. Each point sums the 7 days up to that day: daily counts swing
+        // with the poll schedule, and a trailing week keeps the last point a full one (no half-week dip).
+        const flowPlot = h("div", { class: "plot" });
+        const flow = h("section", { class: "pcard" },
+            h("div", { class: "home-cards-head" },
+                h("h2", {}, "Coming and going"),
+                h("span", { class: "caption" }, "brand-new roles against roles that left for good, all companies since tracking began; reposts are left out on both sides (a close that was later relisted or reposted under a new id is not a leave), and the initial import is not counted. The bars underneath count the reposts per day (relisted, new id or refreshed). Each line point sums the 7 days up to that date. The last weeks of \"gone for good\" can still drop when a closed role gets reposted.")),
+            flowPlot);
+        flow._render = () => (p => {
+                        const inD = new Map(), outD = new Map(), repD = new Map();
+                        const bump = (m, k) => m.set(k, (m.get(k) || 0) + 1);
+                        for (const r of rows) for (const e of r.A.events) {
+                            if (!e.date) continue;
+                            const day = Math.floor(Date.parse(e.date) / DAY_MS);
+                            // reposts excluded from both lines (only brand-new roles in, only final
+                            // closes out) and shown on their own as the bar strip underneath
+                            if (e.type === "opened") bump(inD, day);
+                            else if (r.A.isFinalClose(e)) bump(outD, day);
+                            else if (e.type === "republished") bump(repD, day);
                         }
-                        const months = [...new Set([...inM.keys(), ...outM.keys()])].sort().slice(-12);
-                        Charts.diverging(p, months,
-                            { name: "came in", color: C.aqua, values: months.map(m => inM.get(m) || 0) },
-                            { name: "left", color: C.red, values: months.map(m => outM.get(m) || 0) },
-                            { catLabel: monthLabel, catTitle: monthTitle, height: 220 });
-                    })));
+                        const days = [...inD.keys(), ...outD.keys()];
+                        const first = Math.min(...days) + 6, last = Math.floor(Date.now() / DAY_MS);
+                        const cameIn = [], left = [];
+                        let sIn = 0, sOut = 0;
+                        for (let d = first - 6; d <= last; d++) {
+                            sIn += (inD.get(d) || 0) - (inD.get(d - 7) || 0);
+                            sOut += (outD.get(d) || 0) - (outD.get(d - 7) || 0);
+                            if (d < first) continue;
+                            cameIn.push({ t: new Date(d * DAY_MS), v: sIn });
+                            left.push({ t: new Date(d * DAY_MS), v: sOut });
+                        }
+                        const tipTitle = t => fmtLong(t.toISOString());
+                        if (!days.length || cameIn.length < 2) return Charts.emptyNote(p, "Needs a week of observed changes.");
+                        // reposts per day as thin bars: a daily count shows the bursts (a batch of
+                        // reposts in one go) that a weekly sum would smear out
+                        const repBars = [];
+                        for (let d = first; d <= last; d++) repBars.push({ t: new Date(d * DAY_MS), v: repD.get(d) || 0 });
+                        Charts.timeLine(p, [
+                            { name: "new roles", tipName: "new roles, last 7 days", color: C.aqua, points: cameIn },
+                            { name: "gone for good", tipName: "gone for good, last 7 days", color: C.red, points: left },
+                        ], { height: 240, tipTitle, bars: {
+                            name: "reposts per day", tipName: "reposts that day", color: C.yellow, height: 64, unit: "reposts a day", points: repBars } });
+                    })(flowPlot);
 
         // lead with the single most telling read: hardest hirer for its size + worst repost pressure
         const topHi = rows.filter(r => r.headcount).map(r => ({ cfg: r.cfg, per: r.jobs / r.headcount * 100 }))
@@ -1560,7 +1598,8 @@
             leagueTable(rows));
 
         // what changed lately comes first; the league is the slower, standing comparison
-        app.replaceChildren(hero, movement, league, charts);
+        app.replaceChildren(hero, movement, flow, league, charts);
+        for (const c of app.querySelectorAll(".pcard")) c._render();
     }
 
     function initTz() {

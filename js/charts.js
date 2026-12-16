@@ -109,7 +109,7 @@ const Charts = (() => {
         for (const s of series) {
             const key = document.createElement("span"); key.className = "key";
             const sw = document.createElement("span");
-            sw.className = shape === "line" ? "swatch-line" : "swatch-rect";
+            sw.className = (s.shape || shape) === "line" ? "swatch-line" : "swatch-rect";
             sw.style.background = s.color;
             key.append(sw, document.createTextNode(s.name));
             lg.appendChild(key);
@@ -271,15 +271,20 @@ const Charts = (() => {
     }
 
     // ================= line (time series) =================
-    // series: [{name, color, points: [{t: Date, v: number}]}]
+    // series: [{name, color, points: [{t: Date, v: number}], tipName (tooltip label, default name)}]
+    // opts: {height, area, zeroBase, emptyMsg, tipTitle: Date => string for the tooltip heading,
+    //        bars: {name, color, height, unit, at: t => tooltip value, points: [{t, v}]}: a strip of
+    //               thin bars under the lines, one per point, centred on its t on the same time axis}
     function timeLine(container, series, opts = {}) {
         const all = series.flatMap(s => s.points);
         if (!all.length) return emptyNote(container, opts.emptyMsg || "No data yet.");
 
         const width = Math.max(280, container.clientWidth || 320);
-        const height = opts.height || 180;
+        const bars = opts.bars && opts.bars.points.length ? opts.bars : null;
+        const stripH = bars ? (bars.height || 64) : 0, stripGap = bars ? 30 : 0;
+        const height = (opts.height || 180) + stripGap + stripH;
         const padL = 38, padR = 14, padT = 8, padB = 20;
-        const plotW = width - padL - padR, plotH = height - padT - padB;
+        const plotW = width - padL - padR, plotH = height - padT - padB - stripGap - stripH;
         const s = svgRoot(container, width, height);
         const surface = tok("--panel");
 
@@ -361,10 +366,33 @@ const Charts = (() => {
             sr._pts = pts;
         }
 
+        // bar strip: its own small zero-based scale (one gridline at the top tick), same x
+        const stripTop = padT + plotH + stripGap, stripBot = stripTop + stripH;
+        if (bars) {
+            const bTicks = niceTicks(Math.max(1, ...bars.points.map(p => p.v)), 2);
+            const bMax = bTicks[bTicks.length - 1];
+            const by = v => stripBot - (v / bMax) * stripH;
+            // no numbers in the left column: that belongs to the lines' scale, and a second 0..n run
+            // under it reads as one broken axis. A dashed reference line, labelled inside the
+            // strip, gives the bars their scale instead.
+            el("line", { x1: padL, x2: width - padR, y1: stripBot, y2: stripBot, stroke: tok("--grid"), "stroke-width": 1 }, s);
+            el("line", { x1: padL, x2: width - padR, y1: by(bMax), y2: by(bMax), stroke: tok("--grid"), "stroke-width": 1, "stroke-dasharray": "3 4" }, s);
+            el("text", { x: padL + 2, y: by(bMax) - 5, class: "axis-label" }, s).textContent =
+                `${fmt(bMax)} ${bars.unit || ""}`.trim();
+            // thin: at most half the gap between neighbouring points, never over 4px
+            const ts = bars.points.map(p => +p.t).sort((a, b) => a - b);
+            const slot = ts.length > 1 ? Math.min(...ts.slice(1).map((t, i) => x(t) - x(ts[i]))) : plotW;
+            const bw = Math.max(1, Math.min(4, slot / 2));
+            for (const p of bars.points) {
+                if (!p.v || +p.t < t0 || +p.t > t1) continue;
+                el("path", { d: colPath(x(+p.t) - bw / 2, by(p.v), bw, stripBot - by(p.v), false), fill: bars.color }, s);
+            }
+        }
+
         // crosshair + tooltip: snap to nearest data x
         const xs = [...new Set(all.map(p => +p.t))].sort((a, b) => a - b);
-        const cross = el("line", { y1: padT, y2: padT + plotH, stroke: tok("--border-2"), "stroke-width": 1, visibility: "hidden" }, s);
-        const hit = el("rect", { x: padL, y: padT, width: plotW, height: plotH, fill: "transparent" }, s);
+        const cross = el("line", { y1: padT, y2: bars ? stripBot : padT + plotH, stroke: tok("--border-2"), "stroke-width": 1, visibility: "hidden" }, s);
+        const hit = el("rect", { x: padL, y: padT, width: plotW, height: (bars ? stripBot : padT + plotH) - padT, fill: "transparent" }, s);
         hit.addEventListener("pointermove", e => {
             const rect = s.getBoundingClientRect();
             const mx = (e.clientX - rect.left) * (width / rect.width);
@@ -372,12 +400,16 @@ const Charts = (() => {
             cross.setAttribute("x1", x(tNear)); cross.setAttribute("x2", x(tNear));
             cross.setAttribute("visibility", "visible");
             const rows = series
-                .map(sr => { const p = sr._pts.find(p => +p.t === tNear); return p ? { color: sr.color, value: fmt(p.v), name: sr.name } : null; })
+                .map(sr => { const p = sr._pts.find(p => +p.t === tNear); return p ? { color: sr.color, value: fmt(p.v), name: sr.tipName || sr.name } : null; })
                 .filter(Boolean);
-            showTooltip(e.clientX, e.clientY, fmtDate(new Date(tNear)), rows);
+            if (bars) {   // the strip's value for the hovered x: its own lookup, else the bar there
+                const v = bars.at ? bars.at(tNear) : (bars.points.find(p => +p.t === tNear) || { v: 0 }).v;
+                rows.push({ color: bars.color, value: fmt(v), name: bars.tipName || bars.name });
+            }
+            showTooltip(e.clientX, e.clientY, (opts.tipTitle || fmtDate)(new Date(tNear)), rows);
         });
         hit.addEventListener("pointerleave", () => { cross.setAttribute("visibility", "hidden"); hideTooltip(); });
-        legend(container, series, "line");
+        legend(container, bars ? [...series, { ...bars, shape: "rect" }] : series, "line");
     }
 
     // ================= scatter =================

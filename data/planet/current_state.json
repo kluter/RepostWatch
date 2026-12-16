@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-15T22:35:20+00:00",
- "job_count": 119,
+ "fetched_at": "2026-12-16T20:00:15+00:00",
+ "job_count": 118,
  "jobs": [
   {
    "job_id": "7377994",
@@ -846,21 +846,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8276027",
-   "lineage_key": "space-systems-engineer-space-operations@san-francisco-ca",
-   "title": "Space Systems Engineer, Space Operations",
-   "department": "Space Operations",
-   "team": "",
-   "location": "San Francisco, CA",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-27T11:24:26-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8276027",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8284784",
    "lineage_key": "senior-product-manager-sovereign-hybrid-deployments@berlin-germany",
    "title": "Senior Product Manager, Sovereign & Hybrid Deployments",
@@ -1506,6 +1491,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "8418016",
+   "lineage_key": "director-defense-intelligence-apj@singapore-australia",
+   "title": "Director - Defense & Intelligence (APJ)",
+   "department": "Sales Manager",
+   "team": "",
+   "location": "Singapore, Australia",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-14T11:18:34-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8418016",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "8418043",
    "lineage_key": "software-architect-professional-services@arlington-va",
    "title": "Software Architect, Professional Services",
@@ -1683,21 +1683,6 @@
    "is_remote": false,
    "published_at": "2026-12-11T15:23:08-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458225",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8458229",
-   "lineage_key": "intern-spacecraft-systems-engineering@san-francisco-ca",
-   "title": "Intern, Spacecraft Systems Engineering",
-   "department": "Spacecraft Systems Engineering",
-   "team": "",
-   "location": "San Francisco, CA",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-08T17:53:34-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458229",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

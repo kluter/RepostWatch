@@ -2,8 +2,8 @@
  "company": "umbra",
  "source": "workable",
  "board": "umbra-1",
- "fetched_at": "2026-12-12T03:39:30+00:00",
- "job_count": 24,
+ "fetched_at": "2026-12-16T04:50:35+00:00",
+ "job_count": 23,
  "jobs": [
   {
    "job_id": "0652C1D7B7",
@@ -299,21 +299,6 @@
    "published_at": "2026-10-05T00:00:00+00:00",
    "url": "https://apply.workable.com/j/8E57BC8D50",
    "description_sha256": "5b30fe0c5e032c8c5465f5acb9e7f1e7e2a35e07231159fe6bd931318c90c1b2"
-  },
-  {
-   "job_id": "94E9BDA8D3",
-   "lineage_key": "mission-operations-vehicle-engineer@arlington-united-states",
-   "title": "Mission Operations Vehicle Engineer",
-   "department": "Remote Sensing",
-   "team": "",
-   "location": "Arlington, United States",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-11T00:00:00+00:00",
-   "url": "https://apply.workable.com/j/94E9BDA8D3",
-   "description_sha256": "783c5eb5c2d4cd0b22109636dae44a4c4590a8bb8008701cd99250e91291059f"
   },
   {
    "job_id": "B9DBA6BAA6",

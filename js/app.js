@@ -1401,7 +1401,7 @@
         mvAll.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));   // newest first
 
         const MV_WINDOWS = { day: DAY_MS, week: 7 * DAY_MS };
-        const MV_ROW = 32;                     // must match .move-feed li height in the CSS
+        const MV_ROW = 36;                     // must match .move-feed li height in the CSS
         const mvCompanies = loaded.map(d => d.cfg.name || d.cfg.slug).sort((a, b) => a.localeCompare(b));
         let mvWin = "day", mvPage = 0, mvSize = 10, mvCompany = "", mvQuery = "", mvType = "";
 
@@ -1559,7 +1559,8 @@
                 h("span", { class: "caption" }, "every tracked company side by side; click a header to sort, a name to open it")),
             leagueTable(rows));
 
-        app.replaceChildren(hero, league, movement, charts);
+        // what changed lately comes first; the league is the slower, standing comparison
+        app.replaceChildren(hero, movement, league, charts);
     }
 
     function initTz() {

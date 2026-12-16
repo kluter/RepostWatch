@@ -2,8 +2,8 @@
  "company": "helsing",
  "source": "greenhouse",
  "board": "helsing",
- "fetched_at": "2026-12-15T22:35:20+00:00",
- "job_count": 159,
+ "fetched_at": "2026-12-16T09:58:32+00:00",
+ "job_count": 158,
  "jobs": [
   {
    "job_id": "4125061101",
@@ -543,21 +543,6 @@
    "is_remote": false,
    "published_at": "2026-06-30T10:28:33-04:00",
    "url": "https://helsing.ai/jobs/4913364101?gh_jid=4913364101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4923775101",
-   "lineage_key": "prototyping-engineer@london",
-   "title": "Prototyping Engineer",
-   "department": "Hardware",
-   "team": "",
-   "location": "London",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-07-14T08:17:40-04:00",
-   "url": "https://helsing.ai/jobs/4923775101?gh_jid=4923775101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

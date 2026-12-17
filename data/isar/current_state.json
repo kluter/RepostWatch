@@ -2,8 +2,8 @@
  "company": "isar",
  "source": "greenhouse",
  "board": "isaraerospace",
- "fetched_at": "2026-12-17T11:15:00+00:00",
- "job_count": 155,
+ "fetched_at": "2026-12-17T16:52:17+00:00",
+ "job_count": 156,
  "jobs": [
   {
    "job_id": "4206414101",
@@ -591,21 +591,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "4936418101",
-   "lineage_key": "senior-program-manager-launch-services-m-f-d@parsdorf-bavaria-germany",
-   "title": "Senior Program Manager Launch Services (m/f/d)",
-   "department": "Mission & Launch Operations",
-   "team": "",
-   "location": "Parsdorf, Bavaria, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-07-23T11:40:04-04:00",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4936418101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "4940613101",
    "lineage_key": "quality-engineer-m-f-d@parsdorf-bavaria-germany",
    "title": "Quality Engineer (m/f/d)",
@@ -951,21 +936,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "4976524101",
-   "lineage_key": "fluid-systems-engineer-f-m-d@ottobrunn-bavaria-germany",
-   "title": "Fluid Systems Engineer (f/m/d)",
-   "department": "Ground Systems",
-   "team": "",
-   "location": "Ottobrunn, Bavaria, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-15T07:28:48-04:00",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4976524101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "4977045101",
    "lineage_key": "working-student-it-helpdesk-m-f-d@parsdorf-bavaria-germany",
    "title": "Working Student IT Helpdesk (m/f/d)",
@@ -1143,6 +1113,21 @@
    "is_remote": false,
    "published_at": "2026-10-05T09:41:50-04:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4997576101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "4998743101",
+   "lineage_key": "director-marketing-branding-f-m-d@parsdorf-bavaria-germany",
+   "title": "Director Marketing & Branding (f/m/d)",
+   "department": "Commercial",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-10-08T09:04:37-04:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4998743101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1822,8 +1807,8 @@
   },
   {
    "job_id": "5029478101",
-   "lineage_key": "senior-accounts-payable-specialist-w-m-d@parsdorf-bavaria-germany",
-   "title": "Senior Accounts Payable Specialist (w/m/d)",
+   "lineage_key": "senior-accounts-payable-specialist-f-m-d@parsdorf-bavaria-germany",
+   "title": "(Senior) Accounts Payable Specialist (f/m/d)",
    "department": "Finance",
    "team": "",
    "location": "Parsdorf, Bavaria, Germany",
@@ -2304,7 +2289,7 @@
    "job_id": "5081462101",
    "lineage_key": "analysis-engineer-engine-integration-propulsion-mid-level-f-m-d@parsdorf-bavaria-germany",
    "title": "Analysis Engineer – Engine Integration, Propulsion (Mid-level) (f/m/d)",
-   "department": "Template",
+   "department": "Propulsion",
    "team": "",
    "location": "Parsdorf, Bavaria, Germany",
    "secondary_locations": [],
@@ -2328,6 +2313,36 @@
    "is_remote": false,
    "published_at": "2026-12-17T05:11:25-05:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5082612101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5083018101",
+   "lineage_key": "working-student-quality-management-m-f-d@parsdorf-bavaria-germany",
+   "title": "Working Student - Quality Management (m/f/d)",
+   "department": "Production, Operations & Quality",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-17T09:47:40-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5083018101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5083119101",
+   "lineage_key": "working-student-quality-engineering-m-f-d@parsdorf-bavaria-germany",
+   "title": "Working Student - Quality Engineering (m/f/d)",
+   "department": "Production, Operations & Quality",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-17T09:58:37-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5083119101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

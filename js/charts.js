@@ -274,7 +274,8 @@ const Charts = (() => {
     // series: [{name, color, points: [{t: Date, v: number}], tipName (tooltip label, default name)}]
     // opts: {height, area, zeroBase, emptyMsg, tipTitle: Date => string for the tooltip heading,
     //        bars: {name, color, height, unit, at: t => tooltip value, points: [{t, v}]}: a strip of
-    //               thin bars under the lines, one per point, centred on its t on the same time axis}
+    //               thin bars under the lines, one per point, centred on its t on the same time axis,
+    //        onPick: t => void (click on a day), picked: ms of the day to keep marked}
     function timeLine(container, series, opts = {}) {
         const all = series.flatMap(s => s.points);
         if (!all.length) return emptyNote(container, opts.emptyMsg || "No data yet.");
@@ -392,17 +393,32 @@ const Charts = (() => {
         // crosshair + tooltip: snap to nearest data x
         const xs = [...new Set(all.map(p => +p.t))].sort((a, b) => a - b);
         const cross = el("line", { y1: padT, y2: bars ? stripBot : padT + plotH, stroke: tok("--border-2"), "stroke-width": 1, visibility: "hidden" }, s);
-        const hit = el("rect", { x: padL, y: padT, width: plotW, height: (bars ? stripBot : padT + plotH) - padT, fill: "transparent" }, s);
+        // a picked day (opts.picked, ms) stays marked; clicking any x hands its day to opts.onPick
+        const yEnd = bars ? stripBot : padT + plotH;
+        if (opts.picked != null && opts.picked >= t0 && opts.picked <= t1)
+            el("line", { x1: x(opts.picked), x2: x(opts.picked), y1: padT, y2: yEnd, stroke: tok("--accent"), "stroke-width": 1.5 }, s);
+        const hit = el("rect", { x: padL, y: padT, width: plotW, height: yEnd - padT, fill: "transparent" }, s);
+        if (opts.onPick) {
+            hit.style.cursor = "pointer";
+            hit.addEventListener("click", e => {
+                const rect = s.getBoundingClientRect();
+                const mx = (e.clientX - rect.left) * (width / rect.width);
+                hideTooltip();
+                opts.onPick(xs.reduce((a, b) => Math.abs(x(b) - mx) < Math.abs(x(a) - mx) ? b : a));
+            });
+        }
         hit.addEventListener("pointermove", e => {
             const rect = s.getBoundingClientRect();
             const mx = (e.clientX - rect.left) * (width / rect.width);
             const tNear = xs.reduce((a, b) => Math.abs(x(b) - mx) < Math.abs(x(a) - mx) ? b : a);
             cross.setAttribute("x1", x(tNear)); cross.setAttribute("x2", x(tNear));
             cross.setAttribute("visibility", "visible");
-            const rows = series
+            // opts.tipRows(t) -> [{color, value, name}] replaces the default rows (each line's value
+            // at that x, plus the bar's) when the tooltip should say something else
+            const rows = opts.tipRows ? opts.tipRows(new Date(tNear)).map(r => ({ ...r, value: fmt(r.value) })) : series
                 .map(sr => { const p = sr._pts.find(p => +p.t === tNear); return p ? { color: sr.color, value: fmt(p.v), name: sr.tipName || sr.name } : null; })
                 .filter(Boolean);
-            if (bars) {   // the strip's value for the hovered x: its own lookup, else the bar there
+            if (bars && !opts.tipRows) {   // the strip's value for the hovered x: its own lookup, else the bar there
                 const v = bars.at ? bars.at(tNear) : (bars.points.find(p => +p.t === tNear) || { v: 0 }).v;
                 rows.push({ color: bars.color, value: fmt(v), name: bars.tipName || bars.name });
             }

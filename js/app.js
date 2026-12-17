@@ -1516,49 +1516,118 @@
                                 h("i", { class: `dot sev-${s}` }), h("b", {}, tot[s].toLocaleString("en-US")), " ", s)))))));
 
         // ---- coming and going ---- the whole watchlist's in/out of the feeds over the entire
-        // history, one line each. Each point sums the 7 days up to that day: daily counts swing
-        // with the poll schedule, and a trailing week keeps the last point a full one (no half-week dip).
-        const flowPlot = h("div", { class: "plot" });
+        // history. Everything is per day: the lines are each day's 7-day average (daily counts
+        // swing with the poll schedule), the bars and the tooltip are that day's own counts.
+        const flowPlot = h("div", { class: "plot" }), flowDay = h("div", { class: "flow-day" });
+        const dayEv = new Map();   // day number -> [{e, cfg, kind: "new" | "gone" | "repost"}], filled by _render
+        let flowPick = null;       // picked day number, or null
+        const FLOW_KINDS = ["new", "repost", "gone"];   // row order within a company
         const flow = h("section", { class: "pcard" },
             h("div", { class: "home-cards-head" },
                 h("h2", {}, "Coming and going"),
-                h("span", { class: "caption" }, "brand-new roles against roles that left for good, all companies since tracking began; reposts are left out on both sides (a close that was later relisted or reposted under a new id is not a leave), and the initial import is not counted. The bars underneath count the reposts per day (relisted, new id or refreshed). Each line point sums the 7 days up to that date. The last weeks of \"gone for good\" can still drop when a closed role gets reposted.")),
-            flowPlot);
+                h("span", { class: "caption" }, "Brand-new roles and roles gone for good, per day across all companies, as a 7-day average. Reposts count on neither line (a close that was later reposted is not gone for good) and appear as the bars, one per day. The initial import is left out, and the latest \"gone for good\" values can still drop if a closed role gets reposted. Hover a day for its own counts, click it to list them.")),
+            flowPlot, flowDay);
         flow._render = () => (p => {
-                        const inD = new Map(), outD = new Map(), repD = new Map();
-                        const bump = (m, k) => m.set(k, (m.get(k) || 0) + 1);
+                        dayEv.clear();
+                        const add = (day, x) => { if (!dayEv.has(day)) dayEv.set(day, []); dayEv.get(day).push(x); };
                         for (const r of rows) for (const e of r.A.events) {
                             if (!e.date) continue;
                             const day = Math.floor(Date.parse(e.date) / DAY_MS);
                             // reposts excluded from both lines (only brand-new roles in, only final
-                            // closes out) and shown on their own as the bar strip underneath
-                            if (e.type === "opened") bump(inD, day);
-                            else if (r.A.isFinalClose(e)) bump(outD, day);
-                            else if (e.type === "republished") bump(repD, day);
+                            // closes out) and counted on their own as the bars
+                            const kind = e.type === "opened" ? "new" : r.A.isFinalClose(e) ? "gone"
+                                : e.type === "republished" ? "repost" : null;
+                            if (kind) add(day, { e, cfg: r.cfg, kind });
                         }
-                        const days = [...inD.keys(), ...outD.keys()];
+                        const count = (d, kind) => (dayEv.get(d) || []).filter(x => x.kind === kind).length;
+                        const days = [...dayEv.keys()];
                         const first = Math.min(...days) + 6, last = Math.floor(Date.now() / DAY_MS);
-                        const cameIn = [], left = [];
+                        const avgIn = [], avgOut = [], repBars = [];
                         let sIn = 0, sOut = 0;
                         for (let d = first - 6; d <= last; d++) {
-                            sIn += (inD.get(d) || 0) - (inD.get(d - 7) || 0);
-                            sOut += (outD.get(d) || 0) - (outD.get(d - 7) || 0);
+                            sIn += count(d, "new") - count(d - 7, "new");
+                            sOut += count(d, "gone") - count(d - 7, "gone");
                             if (d < first) continue;
-                            cameIn.push({ t: new Date(d * DAY_MS), v: sIn });
-                            left.push({ t: new Date(d * DAY_MS), v: sOut });
+                            const t = new Date(d * DAY_MS);
+                            avgIn.push({ t, v: sIn / 7 });
+                            avgOut.push({ t, v: sOut / 7 });
+                            repBars.push({ t, v: count(d, "repost") });
                         }
-                        const tipTitle = t => fmtLong(t.toISOString());
-                        if (!days.length || cameIn.length < 2) return Charts.emptyNote(p, "Needs a week of observed changes.");
-                        // reposts per day as thin bars: a daily count shows the bursts (a batch of
-                        // reposts in one go) that a weekly sum would smear out
-                        const repBars = [];
-                        for (let d = first; d <= last; d++) repBars.push({ t: new Date(d * DAY_MS), v: repD.get(d) || 0 });
+                        if (!days.length || avgIn.length < 2) return Charts.emptyNote(p, "Needs a week of observed changes.");
                         Charts.timeLine(p, [
-                            { name: "new roles", tipName: "new roles, last 7 days", color: C.aqua, points: cameIn },
-                            { name: "gone for good", tipName: "gone for good, last 7 days", color: C.red, points: left },
-                        ], { height: 240, tipTitle, bars: {
-                            name: "reposts per day", tipName: "reposts that day", color: C.yellow, height: 64, unit: "reposts a day", points: repBars } });
+                            { name: "new roles, 7-day average", color: C.aqua, points: avgIn },
+                            { name: "gone for good, 7-day average", color: C.red, points: avgOut },
+                        ], {
+                            height: 240,
+                            tipTitle: t => fmtLong(t.toISOString()),
+                            // the tooltip gives the day's own counts, not the averages the lines draw
+                            tipRows: t => {
+                                const d = Math.round(+t / DAY_MS);
+                                return [
+                                    { color: C.aqua, value: count(d, "new"), name: "new roles" },
+                                    { color: C.red, value: count(d, "gone"), name: "gone for good" },
+                                    { color: C.yellow, value: count(d, "repost"), name: "reposts" },
+                                ];
+                            },
+                            bars: { name: "reposts per day", color: C.yellow, height: 64, unit: "reposts a day", points: repBars },
+                            picked: flowPick == null ? null : flowPick * DAY_MS,
+                            onPick: t => {
+                                const d = Math.round(+t / DAY_MS);
+                                flowPick = flowPick === d ? null : d;   // the same day again closes it
+                                flow._render();
+                            },
+                        });
+                        renderFlowDay();
                     })(flowPlot);
+
+        // the picked day's changes, grouped by company (most first): new roles, reposts, then
+        // roles gone for good, one row each
+        function renderFlowDay() {
+            if (flowPick == null) return flowDay.replaceChildren();
+            const list = dayEv.get(flowPick) || [];
+            const n = kind => list.filter(x => x.kind === kind).length;
+            const byCo = new Map();
+            for (const x of list) {
+                if (!byCo.has(x.cfg.slug)) byCo.set(x.cfg.slug, { cfg: x.cfg, xs: [] });
+                byCo.get(x.cfg.slug).xs.push(x);
+            }
+            const coName = cfg => cfg.name || cfg.slug;
+            const groups = [...byCo.values()].sort((a, b) => b.xs.length - a.xs.length || coName(a.cfg).localeCompare(coName(b.cfg)));
+            const kindChip = x => x.kind === "new" ? chip("opened", "new")
+                : x.kind === "gone" ? h("span", { class: "chip closed", title: "closed and never came back" }, "gone")
+                : eventChip(x.e);
+            const close = h("button", { class: "flow-day-close", "aria-label": "Close",
+                onclick: () => { flowPick = null; flow._render(); } }, "×");
+            // "3 new · 12 reposted · 2 gone for good", each number in its line's colour, zero kinds left out
+            const tally = xs => {
+                const parts = [["new", "new"], ["repost", "reposted"], ["gone", "gone for good"]]
+                    .map(([k, word]) => [k, word, xs.filter(x => x.kind === k).length]).filter(p => p[2]);
+                return h("span", { class: "flow-tally" }, parts.flatMap(([k, word, c], i) =>
+                    [i ? " · " : "", h("b", { class: `ft-${k}` }, String(c)), ` ${word}`]));
+            };
+            flowDay.replaceChildren(
+                h("div", { class: "flow-day-head" },
+                    h("h3", {}, fmtLong(new Date(flowPick * DAY_MS).toISOString())),
+                    list.length ? tally(list) : null,
+                    close),
+                list.length
+                    ? h("ul", { class: "move-feed flow-day-list" }, groups.flatMap(g => [
+                        // one header row per company with its own breakdown, then its roles
+                        h("li", { class: "flow-co" },
+                            h("a", { href: `#${g.cfg.slug}`, title: `Open ${coName(g.cfg)}` }, coName(g.cfg)),
+                            tally(g.xs)),
+                        ...[...g.xs]
+                        .sort((a, b) => FLOW_KINDS.indexOf(a.kind) - FLOW_KINDS.indexOf(b.kind)
+                            || (a.e.title || "").localeCompare(b.e.title || ""))
+                        .map(x => h("li", {},
+                            kindChip(x),
+                            x.kind !== "gone" && safeUrl(x.e.url)
+                                ? h("a", { class: "mf-role", href: safeUrl(x.e.url), target: "_blank", rel: "noopener" }, x.e.title)
+                                : h("span", { class: "mf-role" }, x.e.title),
+                            h("span", { class: "mf-loc", title: x.e.location || "" }, x.e.location || ""),
+                            h("span", { class: "mf-when", title: fmtStamp(x.e.date) }, fmtStamp(x.e.date).slice(11))))]))
+                    : h("p", { class: "caption" }, "No changes that day."));
+        }
 
         // lead with the single most telling read: hardest hirer for its size + worst repost pressure
         const topHi = rows.filter(r => r.headcount).map(r => ({ cfg: r.cfg, per: r.jobs / r.headcount * 100 }))

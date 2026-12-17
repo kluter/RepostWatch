@@ -549,3 +549,21 @@ a.mf-co:hover { color: var(--accent); }
 .dot.sev-aging   { background: var(--st-warning); }
 .dot.sev-stale   { background: var(--st-serious); }
 .dot.sev-flagged { background: var(--st-critical); }
+
+/* coming and going: the clicked day's reposts under the chart */
+.flow-day:not(:empty) { margin-top: 18px; }
+.flow-day-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 8px; }
+.flow-day-head h3 { margin: 0; font: 600 15px var(--f-sans); color: var(--text); white-space: nowrap; }
+.flow-day-head .caption { margin: 0; flex: 1; min-width: 0; }
+.flow-day-close { align-self: center; flex-shrink: 0; width: 28px; height: 28px; border: 1px solid var(--border-2); border-radius: 6px;
+    background: var(--raise); color: var(--text-2); font: 16px/1 var(--f-sans); cursor: pointer; }
+.flow-day-close:hover { color: var(--accent); border-color: var(--accent); }
+.flow-tally { font-size: 13px; color: var(--muted); }
+.flow-tally b { font: 600 13px var(--f-mono); }
+.ft-new { color: var(--s-aqua); }
+.ft-repost { color: var(--s-yellow); }
+.ft-gone { color: var(--s-red); }
+.flow-day-head .flow-tally { flex: 1; }
+.flow-day-list li.flow-co { height: 40px; padding-top: 10px; align-items: flex-end; gap: 16px; border-bottom-color: var(--border-2); }
+.flow-co a { font: 600 14px var(--f-sans); color: var(--text); text-decoration: none; }
+.flow-co a:hover { color: var(--accent); }

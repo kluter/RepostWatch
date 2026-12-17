@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-17T16:52:17+00:00",
- "job_count": 193,
+ "fetched_at": "2026-12-17T20:46:25+00:00",
+ "job_count": 195,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -1184,6 +1184,21 @@
    "published_at": "2026-12-16T14:32:04.164+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/60a82dbd-bc69-4de4-a133-c58ee0256716",
    "description_sha256": "5d00117bc2f6e0a6422f61133de9e1b4e5d76938d6811c00d5e006270169ba39"
+  },
+  {
+   "job_id": "60e4e10c-9bcf-4544-878c-5edbd47b138b",
+   "lineage_key": "senior-talent-attraction-partner@espoo",
+   "title": "Senior Talent Attraction Partner",
+   "department": "Operations",
+   "team": "Operations",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-17T16:55:36.573+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/60e4e10c-9bcf-4544-878c-5edbd47b138b",
+   "description_sha256": "81b5755a665c6aa3d58fa675f57228908823c7fafa418c372832c6b7dedf0459"
   },
   {
    "job_id": "655f4071-2346-4b8d-bcc2-49fe3712a380",
@@ -2656,6 +2671,21 @@
    "published_at": "2026-12-15T10:26:58.853+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/e1f46ed3-7938-49da-9486-5bd1ec99d6e1",
    "description_sha256": "40e995e5f79355394e3e5887931f94bc8781364b920f52892d13ca61d527cde2"
+  },
+  {
+   "job_id": "e28c6e08-79ca-442b-aae8-adb02ee56076",
+   "lineage_key": "senior-hr-generalist-japan@tokyo",
+   "title": "Senior HR Generalist, Japan",
+   "department": "Operations",
+   "team": "People",
+   "location": "Tokyo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-17T17:20:32.002+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/e28c6e08-79ca-442b-aae8-adb02ee56076",
+   "description_sha256": "c7b9df23b77cbdf7367112a8e6df99107c76c722522959b1222efe85966ccf4d"
   },
   {
    "job_id": "e358575f-01c4-40ce-aac5-68f7255fce67",

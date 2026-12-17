@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-17T11:15:00+00:00",
- "job_count": 121,
+ "fetched_at": "2026-12-17T20:46:25+00:00",
+ "job_count": 128,
  "jobs": [
   {
    "job_id": "7377994",
@@ -498,21 +498,6 @@
    "is_remote": false,
    "published_at": "2026-09-23T03:56:44-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8211706",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8211718",
-   "lineage_key": "inventory-analyst@san-francisco-ca",
-   "title": "Inventory Analyst",
-   "department": "Supply Chain",
-   "team": "",
-   "location": "San Francisco, CA",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-27T16:56:28-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8211718",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1656,6 +1641,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "8448331",
+   "lineage_key": "intern-gtm-business-systems-automation@san-francisco-ca",
+   "title": "Intern, GTM Business Systems & Automation",
+   "department": "Corporate Engineering",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-17T13:12:31-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8448331",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "8448489",
    "lineage_key": "intern-software-engineer-enterprise-ai@san-francisco-ca",
    "title": "Intern, Software Engineer - Enterprise AI",
@@ -1746,6 +1746,36 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "8458485",
+   "lineage_key": "intern-geometric-software-engineer@san-francisco-ca",
+   "title": "Intern, Geometric Software Engineer",
+   "department": "Image Processing",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-17T13:23:07-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458485",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8458605",
+   "lineage_key": "intern-employee-experience@san-francisco-ca",
+   "title": "Intern, Employee Experience",
+   "department": "Workplace",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-17T12:29:55-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458605",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "8458657",
    "lineage_key": "intern-machine-learning-ai@san-francisco-ca",
    "title": "Intern, Machine Learning & AI",
@@ -1773,6 +1803,21 @@
    "is_remote": false,
    "published_at": "2026-12-10T15:15:50-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458747",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8458821",
+   "lineage_key": "intern-edge-ai@san-francisco-ca",
+   "title": "Intern, Edge AI",
+   "department": "RF, Comms & Electrical Engineering",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-17T15:09:03-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458821",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1806,6 +1851,51 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "8460762",
+   "lineage_key": "intern-human-resources-tech-enablement@san-francisco-ca",
+   "title": "Intern, Human Resources & Tech Enablement",
+   "department": "People Business Partners",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-17T12:52:54-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460762",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8460869",
+   "lineage_key": "intern-talent-management-career-growth@san-francisco-ca",
+   "title": "Intern, Talent Management & Career Growth",
+   "department": "People Business Partners",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-17T12:52:50-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460869",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8460944",
+   "lineage_key": "intern-total-rewards@san-francisco-ca",
+   "title": "Intern, Total Rewards",
+   "department": "Total Rewards",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-17T13:13:26-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460944",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "8470546",
    "lineage_key": "pcb-design-engineer@canada-remote",
    "title": "PCB Design Engineer",
@@ -1818,6 +1908,21 @@
    "is_remote": true,
    "published_at": "2026-12-09T15:10:10-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8470546",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8496900",
+   "lineage_key": "intern-radiometry-software-engineering-calibration-validation@san-francisco-ca",
+   "title": "Intern, Radiometry Software Engineering - Calibration & Validation",
+   "department": "Image Processing",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-17T13:02:04-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8496900",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

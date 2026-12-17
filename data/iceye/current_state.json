@@ -2,7 +2,7 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-16T15:37:42+00:00",
+ "fetched_at": "2026-12-17T11:15:00+00:00",
  "job_count": 195,
  "jobs": [
   {
@@ -820,6 +820,21 @@
    "published_at": "2026-12-16T14:51:39.235+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/436ce3d4-64dd-49da-8f7c-594ae1bd292f",
    "description_sha256": "90998bdfc017a71272613f1418e3f424d8e7417dd8199c53dfe0f66f84e9b100"
+  },
+  {
+   "job_id": "43f00b0d-8545-4cb4-a238-40540f961058",
+   "lineage_key": "esg-specialist@espoo",
+   "title": "ESG Specialist",
+   "department": "Legal",
+   "team": "Sustainability & ESG",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-17T08:30:55.204+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/43f00b0d-8545-4cb4-a238-40540f961058",
+   "description_sha256": "1d7e916380e6a31b821419f4ce83cbc758dc726e3d3cc0b86f3c7c7c5a8d9b33"
   },
   {
    "job_id": "4470b416-a308-41a3-a967-293389b62beb",
@@ -2433,21 +2448,6 @@
    "published_at": "2026-10-14T08:03:41.247+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/ce2358dd-63dd-401e-9bbf-61a4b94ad170",
    "description_sha256": "324be3496764a4037a94aa89bf5a2af462ed0e35be2f6b76c13cd61dcce26417"
-  },
-  {
-   "job_id": "cf5aef51-a500-4e06-895e-c2bc9be02bbf",
-   "lineage_key": "ait-engineer-mechanical@athens",
-   "title": "AIT Engineer - Mechanical",
-   "department": "Global Manufacturing Organization",
-   "team": "GR AIT Engineering",
-   "location": "Athens",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "OnSite",
-   "is_remote": false,
-   "published_at": "2026-08-20T07:02:36.812+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/cf5aef51-a500-4e06-895e-c2bc9be02bbf",
-   "description_sha256": "739528c4001ae80e52aee32441a11007b0ec3c74ffa4b740bc908d75635deec1"
   },
   {
    "job_id": "cf6ba0e9-a750-4ee7-9b0a-8cb519cb7c39",

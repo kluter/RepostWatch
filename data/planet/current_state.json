@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-17T20:46:25+00:00",
- "job_count": 128,
+ "fetched_at": "2026-12-18T01:48:52+00:00",
+ "job_count": 130,
  "jobs": [
   {
    "job_id": "7377994",
@@ -1686,6 +1686,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "8458174",
+   "lineage_key": "intern-electrical-engineer@san-francisco-ca",
+   "title": "Intern, Electrical Engineer",
+   "department": "RF, Comms & Electrical Engineering",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-17T19:00:45-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458174",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "8458225",
    "lineage_key": "intern-space-operations-collection-planning@san-francisco-ca",
    "title": "Intern, Space Operations - Collection Planning",
@@ -1923,6 +1938,21 @@
    "is_remote": false,
    "published_at": "2026-12-17T13:02:04-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8496900",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8498543",
+   "lineage_key": "usg-program-manager@arlington-va",
+   "title": "USG Program Manager",
+   "department": "Program Management (ProServ)",
+   "team": "",
+   "location": "Arlington, VA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-17T19:17:23-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8498543",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

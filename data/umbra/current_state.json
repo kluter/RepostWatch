@@ -2,8 +2,8 @@
  "company": "umbra",
  "source": "workable",
  "board": "umbra-1",
- "fetched_at": "2026-12-17T20:46:25+00:00",
- "job_count": 22,
+ "fetched_at": "2026-12-18T01:48:52+00:00",
+ "job_count": 24,
  "jobs": [
   {
    "job_id": "076F11402A",
@@ -90,6 +90,23 @@
    "published_at": "2026-11-17T00:00:00+00:00",
    "url": "https://apply.workable.com/j/24324A1196",
    "description_sha256": "43169545e104c3f396142b0219dc0931b3de19bfcf02fdac11dc28c873f4fea9"
+  },
+  {
+   "job_id": "262E83B331",
+   "lineage_key": "engineering-internship-opportunities-2027@arlington-united-states",
+   "title": "Engineering Internship Opportunities (2027)",
+   "department": "Engineering",
+   "team": "",
+   "location": "Arlington, United States",
+   "secondary_locations": [
+    "Santa Barbara, United States"
+   ],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "url": "https://apply.workable.com/j/262E83B331",
+   "description_sha256": "e0db2dac17533780968eb359d0dc8290b04984cd6b60a8c9897a5bbf86783921"
   },
   {
    "job_id": "27EBA846B1",
@@ -300,6 +317,21 @@
    "published_at": "2026-11-20T00:00:00+00:00",
    "url": "https://apply.workable.com/j/B9DBA6BAA6",
    "description_sha256": "63dff46337817386d8c7adf08a541508cddba19cea959f34515f8146a8bb91ba"
+  },
+  {
+   "job_id": "C183A1099D",
+   "lineage_key": "spacecraft-hardware-manager@santa-barbara-united-states",
+   "title": "Spacecraft Hardware Manager",
+   "department": "Growth & Programs",
+   "team": "",
+   "location": "Santa Barbara, United States",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "url": "https://apply.workable.com/j/C183A1099D",
+   "description_sha256": "4ae890f67291057e1c9a110f19fc38e42741f78a3d092f6082c0ff48b6922ccc"
   },
   {
    "job_id": "C5AC9FC05B",

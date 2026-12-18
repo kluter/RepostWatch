@@ -2,8 +2,8 @@
  "company": "isar",
  "source": "greenhouse",
  "board": "isaraerospace",
- "fetched_at": "2026-12-17T16:52:17+00:00",
- "job_count": 156,
+ "fetched_at": "2026-12-18T01:48:52+00:00",
+ "job_count": 157,
  "jobs": [
   {
    "job_id": "4206414101",
@@ -2313,6 +2313,21 @@
    "is_remote": false,
    "published_at": "2026-12-17T05:11:25-05:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5082612101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5082748101",
+   "lineage_key": "electrical-engineer-ground-systems@parsdorf-bavaria-germany",
+   "title": "Electrical Engineer, Ground Systems",
+   "department": "Ground Systems",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-17T16:21:19-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5082748101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

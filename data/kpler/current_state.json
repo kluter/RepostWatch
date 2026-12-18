@@ -2,7 +2,7 @@
  "company": "kpler",
  "source": "lever",
  "board": "kpler",
- "fetched_at": "2026-12-18T16:28:21+00:00",
+ "fetched_at": "2026-12-18T20:48:01+00:00",
  "job_count": 90,
  "jobs": [
   {
@@ -1090,11 +1090,11 @@
   },
   {
    "job_id": "c51380da-4888-4609-8fc1-c16cc8b7d25a",
-   "lineage_key": "data-analyst-vessel-particulars@london",
+   "lineage_key": "data-analyst-vessel-particulars@greece",
    "title": "Data Analyst (Vessel Particulars)",
    "department": "Product",
    "team": "Product Data Platform",
-   "location": "London",
+   "location": "Greece",
    "secondary_locations": [
     "Singapore"
    ],

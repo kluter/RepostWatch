@@ -2,7 +2,7 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-18T16:28:21+00:00",
+ "fetched_at": "2026-12-18T20:48:01+00:00",
  "job_count": 192,
  "jobs": [
   {
@@ -800,7 +800,7 @@
    "location": "Tokyo",
    "secondary_locations": [],
    "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
+   "workplace_type": "OnSite",
    "is_remote": false,
    "published_at": "2026-12-09T16:26:23.183+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/431baaab-347b-485b-a52a-67d18dcbc2be",
@@ -1154,6 +1154,21 @@
    "published_at": "2026-10-05T10:38:53.035+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/5e2a3b45-7342-4f01-ba0b-330abe99f89e",
    "description_sha256": "8c5c751f74cb4be631bc3af018feb51d1ea73c3166e978752a61853d23200e99"
+  },
+  {
+   "job_id": "607e3d1d-fbca-4435-b3a3-caef31c578e3",
+   "lineage_key": "satellite-production-manager@munich",
+   "title": "Satellite Production Manager",
+   "department": "Global Manufacturing Organization",
+   "team": "Production Germany",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-18T16:37:07.656+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/607e3d1d-fbca-4435-b3a3-caef31c578e3",
+   "description_sha256": "504c3c7bba8bff79a3d81b74a0ac43ae3d170fbfdc6c48b6fd7d192e87b728e0"
   },
   {
    "job_id": "60a82dbd-bc69-4de4-a133-c58ee0256716",
@@ -2467,21 +2482,6 @@
    "description_sha256": "0a6b5a546c690ff7be2484808269a92933c8bfd4a46939bafe55da20bf28d70e"
   },
   {
-   "job_id": "d451ec00-7d48-42c7-9f6c-f4374c49fd3e",
-   "lineage_key": "senior-production-engineer-telescope@munich",
-   "title": "Senior Production Engineer - Telescope",
-   "department": "Global Manufacturing Organization",
-   "team": "Production Germany",
-   "location": "Munich",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "OnSite",
-   "is_remote": false,
-   "published_at": "2026-12-18T15:14:25.022+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/d451ec00-7d48-42c7-9f6c-f4374c49fd3e",
-   "description_sha256": "32911707389f2ddbac87dcfa351bda9f307cf8c77f31acb93611b4bd99f9af56"
-  },
-  {
    "job_id": "d70b37ae-2d50-429d-97d5-6e791659da90",
    "lineage_key": "vp-operations@munich",
    "title": "VP Operations",
@@ -2648,9 +2648,9 @@
    "location": "Tokyo",
    "secondary_locations": [],
    "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
+   "workplace_type": "OnSite",
    "is_remote": false,
-   "published_at": "2026-12-17T17:20:32.002+00:00",
+   "published_at": "2026-12-18T17:59:21.561+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/e28c6e08-79ca-442b-aae8-adb02ee56076",
    "description_sha256": "c7b9df23b77cbdf7367112a8e6df99107c76c722522959b1222efe85966ccf4d"
   },

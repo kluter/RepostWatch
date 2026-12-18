@@ -2,24 +2,9 @@
  "company": "capella",
  "source": "greenhouse",
  "board": "capellaspace",
- "fetched_at": "2026-12-16T15:37:42+00:00",
- "job_count": 15,
+ "fetched_at": "2026-12-18T20:48:01+00:00",
+ "job_count": 14,
  "jobs": [
-  {
-   "job_id": "6267593004",
-   "lineage_key": "senior-harness-engineer@louisville-colorado-united-states",
-   "title": "Senior Harness Engineer",
-   "department": "Capella",
-   "team": "",
-   "location": "Louisville, Colorado, United States",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-20T13:09:08-05:00",
-   "url": "https://www.capellaspace.com/careers?gh_jid=6267593004",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
   {
    "job_id": "6267595004",
    "lineage_key": "senior-manager-electrical-engineering@louisville-colorado-united-states",

@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-18T16:28:21+00:00",
- "job_count": 133,
+ "fetched_at": "2026-12-18T20:48:01+00:00",
+ "job_count": 126,
  "jobs": [
   {
    "job_id": "7377994",
@@ -201,21 +201,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8052729",
-   "lineage_key": "customer-success-manager@apac-remote",
-   "title": "Customer Success Manager",
-   "department": "Techtouch Success",
-   "team": "",
-   "location": "APAC, Remote",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-07-22T13:37:37-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8052729",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8069677",
    "lineage_key": "senior-analyst-international-trade-compliance@san-francisco-ca",
    "title": "Senior Analyst, International Trade Compliance",
@@ -291,36 +276,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8154780",
-   "lineage_key": "senior-software-engineer-storage-infrastructure@united-states-remote",
-   "title": "Senior Software Engineer, Storage Infrastructure",
-   "department": "Infrastructure and Operations",
-   "team": "",
-   "location": "United States, Remote",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-09-03T17:45:53-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8154780",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8160294",
-   "lineage_key": "senior-software-engineer-storage-infrastructure@canada-remote",
-   "title": "Senior Software Engineer, Storage Infrastructure",
-   "department": "Infrastructure and Operations",
-   "team": "",
-   "location": "Canada, Remote",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-09-03T17:45:56-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8160294",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8161967",
    "lineage_key": "solutions-architect-i-professional-services@berlin-germany",
    "title": "Solutions Architect I, Professional Services",
@@ -336,21 +291,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8163185",
-   "lineage_key": "vice-president-defense-and-intelligence-engineering@san-francisco-ca",
-   "title": "Vice President Defense and Intelligence Engineering",
-   "department": "Global Monitoring Solutions (SWE)",
-   "team": "",
-   "location": "San Francisco, CA",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-08-28T20:43:05-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8163185",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8164904",
    "lineage_key": "working-student-professional-services@berlin-germany",
    "title": "Working Student, Professional Services",
@@ -363,36 +303,6 @@
    "is_remote": false,
    "published_at": "2026-09-08T05:02:47-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8164904",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8165021",
-   "lineage_key": "vice-president-defense-and-intelligence-engineering@arlington-va",
-   "title": "Vice President Defense and Intelligence Engineering",
-   "department": "Global Monitoring Solutions (SWE)",
-   "team": "",
-   "location": "Arlington, VA",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-08-28T20:43:07-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8165021",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8167760",
-   "lineage_key": "vice-president-defense-and-intelligence-engineering@denver-co",
-   "title": "Vice President Defense and Intelligence Engineering",
-   "department": "Global Monitoring Solutions (SWE)",
-   "team": "",
-   "location": "Denver, CO",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-08-31T14:38:57-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8167760",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -498,21 +408,6 @@
    "is_remote": false,
    "published_at": "2026-09-23T03:56:44-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8211706",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8220995",
-   "lineage_key": "space-systems-engineer-space-operations@san-francisco-ca",
-   "title": "Space Systems Engineer, Space Operations",
-   "department": "Space Operations",
-   "team": "",
-   "location": "San Francisco, CA",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-29T18:24:21-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8220995",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -624,7 +519,7 @@
    "job_id": "8231548",
    "lineage_key": "senior-data-engineer-gms-data-team@arlington-va",
    "title": "Senior Data Engineer, GMS Data Team",
-   "department": "Global Monitoring Solutions (SWE)",
+   "department": "Global Monitoring Solutions",
    "team": "",
    "location": "Arlington, VA",
    "secondary_locations": [],
@@ -639,7 +534,7 @@
    "job_id": "8231897",
    "lineage_key": "senior-forward-deployment-engineer-strategic-customer-engagements-u-s@washington-d-c",
    "title": "Senior Forward Deployment Engineer, Strategic Customer Engagements U.S.",
-   "department": "Global Monitoring Solutions (SWE)",
+   "department": "Global Monitoring Solutions",
    "team": "",
    "location": "Washington, D.C.",
    "secondary_locations": [],
@@ -1416,21 +1311,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8414742",
-   "lineage_key": "software-engineer-missions-software@united-states-remote",
-   "title": "Software Engineer, Missions Software",
-   "department": "Missions Software",
-   "team": "",
-   "location": "United States, Remote",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-12-03T17:46:11-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8414742",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8418016",
    "lineage_key": "director-defense-intelligence-apj@singapore-australia",
    "title": "Director - Defense & Intelligence (APJ)",
@@ -1521,21 +1401,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8429373",
-   "lineage_key": "software-engineer-missions-software@canada-remote",
-   "title": "Software Engineer, Missions Software",
-   "department": "Missions Software",
-   "team": "",
-   "location": "Canada, Remote",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-12-03T17:46:14-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8429373",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8431599",
    "lineage_key": "global-head-of-customer-services-vp@arlington-va",
    "title": "Global Head of Customer Services (VP)",
@@ -1552,8 +1417,8 @@
   },
   {
    "job_id": "8431751",
-   "lineage_key": "software-engineer@united-states-remote",
-   "title": "Software Engineer",
+   "lineage_key": "infrastructure-solutions-engineer@united-states-remote",
+   "title": "Infrastructure Solutions Engineer",
    "department": "Infrastructure and Operations",
    "team": "",
    "location": "United States, Remote",
@@ -1597,8 +1462,8 @@
   },
   {
    "job_id": "8438943",
-   "lineage_key": "software-engineer@canada-remote",
-   "title": "Software Engineer",
+   "lineage_key": "infrastructure-solutions-engineer@canada-remote",
+   "title": "Infrastructure Solutions Engineer",
    "department": "Infrastructure and Operations",
    "team": "",
    "location": "Canada, Remote",
@@ -1668,6 +1533,21 @@
    "is_remote": false,
    "published_at": "2026-12-17T19:00:45-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458174",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8458221",
+   "lineage_key": "intern-rf-engineer@san-francisco-ca",
+   "title": "Intern, RF Engineer",
+   "department": "RF, Comms & Electrical Engineering",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-18T14:24:10-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458221",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1788,6 +1668,21 @@
    "is_remote": false,
    "published_at": "2026-12-10T15:15:50-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458747",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8458771",
+   "lineage_key": "intern-engineering-program-management@san-francisco-ca",
+   "title": "Intern, Engineering Program Management",
+   "department": "Spacecraft Systems Engineering",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-08T17:53:20-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458771",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

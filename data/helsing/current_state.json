@@ -2,8 +2,8 @@
  "company": "helsing",
  "source": "greenhouse",
  "board": "helsing",
- "fetched_at": "2026-12-18T10:47:09+00:00",
- "job_count": 154,
+ "fetched_at": "2026-12-18T16:28:21+00:00",
+ "job_count": 155,
  "jobs": [
   {
    "job_id": "4125061101",
@@ -1293,6 +1293,21 @@
    "is_remote": false,
    "published_at": "2026-10-07T08:17:26-04:00",
    "url": "https://helsing.ai/jobs/4998692101?gh_jid=4998692101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "4999561101",
+   "lineage_key": "manufacturing-engineer@london",
+   "title": "Manufacturing Engineer",
+   "department": "Core Operations",
+   "team": "",
+   "location": "London",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-18T08:01:39-05:00",
+   "url": "https://helsing.ai/jobs/4999561101?gh_jid=4999561101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

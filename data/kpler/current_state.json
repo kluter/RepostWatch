@@ -2,8 +2,8 @@
  "company": "kpler",
  "source": "lever",
  "board": "kpler",
- "fetched_at": "2026-12-18T10:47:09+00:00",
- "job_count": 94,
+ "fetched_at": "2026-12-18T16:28:21+00:00",
+ "job_count": 90,
  "jobs": [
   {
    "job_id": "01b41ab1-7860-43b2-a0be-bc2c974b1686",
@@ -281,21 +281,6 @@
    "description_sha256": "08a036705c6c9e557211e31b722128e8ed83471669ea74ddb5b30e4b0aee4ec7"
   },
   {
-   "job_id": "3aba2e72-9f7a-4ff7-bc57-902da0779c6c",
-   "lineage_key": "senior-account-manager-maritime-sea@singapore",
-   "title": "Senior Account Manager, Maritime (SEA)",
-   "department": "Commercial",
-   "team": "Sales - Mid Market APAC",
-   "location": "Singapore",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-10-08T17:22:08.411000+00:00",
-   "url": "https://jobs.lever.co/kpler/3aba2e72-9f7a-4ff7-bc57-902da0779c6c",
-   "description_sha256": "4bcc8b46850a6d58b59d147eff933b9a08fda046cc662f113db09a4c79596e70"
-  },
-  {
    "job_id": "3f36a7b7-5254-44ee-95ae-ae1f53640630",
    "lineage_key": "talent-acquisition-partner-commercial@london",
    "title": "Talent Acquisition Partner, Commercial",
@@ -493,21 +478,6 @@
    "published_at": "2026-11-05T18:08:32.616000+00:00",
    "url": "https://jobs.lever.co/kpler/54736ae3-0807-43d1-b173-608820b32551",
    "description_sha256": "fb08cce57e0ce670c330434ea577f1eafad15a086fa4ec2122e44ae54a3de59d"
-  },
-  {
-   "job_id": "561f6f49-df5f-4171-a31f-803a9ee974ed",
-   "lineage_key": "commercial-manager-maritime-japan@tokyo",
-   "title": "Commercial Manager - Maritime, Japan",
-   "department": "Commercial",
-   "team": "Sales - Mid Market APAC",
-   "location": "Tokyo",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-10-20T10:40:05.097000+00:00",
-   "url": "https://jobs.lever.co/kpler/561f6f49-df5f-4171-a31f-803a9ee974ed",
-   "description_sha256": "5fee7a0284dbd7146f0dd2154471cd87f7c15a088c9c400aa20729e217196032"
   },
   {
    "job_id": "5a0bc87b-fe06-4a53-9e7d-99aa0fb0b857",
@@ -964,23 +934,6 @@
    "description_sha256": "f73b725855bb217e6606c74b35b35839716c70e24ae65d110caf3aa47bd81749"
   },
   {
-   "job_id": "ad06b78b-ce98-42b9-8fc6-887aa07bae5d",
-   "lineage_key": "senior-data-analyst-companies-ownership@london",
-   "title": "Senior Data Analyst (Companies/Ownership)",
-   "department": "Product",
-   "team": "Product Data Platform",
-   "location": "London",
-   "secondary_locations": [
-    "Singapore"
-   ],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-10-16T16:45:48.268000+00:00",
-   "url": "https://jobs.lever.co/kpler/ad06b78b-ce98-42b9-8fc6-887aa07bae5d",
-   "description_sha256": "dbf6c3aac2e0b67214eec3c426099ac84fda2c25dd8bd287f3b94b65baf10d1e"
-  },
-  {
    "job_id": "ae734d38-df1b-4082-8190-ec0fac56170f",
    "lineage_key": "commercial-sales-manager@sydney",
    "title": "Commercial Sales Manager",
@@ -1409,21 +1362,6 @@
    "published_at": "2026-10-09T14:44:28.116000+00:00",
    "url": "https://jobs.lever.co/kpler/f36c44e8-c742-43c8-8e68-3dd27d934e07",
    "description_sha256": "60bdc1eba02d68b97471c493fcc0f49760947a60c729a7fd619cdb073ce99c72"
-  },
-  {
-   "job_id": "f4782013-5b8e-4848-9e0d-39cb72ce3d9c",
-   "lineage_key": "director-of-design-maternity-cover-9-months-ftc@london",
-   "title": "Director of Design - Maternity Cover (9 months FTC)",
-   "department": "Product",
-   "team": "Product Application Platform",
-   "location": "London",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-11-18T13:32:24.427000+00:00",
-   "url": "https://jobs.lever.co/kpler/f4782013-5b8e-4848-9e0d-39cb72ce3d9c",
-   "description_sha256": "fb08cce57e0ce670c330434ea577f1eafad15a086fa4ec2122e44ae54a3de59d"
   },
   {
    "job_id": "f96acb17-fbd1-4ed5-a4db-d7ac53466d66",

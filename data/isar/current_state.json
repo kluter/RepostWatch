@@ -2,8 +2,8 @@
  "company": "isar",
  "source": "greenhouse",
  "board": "isaraerospace",
- "fetched_at": "2026-12-18T01:48:52+00:00",
- "job_count": 157,
+ "fetched_at": "2026-12-18T16:28:21+00:00",
+ "job_count": 156,
  "jobs": [
   {
    "job_id": "4206414101",
@@ -78,21 +78,6 @@
    "is_remote": false,
    "published_at": "2025-07-11T04:47:26-04:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4636046101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4642289101",
-   "lineage_key": "senior-design-engineer-m-f-d@parsdorf-bavaria-germany",
-   "title": "(Senior) Design Engineer (m/f/d)",
-   "department": "Launch Vehicle Structures",
-   "team": "",
-   "location": "Parsdorf, Bavaria, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2025-07-27T16:20:55-04:00",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4642289101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -948,21 +933,6 @@
    "is_remote": false,
    "published_at": "2026-09-15T12:20:45-04:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4977045101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4978727101",
-   "lineage_key": "senior-structures-design-engineer-launch-vehicle-structures-m-f-d@parsdorf-bavaria-germany",
-   "title": "Senior Structures Design Engineer, Launch Vehicle Structures (m/f/d)",
-   "department": "Launch Vehicle Structures",
-   "team": "",
-   "location": "Parsdorf, Bavaria, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-16T10:54:56-04:00",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4978727101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1836,6 +1806,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "5035043101",
+   "lineage_key": "ait-engineer@parsdorf-bavaria-germany",
+   "title": "AIT Engineer",
+   "department": "Spectrum AIT",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-02T01:52:34-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5035043101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "5036028101",
    "lineage_key": "production-system-leader-m-f-d@parsdorf-bavaria-germany",
    "title": "Production System Leader(m/f/d)",
@@ -2152,9 +2137,9 @@
   },
   {
    "job_id": "5075436101",
-   "lineage_key": "propulsion-development-engineer-mid-level-f-m-d@parsdorf-bavaria-germany",
-   "title": "Propulsion Development Engineer mid-level (f/m/d)",
-   "department": "Template",
+   "lineage_key": "propulsion-development-engineer-propulsion-f-m-d@parsdorf-bavaria-germany",
+   "title": "Propulsion Development Engineer, Propulsion (f/m/d)",
+   "department": "Propulsion",
    "team": "",
    "location": "Parsdorf, Bavaria, Germany",
    "secondary_locations": [],
@@ -2304,7 +2289,7 @@
    "job_id": "5082612101",
    "lineage_key": "senior-fluid-system-engineer-f-m-d@parsdorf-bavaria-germany",
    "title": "Senior Fluid System Engineer (f/m/d)",
-   "department": "Template",
+   "department": "Propulsion",
    "team": "",
    "location": "Parsdorf, Bavaria, Germany",
    "secondary_locations": [],

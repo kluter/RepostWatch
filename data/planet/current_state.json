@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-18T10:47:09+00:00",
- "job_count": 132,
+ "fetched_at": "2026-12-18T16:28:21+00:00",
+ "job_count": 133,
  "jobs": [
   {
    "job_id": "7377994",
@@ -768,21 +768,6 @@
    "is_remote": false,
    "published_at": "2026-10-19T15:14:52-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8258316",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8258424",
-   "lineage_key": "eu-regulatory-licensing-spectrum-manager@haarlem-netherlands",
-   "title": "EU Regulatory Licensing & Spectrum Manager",
-   "department": "Regulatory & Compliance",
-   "team": "",
-   "location": "Haarlem, Netherlands",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-19T15:14:50-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8258424",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1983,6 +1968,36 @@
    "is_remote": true,
    "published_at": "2026-12-18T04:55:47-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8499195",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8499878",
+   "lineage_key": "spacecraft-qualification-engineer@san-francisco-ca",
+   "title": "Spacecraft Qualification Engineer",
+   "department": "Mechanical, Thermal & Qual",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-18T11:00:35-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8499878",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8500799",
+   "lineage_key": "eu-regulatory-licensing-spectrum-manager@haarlem-netherlands",
+   "title": "EU Regulatory Licensing & Spectrum Manager",
+   "department": "Regulatory & Compliance",
+   "team": "",
+   "location": "Haarlem, Netherlands",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-18T09:56:20-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8500799",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

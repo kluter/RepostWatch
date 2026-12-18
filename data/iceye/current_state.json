@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-18T10:47:09+00:00",
- "job_count": 191,
+ "fetched_at": "2026-12-18T16:28:21+00:00",
+ "job_count": 192,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -34,6 +34,21 @@
    "published_at": "2026-11-04T12:31:39.832+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/055f1bb1-950b-4560-ba08-40299accb330",
    "description_sha256": "db37a2c0ff1cbc0f7a8072711bef7c8195fda9eb0167d1af587c5d18349599ee"
+  },
+  {
+   "job_id": "07b75bb6-95a9-4931-8738-21ceecec6c5f",
+   "lineage_key": "assembly-production-manager-epps-telescope@munich",
+   "title": "Assembly Production Manager - EPPS & Telescope",
+   "department": "Global Manufacturing Organization",
+   "team": "Production Germany",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-18T15:03:05.936+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/07b75bb6-95a9-4931-8738-21ceecec6c5f",
+   "description_sha256": "decd63fa89aac3ba01b0db9ac06ffd438329467fc7948420de57e70811ae4dce"
   },
   {
    "job_id": "09d02ba3-5ba6-4a11-bb30-74e42c22c485",
@@ -81,21 +96,6 @@
    "published_at": "2026-11-23T14:17:53.826+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/0b21baf2-aca9-49d5-8a8e-d49803845f14",
    "description_sha256": "f1c9e3e9b68ca22184d007c99f3b0507ce4eba700be90da24ae6d26c5d80e1cb"
-  },
-  {
-   "job_id": "0b59b282-5c17-439e-b5af-86e118d98cd1",
-   "lineage_key": "subsystem-assembly-technician-harness@athens",
-   "title": "Subsystem Assembly Technician - Harness",
-   "department": "Global Manufacturing Organization",
-   "team": "Production Greece",
-   "location": "Athens",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "OnSite",
-   "is_remote": false,
-   "published_at": "2026-11-10T15:43:31.657+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/0b59b282-5c17-439e-b5af-86e118d98cd1",
-   "description_sha256": "2226fd2210a9d2f9bc9159122ac6d57575d5b5393d878d9d34cebeb997ddc0c6"
   },
   {
    "job_id": "0bcc9e17-7eec-4648-bb5a-298f3f84794d",
@@ -762,6 +762,21 @@
    "description_sha256": "c517a06b69dc8b9b709297d24349263961ad7925787d43153f68feb538aa01ee"
   },
   {
+   "job_id": "42662511-06c0-4022-92aa-8a24b3e167e8",
+   "lineage_key": "technical-project-manager-security@espoo",
+   "title": "Technical Project Manager, Security",
+   "department": "Security",
+   "team": "Security",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-18T14:28:03.342+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/42662511-06c0-4022-92aa-8a24b3e167e8",
+   "description_sha256": "26366c99c368b8c5d7380fbcf1a38671d256bd3f0e5d3a470976e345bb0d9ed8"
+  },
+  {
    "job_id": "42d95b7e-c150-4ebd-8814-5993dbafb921",
    "lineage_key": "satellite-rf-senior-technician@valencia",
    "title": "Satellite RF Senior Technician",
@@ -929,21 +944,6 @@
    "description_sha256": "41f75b3787cba4b70c9429e3e74bcfc0dbce16d52c6ecf983ceb0d0f5d33e578"
   },
   {
-   "job_id": "482053f5-a2b0-4be8-b513-ec9524346fd6",
-   "lineage_key": "it-onsite-support-specialist@berlin",
-   "title": "IT Onsite Support Specialist",
-   "department": "Operations",
-   "team": "IT",
-   "location": "Berlin",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-07-13T07:16:41.993+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/482053f5-a2b0-4be8-b513-ec9524346fd6",
-   "description_sha256": "dfe2e977ab815e092629f655fa509c410121e3b5e46d1f08b055a8f03c6f5816"
-  },
-  {
    "job_id": "49c3a146-6898-4a20-ae58-5c6bf3cab38b",
    "lineage_key": "sar-image-annotation-consultant@remote",
    "title": "SAR Image Annotation Consultant",
@@ -1109,6 +1109,21 @@
    "published_at": "2026-11-10T11:15:54.202+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/5befc085-a80e-4586-bf99-9a49450163ba",
    "description_sha256": "0c61928f3885216c6a72054c9ece649a1599d29ca893b25d99b32a0adcf126f6"
+  },
+  {
+   "job_id": "5c5228ed-d6b9-47b8-90c7-4d6473a30ce1",
+   "lineage_key": "subsystem-assembly-technician-harness@athens",
+   "title": "Subsystem Assembly Technician _ Harness",
+   "department": "Global Manufacturing Organization",
+   "team": "Production Greece",
+   "location": "Athens",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-18T14:26:05.323+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/5c5228ed-d6b9-47b8-90c7-4d6473a30ce1",
+   "description_sha256": "3e6d2d3f235b4673141f48cd401d04d1f703dc801f137b2f68f9112340287658"
   },
   {
    "job_id": "5d1c9124-8b45-4b12-b3b4-8e91168afbbc",
@@ -1461,8 +1476,8 @@
   },
   {
    "job_id": "7a3f2f78-0cff-4956-9e83-21786d69a8dd",
-   "lineage_key": "patent-engineer-technical@espoo",
-   "title": "Patent Engineer (Technical)",
+   "lineage_key": "ip-specialist-patent-engineer@espoo",
+   "title": "IP Specialist / Patent Engineer",
    "department": "Legal",
    "team": "Legal Services",
    "location": "Espoo",
@@ -1472,7 +1487,7 @@
    "is_remote": false,
    "published_at": "2026-12-04T16:05:28.513+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/7a3f2f78-0cff-4956-9e83-21786d69a8dd",
-   "description_sha256": "1aeb1f00a2de0821ad528b61c1aeaecb88b7dc22f2426ae10d8a28ed9a0f72cf"
+   "description_sha256": "86f8cf786ad1962cd9fbb0efafce7d0bb555578fd87a12499419798fb86cc5f3"
   },
   {
    "job_id": "7aa39b54-aa85-477f-962d-ce5925e554b4",
@@ -2452,6 +2467,21 @@
    "description_sha256": "0a6b5a546c690ff7be2484808269a92933c8bfd4a46939bafe55da20bf28d70e"
   },
   {
+   "job_id": "d451ec00-7d48-42c7-9f6c-f4374c49fd3e",
+   "lineage_key": "senior-production-engineer-telescope@munich",
+   "title": "Senior Production Engineer - Telescope",
+   "department": "Global Manufacturing Organization",
+   "team": "Production Germany",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-18T15:14:25.022+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/d451ec00-7d48-42c7-9f6c-f4374c49fd3e",
+   "description_sha256": "32911707389f2ddbac87dcfa351bda9f307cf8c77f31acb93611b4bd99f9af56"
+  },
+  {
    "job_id": "d70b37ae-2d50-429d-97d5-6e791659da90",
    "lineage_key": "vp-operations@munich",
    "title": "VP Operations",
@@ -2881,21 +2911,6 @@
    "published_at": "2026-11-13T12:37:39.046+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/fb48d8a8-a747-4df7-9f43-91cec3bdd87e",
    "description_sha256": "e36cf24a223bb54611a6b6c5c83a409220db4702bfb73d351f9b30bfa486b12c"
-  },
-  {
-   "job_id": "fe0001f5-f3c9-4df7-b968-23451c9b4b1d",
-   "lineage_key": "head-of-marketing-communications@new-delhi",
-   "title": "Head of Marketing & Communications",
-   "department": "Marketing & Communications",
-   "team": "Marketing & Communications",
-   "location": "New Delhi",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-28T11:49:30.334+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/fe0001f5-f3c9-4df7-b968-23451c9b4b1d",
-   "description_sha256": "69f87e0a78a6209df9245bd9cd579a9776d3e75748ba120c9c8d56a2b29d8f74"
   },
   {
    "job_id": "ffa2458c-cb86-4c8f-83e4-baf60f7b613b",

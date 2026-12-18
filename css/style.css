@@ -577,3 +577,4 @@ a.mf-co:hover { color: var(--accent); }
 .legend .key.has-help { cursor: help; }
 .legend .key.has-help:hover { color: var(--text); }
 .flow-chart .legend { justify-content: center; margin-top: 18px; }
+.flow-chart svg { user-select: none; }   /* dragging across the chart selects days, not text */

@@ -276,7 +276,8 @@ const Charts = (() => {
     // opts: {height, area, zeroBase, emptyMsg, tipTitle: Date => string for the tooltip heading,
     //        bars: {name, color, height, unit, at: t => tooltip value, points: [{t, v}]}: a strip of
     //               thin bars under the lines, one per point, centred on its t on the same time axis,
-    //        onPick: t => void (click on a day), picked: ms of the day to keep marked,
+    //        onPick: t => void (click on a day), onPickRange: (fromMs, toMs) => void (drag across
+    //        days), picked: ms of the day to keep marked,
     //        band: [ms, ms] shaded window, tipRows: t => [{color, value, name}] tooltip rows}
     // series and bars may carry help: text shown when hovering their legend key.
     // Returns {xAt: ms => px} for lining things up under the chart.
@@ -408,24 +409,49 @@ const Charts = (() => {
         // crosshair + tooltip: snap to nearest data x
         const xs = [...new Set(all.map(p => +p.t))].sort((a, b) => a - b);
         const cross = el("line", { y1: padT, y2: bars ? stripBot : padT + plotH, stroke: tok("--border-2"), "stroke-width": 1, visibility: "hidden" }, s);
-        // a picked day (opts.picked, ms) stays marked; clicking any x hands its day to opts.onPick
+        // a picked day (opts.picked, ms) stays marked. Clicking a day hands it to opts.onPick;
+        // dragging across days hands the span to opts.onPickRange(fromMs, toMs), with a live
+        // band under the pointer while dragging. Both snap to the points' days.
         const yEnd = bars ? stripBot : padT + plotH;
         if (opts.picked != null && opts.picked >= t0 && opts.picked <= t1)
             el("line", { x1: x(opts.picked), x2: x(opts.picked), y1: padT, y2: yEnd, stroke: tok("--accent"), "stroke-width": 1.5 }, s);
+        const step = xs.length > 1 ? xs[1] - xs[0] : 86400e3;   // one point's span, for whole-day bands
+        const dragBand = el("rect", { y: padT, height: yEnd - padT, fill: tok("--accent"), opacity: 0.16, visibility: "hidden" }, s);
         const hit = el("rect", { x: padL, y: padT, width: plotW, height: yEnd - padT, fill: "transparent" }, s);
-        if (opts.onPick) {
-            hit.style.cursor = "pointer";
-            hit.addEventListener("click", e => {
-                const rect = s.getBoundingClientRect();
-                const mx = (e.clientX - rect.left) * (width / rect.width);
-                hideTooltip();
-                opts.onPick(xs.reduce((a, b) => Math.abs(x(b) - mx) < Math.abs(x(a) - mx) ? b : a));
-            });
-        }
-        hit.addEventListener("pointermove", e => {
+        const nearAt = e => {
             const rect = s.getBoundingClientRect();
             const mx = (e.clientX - rect.left) * (width / rect.width);
-            const tNear = xs.reduce((a, b) => Math.abs(x(b) - mx) < Math.abs(x(a) - mx) ? b : a);
+            return xs.reduce((a, b) => Math.abs(x(b) - mx) < Math.abs(x(a) - mx) ? b : a);
+        };
+        let dragFrom = null, dragTo = null;
+        const paintDrag = () => {
+            const a = Math.min(dragFrom, dragTo), b = Math.max(dragFrom, dragTo);
+            const xa = Math.max(padL, x(a - step / 2)), xb = Math.min(width - padR, x(b + step / 2));
+            dragBand.setAttribute("x", xa); dragBand.setAttribute("width", Math.max(1, xb - xa));
+            dragBand.setAttribute("visibility", a === b ? "hidden" : "visible");
+        };
+        if (opts.onPick || opts.onPickRange) {
+            hit.style.cursor = opts.onPickRange ? "col-resize" : "pointer";
+            hit.addEventListener("pointerdown", e => {
+                if (e.button !== 0) return;
+                dragFrom = dragTo = nearAt(e);
+                hit.setPointerCapture(e.pointerId);
+            });
+            hit.addEventListener("pointerup", e => {
+                if (dragFrom == null) return;
+                dragTo = nearAt(e);
+                const a = Math.min(dragFrom, dragTo), b = Math.max(dragFrom, dragTo);
+                dragFrom = dragTo = null;
+                dragBand.setAttribute("visibility", "hidden");
+                hideTooltip();
+                if (a === b) { if (opts.onPick) opts.onPick(a); }
+                else if (opts.onPickRange) opts.onPickRange(a, b);
+            });
+            hit.addEventListener("pointercancel", () => { dragFrom = dragTo = null; dragBand.setAttribute("visibility", "hidden"); });
+        }
+        hit.addEventListener("pointermove", e => {
+            const tNear = nearAt(e);
+            if (dragFrom != null) { dragTo = tNear; paintDrag(); }
             cross.setAttribute("x1", x(tNear)); cross.setAttribute("x2", x(tNear));
             cross.setAttribute("visibility", "visible");
             // opts.tipRows(t) -> [{color, value, name}] replaces the default rows (each line's value

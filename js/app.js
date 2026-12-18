@@ -1432,10 +1432,16 @@
         const coName = cfg => cfg.name || cfg.slug;
 
         const FLOW_WINDOWS = { "24h": DAY_MS, "7d": 7 * DAY_MS };
-        let flowWin = "24h";         // "24h" | "7d" | a picked UTC day number
+        let flowWin = "24h";         // "24h" | "7d" | {from, to}: UTC day numbers picked on the chart (equal for one day)
         let flowKind = "", flowCo = "", flowQuery = "";
         let flowOpen = new Set();    // companies expanded past FLOW_GROUP_ROWS (reset per window)
-        const isDay = () => typeof flowWin === "number";
+        const isSpan = () => typeof flowWin === "object";
+        const oneDay = () => isSpan() && flowWin.from === flowWin.to;
+        const dayLabel = d => fmtLong(new Date(d * DAY_MS).toISOString());
+        // "16 Oct 2026", or "3 Nov – 9 Nov 2026" (the year only once when both share it)
+        const spanLabel = ({ from, to }) => from === to ? dayLabel(from)
+            : dayLabel(from).slice(-4) === dayLabel(to).slice(-4)
+                ? `${dayLabel(from).slice(0, -5)} – ${dayLabel(to)}` : `${dayLabel(from)} – ${dayLabel(to)}`;
 
         const flowPlot = h("div", { class: "plot flow-chart" });
         const flowCaret = h("span", { class: "flow-caret" });
@@ -1457,7 +1463,7 @@
             "aria-label": "Search changes",
             oninput: e => { flowQuery = e.target.value.trim(); refreshFlowList(); } });
         flowCtl.append(winSeg, dayPill, coSel, search,
-            h("span", { class: "flow-hint" }, "or click a day on the chart"));
+            h("span", { class: "flow-hint" }, "or click a day on the chart, or drag across it"));
 
         const flow = h("section", { class: "pcard" },
             h("div", { class: "home-cards-head" }, h("h2", {}, "Coming and going"),
@@ -1468,8 +1474,8 @@
         flow._render = () => {
             // window controls reflect the state
             for (const b of winSeg.children) b.classList.toggle("active", b.dataset.w === flowWin);
-            dayPill.hidden = !isDay();
-            if (isDay()) dayPill.replaceChildren(fmtLong(new Date(flowWin * DAY_MS).toISOString()), h("span", {}, "×"));
+            dayPill.hidden = !isSpan();
+            if (isSpan()) dayPill.replaceChildren(spanLabel(flowWin), h("span", {}, "×"));
 
             const count = (d, kind) => (dayEv.get(d) || []).filter(x => x.kind === kind).length;
             const days = [...dayEv.keys()].filter(d => (dayEv.get(d) || []).some(x => x.kind === "new" || x.kind === "gone"));
@@ -1485,7 +1491,9 @@
                 avgOut.push({ t, v: sOut / 7 });
                 repBars.push({ t, v: count(d, "repost") });
             }
-            const band = isDay() ? null : [Date.now() - FLOW_WINDOWS[flowWin], Date.now()];
+            // a rolling window or a span of days is shaded; a single picked day gets a marker line
+            const band = !isSpan() ? [Date.now() - FLOW_WINDOWS[flowWin], Date.now()]
+                : oneDay() ? null : [(flowWin.from - 0.5) * DAY_MS, (flowWin.to + 0.5) * DAY_MS];
             const drawn = !days.length || avgIn.length < 2
                 ? Charts.emptyNote(flowPlot, "Needs a week of observed changes.")
                 : Charts.timeLine(flowPlot, [
@@ -1504,15 +1512,17 @@
                     bars: { name: "reposts per day", color: C.yellow, height: 64, unit: "reposts a day", points: repBars,
                         help: "Every time HR put a role back up that day: relisted, reposted under a new id, or refreshed. Edits stay off the chart; they are in the list below." },
                     band,
-                    picked: isDay() ? flowWin * DAY_MS : null,
+                    picked: oneDay() ? flowWin.from * DAY_MS : null,
                     onPick: t => {
                         const d = Math.round(+t / DAY_MS);
-                        setWin(flowWin === d ? "24h" : d);   // the same day again goes back to the last 24 hours
+                        // the same single day again goes back to the last 24 hours
+                        setWin(oneDay() && flowWin.from === d ? "24h" : { from: d, to: d });
                     },
+                    onPickRange: (a, b) => setWin({ from: Math.round(+a / DAY_MS), to: Math.round(+b / DAY_MS) }),
                 });
             // point the panel up at what it lists: the picked day, or the middle of the shaded window
             if (drawn && drawn.xAt) {
-                const px = isDay() ? drawn.xAt(flowWin * DAY_MS) : (drawn.xAt(band[0]) + drawn.xAt(band[1])) / 2;
+                const px = oneDay() ? drawn.xAt(flowWin.from * DAY_MS) : (drawn.xAt(band[0]) + drawn.xAt(band[1])) / 2;
                 flowCaret.style.left = `${Math.round(px)}px`;
                 flowCaret.hidden = false;
             } else flowCaret.hidden = true;
@@ -1522,14 +1532,14 @@
         // counters and the list for the current window and filters (the chart stays as it is)
         function refreshFlowList() {
             const q = flowQuery.toLowerCase();
-            const inWin = isDay() ? (dayEv.get(flowWin) || [])
-                : flowAll.filter(x => x.ms >= Date.now() - FLOW_WINDOWS[flowWin]);
+            const inWin = !isSpan() ? flowAll.filter(x => x.ms >= Date.now() - FLOW_WINDOWS[flowWin])
+                : Array.from({ length: flowWin.to - flowWin.from + 1 }, (_, i) => dayEv.get(flowWin.from + i) || []).flat();
             // base = window + company + search; the counters count the base and, clicked, narrow
             // the rows to that one kind (so the other counts stay visible)
             const base = inWin.filter(x => (!flowCo || x.cfg.slug === flowCo)
                 && (!q || (x.e.title || "").toLowerCase().includes(q) || (x.e.location || "").toLowerCase().includes(q)));
             const list = flowKind ? base.filter(x => x.kind === flowKind) : base;
-            const winText = isDay() ? `on ${fmtLong(new Date(flowWin * DAY_MS).toISOString())}`
+            const winText = isSpan() ? (oneDay() ? `on ${spanLabel(flowWin)}` : `from ${spanLabel(flowWin).replace(" – ", " to ")}`)
                 : flowWin === "24h" ? "in the last 24 hours" : "in the last 7 days";
 
             const toggleKind = k => { flowKind = flowKind === k ? "" : k; refreshFlowList(); };
@@ -1547,8 +1557,10 @@
                 : x.kind === "gone" ? h("span", { class: "chip closed", title: "closed and never came back" }, "gone")
                 : x.kind === "closed" ? h("span", { class: "chip closed", title: "closed, but the role was reposted later" }, "closed")
                 : eventChip(x.e);
-            // a single day needs only the clock time; a rolling window also says which day
-            const when = x => isDay() ? fmtStamp(x.e.date).slice(11) : `${relTime(x.e.date)} ${fmtStamp(x.e.date).slice(11)}`;
+            // one day needs only the clock time; a span adds the date, a rolling window says how long ago
+            const when = x => oneDay() ? fmtStamp(x.e.date).slice(11)
+                : isSpan() ? (st => `${fmtLong(st.slice(0, 10) + "T00:00:00Z").slice(0, -5)} ${st.slice(11)}`)(fmtStamp(x.e.date))   // date and time both in the active zone
+                : `${relTime(x.e.date)} ${fmtStamp(x.e.date).slice(11)}`;
             const rowOf = x => h("li", {},
                 kindChip(x),
                 x.kind !== "gone" && x.kind !== "closed" && safeUrl(x.e.url)

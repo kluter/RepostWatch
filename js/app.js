@@ -311,7 +311,7 @@
         return fixedTable(LOG_COLS, head, body, heightPx);
     }
 
-    // ---- shared table / paging pieces (event log, republished, closed, recent movement) ----
+    // ---- shared table / paging pieces (event log, republished, closed, coming and going) ----
     const atsIdCell = id => h("td", { class: "ats-id", title: id || "" }, id || "");
 
     function rowToggle(open, showTitle, onToggle) {
@@ -1342,14 +1342,15 @@
         return c;
     }
 
-    function moveStat(n, label, color, activeType, onToggle) {
-        const active = activeType === label;
+    // a big clickable counter; `key` is what the filter stores (defaults to the label)
+    function moveStat(n, label, color, activeType, onToggle, key = label) {
+        const active = activeType === key;
         return h("div", {
             class: "move-stat clickable" + (active ? " active" : ""),
             role: "button", tabindex: "0",
             title: active ? `showing only ${label}, click to clear` : `show only ${label}`,
-            onclick: () => onToggle(label),
-            onkeydown: e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); onToggle(label); } },
+            onclick: () => onToggle(key),
+            onkeydown: e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); onToggle(key); } },
         }, h("b", { style: `color:${color}` }, String(n)), h("span", {}, label));
     }
 
@@ -1400,108 +1401,193 @@
         const tot = Object.fromEntries(SEV.map(s => [s, 0]));
         for (const r of rows) for (const s of SEV) tot[s] += r.sev[s];
 
-        // ---- recent movement (day / week window, paginated, expandable to 25) ----
-        const mvAll = [];
-        for (const d of loaded) {
-            const A = d.summary.A;   // for "times published" (per role, across ids and relabels)
-            for (const e of d.events)
-                if (CHANGE_TYPES.includes(e.type))
-                    mvAll.push({ ev: e, type: e.type, title: e.title, date: e.date, company: d.cfg.name || d.cfg.slug,
-                        slug: d.cfg.slug, url: e.url, location: e.location,
-                        times: (e.job_id ? A.repostsOfId(e.job_id) : 0) + 1 });
+        // ---- coming and going ---- one section for the whole watchlist's changes. The chart
+        // covers the entire history per day (lines: 7-day average of brand-new roles and roles
+        // gone for good; bars: reposts that day). The list underneath shows a window of it:
+        // the last 24 hours (default) or 7 days, rolling from now and newest first, or a day
+        // clicked on the chart, grouped by company.
+        //
+        // kinds: new (opened), repost (republished), edited, gone (closed and never came back),
+        // closed (closed, but the role was reposted later: a repost in progress, not a leave)
+        const FLOW_KINDS = ["new", "repost", "edited", "gone", "closed"];   // also the row order within a company
+        const FLOW_LABEL = { new: "new", repost: "reposted", edited: "edited", gone: "gone for good", closed: "closed, came back" };
+        const FLOW_COLOR = { new: C.aqua, repost: C.yellow, edited: C.violet, gone: C.red, closed: tok("--faint") };
+        const flowAll = [];          // every change, newest first
+        const dayEv = new Map();     // UTC day number -> its changes
+        for (const r of rows) for (const e of r.A.events) {
+            if (!e.date) continue;
+            const kind = e.type === "opened" ? "new" : e.type === "republished" ? "repost" : e.type === "edited" ? "edited"
+                : e.type === "closed" ? (r.A.isFinalClose(e) ? "gone" : "closed") : null;
+            if (!kind) continue;
+            const x = { e, kind, cfg: r.cfg, ms: Date.parse(e.date),
+                times: (e.job_id ? r.A.repostsOfId(e.job_id) : 0) + 1 };   // times the role has been published
+            flowAll.push(x);
+            const day = Math.floor(x.ms / DAY_MS);
+            if (!dayEv.has(day)) dayEv.set(day, []);
+            dayEv.get(day).push(x);
         }
-        mvAll.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));   // newest first
+        flowAll.sort((a, b) => b.ms - a.ms);
+        const coName = cfg => cfg.name || cfg.slug;
 
-        const MV_WINDOWS = { day: DAY_MS, week: 7 * DAY_MS };
-        const MV_ROW = 36;                     // must match .move-feed li height in the CSS
-        const mvCompanies = loaded.map(d => d.cfg.name || d.cfg.slug).sort((a, b) => a.localeCompare(b));
-        let mvWin = "day", mvPage = 0, mvSize = 10, mvCompany = "", mvQuery = "", mvType = "";
+        const FLOW_WINDOWS = { "24h": DAY_MS, "7d": 7 * DAY_MS };
+        let flowWin = "24h";         // "24h" | "7d" | a picked UTC day number
+        let flowKind = "", flowCo = "", flowQuery = "", flowPage = 0, flowSize = 10;
+        const isDay = () => typeof flowWin === "number";
 
-        const mvCaption = h("span", { class: "caption" });
-        const mvStats = h("div", { class: "move-row" });
-        const mvBody = h("div", { class: "move-feed-wrap" });
-        const mvFoot = h("div", { class: "move-foot" });
+        const flowPlot = h("div", { class: "plot" });
+        const flowCtl = h("div", { class: "flow-ctl" });
+        const flowStats = h("div", { class: "move-row" });
+        const flowBody = h("div", { class: "move-feed-wrap" });
+        const flowFoot = h("div", { class: "move-foot" });
+        const flowCaption = h("span", { class: "caption" });
 
-        // re-renders the feed in place (state stays in this closure) so paging / the
-        // window switch never rebuild the map or charts below.
-        function refreshMovement() {
-            const since = Date.now() - MV_WINDOWS[mvWin];
-            const q = mvQuery.toLowerCase();
-            // base = window + company + search; the counters show counts of base and, when clicked,
-            // filter the rows to that one type on top (so the other counts stay visible).
-            const base = mvAll.filter(e =>
-                Date.parse(e.date) >= since
-                && (!mvCompany || e.company === mvCompany)
-                && (!q || (e.title || "").toLowerCase().includes(q) || (e.location || "").toLowerCase().includes(q)));
-            const count = t => base.filter(e => e.type === t).length;
-            const list = mvType ? base.filter(e => e.type === mvType) : base;
-            const total = list.length;
+        const setWin = w => { flowWin = w; flowPage = 0; flow._render(); };
+        const winSeg = h("div", { class: "seg-toggle" }, Object.keys(FLOW_WINDOWS).map(w =>
+            h("button", { "data-w": w, onclick: () => { if (flowWin !== w) setWin(w); } },
+                w === "24h" ? "Last 24 hours" : "Last 7 days")));
+        const dayPill = h("button", { class: "flow-daypill", title: "Back to the last 24 hours", onclick: () => setWin("24h") });
+        const coSel = h("select", { class: "mv-co-sel", "aria-label": "Filter by company",
+            onchange: e => { flowCo = e.target.value; flowPage = 0; refreshFlowList(); } },
+            h("option", { value: "" }, "All companies"),
+            ...rows.map(r => r.cfg).sort((a, b) => coName(a).localeCompare(coName(b)))
+                .map(c => h("option", { value: c.slug }, coName(c))));
+        const search = h("input", { class: "log-search", type: "search", placeholder: "Search roles…",
+            "aria-label": "Search changes",
+            oninput: e => { flowQuery = e.target.value.trim(); flowPage = 0; refreshFlowList(); } });
+        flowCtl.append(winSeg, dayPill, coSel, search);
 
-            const win = mvWin === "day" ? "last 24 hours" : "last 7 days";
-            mvCaption.textContent = `opens, closes, reposts and edits ${mvCompany ? `at ${mvCompany}` : "across every company"}, ${win}`
-                + (mvQuery ? ` matching "${mvQuery}"` : "");
-            const toggleType = t => { mvType = mvType === t ? "" : t; mvPage = 0; refreshMovement(); };
-            mvStats.replaceChildren(
-                moveStat(count("opened"), "opened", sevColor("fresh"), mvType, toggleType),
-                moveStat(count("republished"), "republished", sevColor("aging"), mvType, toggleType),
-                moveStat(count("edited"), "edited", C.violet, mvType, toggleType),
-                moveStat(count("closed"), "closed", sevColor("flagged"), mvType, toggleType));
+        const flow = h("section", { class: "pcard" },
+            h("div", { class: "home-cards-head" }, h("h2", {}, "Coming and going"), flowCaption),
+            flowPlot,
+            h("p", { class: "caption flow-note" },
+                "Lines: brand-new roles and roles gone for good per day, as a 7-day average. Reposts count on neither line " +
+                "(a close that was later reposted is not gone for good) and appear as the bars, one per day; edits stay off the chart " +
+                "but are listed below. The initial import is left out, and recent \"gone for good\" values can still drop if a closed " +
+                "role gets reposted. Hover a day for its own counts, click it to list them."),
+            flowCtl, flowStats, flowBody, flowFoot);
 
-            const pg = pageOf(list, mvPage, mvSize);
-            mvPage = pg.page;
+        flow._render = () => {
+            // window controls reflect the state
+            for (const b of winSeg.children) b.classList.toggle("active", b.dataset.w === flowWin);
+            dayPill.hidden = !isDay();
+            if (isDay()) dayPill.replaceChildren(fmtLong(new Date(flowWin * DAY_MS).toISOString()), h("span", {}, "×"));
 
-            if (total) {
-                // reserve a whole page of height so the footer never jumps on a short last page
-                mvBody.style.minHeight = `${Math.min(mvSize, total) * MV_ROW}px`;
-                mvBody.replaceChildren(h("ul", { class: "move-feed" }, pg.shown.map(f => h("li", {},
-                    eventChip(f.ev),
-                    f.type !== "closed" && safeUrl(f.url)
-                        ? h("a", { class: "mf-role", href: safeUrl(f.url), target: "_blank", rel: "noopener" }, f.title)
-                        : h("span", { class: "mf-role", title: f.type === "closed" ? "this role has since closed" : "" }, f.title),
-                    h("span", { class: "mf-loc", title: f.location || "" }, f.location || ""),
-                    h("span", { class: "mf-times", title: f.times > 1 ? `published ${f.times} times` : "" },
-                        f.times > 1 ? `×${f.times}` : ""),
-                    h("a", { class: "mf-co", href: `#${f.slug}`, title: `Open ${f.company}` }, f.company),
-                    h("span", { class: "mf-when" }, relTime(f.date))))));
-            } else {
-                mvBody.style.minHeight = "";
-                mvBody.replaceChildren(h("p", { class: "caption" },
-                    mvCompany || mvQuery || mvType
-                        ? `No matching changes in the ${win}.`
-                        : `No changes in the ${win}.`));
+            const count = (d, kind) => (dayEv.get(d) || []).filter(x => x.kind === kind).length;
+            const days = [...dayEv.keys()].filter(d => (dayEv.get(d) || []).some(x => x.kind === "new" || x.kind === "gone"));
+            const first = Math.min(...days) + 6, last = Math.floor(Date.now() / DAY_MS);
+            const avgIn = [], avgOut = [], repBars = [];
+            let sIn = 0, sOut = 0;
+            for (let d = first - 6; d <= last; d++) {
+                sIn += count(d, "new") - count(d - 7, "new");
+                sOut += count(d, "gone") - count(d - 7, "gone");
+                if (d < first) continue;
+                const t = new Date(d * DAY_MS);
+                avgIn.push({ t, v: sIn / 7 });
+                avgOut.push({ t, v: sOut / 7 });
+                repBars.push({ t, v: count(d, "repost") });
+            }
+            if (!days.length || avgIn.length < 2) Charts.emptyNote(flowPlot, "Needs a week of observed changes.");
+            else Charts.timeLine(flowPlot, [
+                { name: "new roles, 7-day average", color: C.aqua, points: avgIn },
+                { name: "gone for good, 7-day average", color: C.red, points: avgOut },
+            ], {
+                height: 240,
+                tipTitle: t => fmtLong(t.toISOString()),
+                // the tooltip gives the day's own counts, not the averages the lines draw
+                tipRows: t => {
+                    const d = Math.round(+t / DAY_MS);
+                    return ["new", "gone", "repost", "edited"].map(k => ({ color: FLOW_COLOR[k], value: count(d, k), name: FLOW_LABEL[k] }));
+                },
+                bars: { name: "reposts per day", color: C.yellow, height: 64, unit: "reposts a day", points: repBars },
+                band: isDay() ? null : [Date.now() - FLOW_WINDOWS[flowWin], Date.now()],
+                picked: isDay() ? flowWin * DAY_MS : null,
+                onPick: t => {
+                    const d = Math.round(+t / DAY_MS);
+                    setWin(flowWin === d ? "24h" : d);   // the same day again goes back to the last 24 hours
+                },
+            });
+            refreshFlowList();
+        };
+
+        // list, counters and pager for the current window and filters (the chart stays as it is)
+        function refreshFlowList() {
+            const q = flowQuery.toLowerCase();
+            const since = isDay() ? 0 : Date.now() - FLOW_WINDOWS[flowWin];
+            const inWin = isDay() ? (dayEv.get(flowWin) || []) : flowAll.filter(x => x.ms >= since);
+            // base = window + company + search; the counters count the base and, clicked, narrow
+            // the rows to that one kind (so the other counts stay visible)
+            const base = inWin.filter(x => (!flowCo || x.cfg.slug === flowCo)
+                && (!q || (x.e.title || "").toLowerCase().includes(q) || (x.e.location || "").toLowerCase().includes(q)));
+            const list = flowKind ? base.filter(x => x.kind === flowKind) : base;
+
+            const winText = isDay() ? `on ${fmtLong(new Date(flowWin * DAY_MS).toISOString())}`
+                : flowWin === "24h" ? "in the last 24 hours" : "in the last 7 days";
+            flowCaption.textContent = `what came, went, got reposted or edited ${flowCo ? `at ${coName(rows.find(r => r.cfg.slug === flowCo).cfg)}` : "across every company"}, ${winText}`
+                + (flowQuery ? `, matching "${flowQuery}"` : "");
+
+            const toggleKind = k => { flowKind = flowKind === k ? "" : k; flowPage = 0; refreshFlowList(); };
+            flowStats.replaceChildren(...FLOW_KINDS
+                .filter(k => k !== "closed" || base.some(x => x.kind === "closed"))
+                .map(k => moveStat(base.filter(x => x.kind === k).length, FLOW_LABEL[k], FLOW_COLOR[k], flowKind, toggleKind, k)));
+
+            const kindChip = x => x.kind === "new" ? chip("opened", "new")
+                : x.kind === "gone" ? h("span", { class: "chip closed", title: "closed and never came back" }, "gone")
+                : x.kind === "closed" ? h("span", { class: "chip closed", title: "closed, but the role was reposted later" }, "closed")
+                : eventChip(x.e);
+            const rowOf = (x, withCo, when) => h("li", {},
+                kindChip(x),
+                x.kind !== "gone" && x.kind !== "closed" && safeUrl(x.e.url)
+                    ? h("a", { class: "mf-role", href: safeUrl(x.e.url), target: "_blank", rel: "noopener" }, x.e.title)
+                    : h("span", { class: "mf-role" }, x.e.title),
+                h("span", { class: "mf-loc", title: x.e.location || "" }, x.e.location || ""),
+                h("span", { class: "mf-times", title: x.times > 1 ? `published ${x.times} times` : "" }, x.times > 1 ? `×${x.times}` : ""),
+                withCo ? h("a", { class: "mf-co", href: `#${x.cfg.slug}`, title: `Open ${coName(x.cfg)}` }, coName(x.cfg)) : null,
+                h("span", { class: "mf-when", title: fmtStamp(x.e.date) }, when(x)));
+
+            if (!list.length) {
+                flowBody.style.minHeight = "";
+                flowBody.replaceChildren(h("p", { class: "caption" },
+                    flowCo || flowQuery || flowKind ? `No matching changes ${winText}.` : `No changes ${winText}.`));
+                flowFoot.replaceChildren();
+                return;
             }
 
-            mvFoot.replaceChildren(...present([
-                sizeToggle(mvSize, total, n => { mvSize = n; mvPage = 0; refreshMovement(); }),
-                pager(mvPage, pg.pages, mvSize, total, p => { mvPage = p; refreshMovement(); }),
+            if (isDay()) {
+                // a picked day: grouped by company (most changes first), each with its own breakdown
+                const byCo = new Map();
+                for (const x of list) {
+                    if (!byCo.has(x.cfg.slug)) byCo.set(x.cfg.slug, { cfg: x.cfg, xs: [] });
+                    byCo.get(x.cfg.slug).xs.push(x);
+                }
+                const groups = [...byCo.values()].sort((a, b) => b.xs.length - a.xs.length || coName(a.cfg).localeCompare(coName(b.cfg)));
+                const tally = xs => h("span", { class: "flow-tally" }, FLOW_KINDS
+                    .map(k => [k, xs.filter(x => x.kind === k).length]).filter(p => p[1])
+                    .flatMap(([k, c], i) => [i ? " · " : "", h("b", { style: `color:${FLOW_COLOR[k]}` }, String(c)), ` ${FLOW_LABEL[k]}`]));
+                flowBody.style.minHeight = "";
+                flowBody.replaceChildren(h("ul", { class: "move-feed flow-day-list" }, groups.flatMap(g => [
+                    h("li", { class: "flow-co" },
+                        h("a", { href: `#${g.cfg.slug}`, title: `Open ${coName(g.cfg)}` }, coName(g.cfg)), tally(g.xs)),
+                    ...[...g.xs].sort((a, b) => FLOW_KINDS.indexOf(a.kind) - FLOW_KINDS.indexOf(b.kind)
+                        || (a.e.title || "").localeCompare(b.e.title || ""))
+                        .map(x => rowOf(x, false, x => fmtStamp(x.e.date).slice(11))),
+                ])));
+                flowFoot.replaceChildren();
+                return;
+            }
+
+            // a rolling window: newest first, paged
+            const pg = pageOf(list, flowPage, flowSize);
+            flowPage = pg.page;
+            // reserve a whole page of height so the footer never jumps on a short last page
+            flowBody.style.minHeight = `${Math.min(flowSize, list.length) * FLOW_ROW}px`;
+            flowBody.replaceChildren(h("ul", { class: "move-feed" },
+                pg.shown.map(x => rowOf(x, true, x => `${relTime(x.e.date)} ${fmtStamp(x.e.date).slice(11)}`))));
+            flowFoot.replaceChildren(...present([
+                sizeToggle(flowSize, list.length, n => { flowSize = n; flowPage = 0; refreshFlowList(); }),
+                pager(flowPage, pg.pages, flowSize, list.length, p => { flowPage = p; refreshFlowList(); }),
             ]));
         }
-
-        const mvSeg = h("div", { class: "seg-toggle" }, ["day", "week"].map(w => {
-            const b = h("button", { class: mvWin === w ? "active" : "",
-                onclick: () => {
-                    if (mvWin === w) return;
-                    mvWin = w; mvPage = 0;
-                    for (const x of mvSeg.children) x.classList.toggle("active", x === b);
-                    refreshMovement();
-                } }, w === "day" ? "Day" : "Week");
-            return b;
-        }));
-
-        const mvCoSel = h("select", { class: "mv-co-sel", "aria-label": "Filter by company",
-            onchange: e => { mvCompany = e.target.value; mvPage = 0; refreshMovement(); } },
-            h("option", { value: "" }, "All companies"),
-            ...mvCompanies.map(n => h("option", { value: n }, n)));
-        const mvSearch = h("input", { class: "log-search", type: "search", placeholder: "Search roles…",
-            "aria-label": "Search recent movement",
-            oninput: e => { mvQuery = e.target.value.trim(); mvPage = 0; refreshMovement(); } });
-        const mvFilters = h("div", { class: "mv-filters" }, mvCoSel, mvSearch);
-
-        refreshMovement();
-        const movement = h("section", {},
-            h("div", { class: "home-cards-head" },
-                h("h2", {}, "Recent movement"), mvCaption, mvSeg),
-            mvFilters, mvStats, mvBody, mvFoot);
+        const FLOW_ROW = 36;   // must match .move-feed li height in the CSS
 
         // ---- trend charts ----
         const charts = h("section", {},
@@ -1514,120 +1600,6 @@
                         h("div", { class: "sevbar-legend" },
                             SEV.map(s => h("span", { class: "sevbar-key", title: SEV_RULES[s] },
                                 h("i", { class: `dot sev-${s}` }), h("b", {}, tot[s].toLocaleString("en-US")), " ", s)))))));
-
-        // ---- coming and going ---- the whole watchlist's in/out of the feeds over the entire
-        // history. Everything is per day: the lines are each day's 7-day average (daily counts
-        // swing with the poll schedule), the bars and the tooltip are that day's own counts.
-        const flowPlot = h("div", { class: "plot" }), flowDay = h("div", { class: "flow-day" });
-        const dayEv = new Map();   // day number -> [{e, cfg, kind: "new" | "gone" | "repost"}], filled by _render
-        let flowPick = null;       // picked day number, or null
-        const FLOW_KINDS = ["new", "repost", "gone"];   // row order within a company
-        const flow = h("section", { class: "pcard" },
-            h("div", { class: "home-cards-head" },
-                h("h2", {}, "Coming and going"),
-                h("span", { class: "caption" }, "Brand-new roles and roles gone for good, per day across all companies, as a 7-day average. Reposts count on neither line (a close that was later reposted is not gone for good) and appear as the bars, one per day. The initial import is left out, and the latest \"gone for good\" values can still drop if a closed role gets reposted. Hover a day for its own counts, click it to list them.")),
-            flowPlot, flowDay);
-        flow._render = () => (p => {
-                        dayEv.clear();
-                        const add = (day, x) => { if (!dayEv.has(day)) dayEv.set(day, []); dayEv.get(day).push(x); };
-                        for (const r of rows) for (const e of r.A.events) {
-                            if (!e.date) continue;
-                            const day = Math.floor(Date.parse(e.date) / DAY_MS);
-                            // reposts excluded from both lines (only brand-new roles in, only final
-                            // closes out) and counted on their own as the bars
-                            const kind = e.type === "opened" ? "new" : r.A.isFinalClose(e) ? "gone"
-                                : e.type === "republished" ? "repost" : null;
-                            if (kind) add(day, { e, cfg: r.cfg, kind });
-                        }
-                        const count = (d, kind) => (dayEv.get(d) || []).filter(x => x.kind === kind).length;
-                        const days = [...dayEv.keys()];
-                        const first = Math.min(...days) + 6, last = Math.floor(Date.now() / DAY_MS);
-                        const avgIn = [], avgOut = [], repBars = [];
-                        let sIn = 0, sOut = 0;
-                        for (let d = first - 6; d <= last; d++) {
-                            sIn += count(d, "new") - count(d - 7, "new");
-                            sOut += count(d, "gone") - count(d - 7, "gone");
-                            if (d < first) continue;
-                            const t = new Date(d * DAY_MS);
-                            avgIn.push({ t, v: sIn / 7 });
-                            avgOut.push({ t, v: sOut / 7 });
-                            repBars.push({ t, v: count(d, "repost") });
-                        }
-                        if (!days.length || avgIn.length < 2) return Charts.emptyNote(p, "Needs a week of observed changes.");
-                        Charts.timeLine(p, [
-                            { name: "new roles, 7-day average", color: C.aqua, points: avgIn },
-                            { name: "gone for good, 7-day average", color: C.red, points: avgOut },
-                        ], {
-                            height: 240,
-                            tipTitle: t => fmtLong(t.toISOString()),
-                            // the tooltip gives the day's own counts, not the averages the lines draw
-                            tipRows: t => {
-                                const d = Math.round(+t / DAY_MS);
-                                return [
-                                    { color: C.aqua, value: count(d, "new"), name: "new roles" },
-                                    { color: C.red, value: count(d, "gone"), name: "gone for good" },
-                                    { color: C.yellow, value: count(d, "repost"), name: "reposts" },
-                                ];
-                            },
-                            bars: { name: "reposts per day", color: C.yellow, height: 64, unit: "reposts a day", points: repBars },
-                            picked: flowPick == null ? null : flowPick * DAY_MS,
-                            onPick: t => {
-                                const d = Math.round(+t / DAY_MS);
-                                flowPick = flowPick === d ? null : d;   // the same day again closes it
-                                flow._render();
-                            },
-                        });
-                        renderFlowDay();
-                    })(flowPlot);
-
-        // the picked day's changes, grouped by company (most first): new roles, reposts, then
-        // roles gone for good, one row each
-        function renderFlowDay() {
-            if (flowPick == null) return flowDay.replaceChildren();
-            const list = dayEv.get(flowPick) || [];
-            const n = kind => list.filter(x => x.kind === kind).length;
-            const byCo = new Map();
-            for (const x of list) {
-                if (!byCo.has(x.cfg.slug)) byCo.set(x.cfg.slug, { cfg: x.cfg, xs: [] });
-                byCo.get(x.cfg.slug).xs.push(x);
-            }
-            const coName = cfg => cfg.name || cfg.slug;
-            const groups = [...byCo.values()].sort((a, b) => b.xs.length - a.xs.length || coName(a.cfg).localeCompare(coName(b.cfg)));
-            const kindChip = x => x.kind === "new" ? chip("opened", "new")
-                : x.kind === "gone" ? h("span", { class: "chip closed", title: "closed and never came back" }, "gone")
-                : eventChip(x.e);
-            const close = h("button", { class: "flow-day-close", "aria-label": "Close",
-                onclick: () => { flowPick = null; flow._render(); } }, "×");
-            // "3 new · 12 reposted · 2 gone for good", each number in its line's colour, zero kinds left out
-            const tally = xs => {
-                const parts = [["new", "new"], ["repost", "reposted"], ["gone", "gone for good"]]
-                    .map(([k, word]) => [k, word, xs.filter(x => x.kind === k).length]).filter(p => p[2]);
-                return h("span", { class: "flow-tally" }, parts.flatMap(([k, word, c], i) =>
-                    [i ? " · " : "", h("b", { class: `ft-${k}` }, String(c)), ` ${word}`]));
-            };
-            flowDay.replaceChildren(
-                h("div", { class: "flow-day-head" },
-                    h("h3", {}, fmtLong(new Date(flowPick * DAY_MS).toISOString())),
-                    list.length ? tally(list) : null,
-                    close),
-                list.length
-                    ? h("ul", { class: "move-feed flow-day-list" }, groups.flatMap(g => [
-                        // one header row per company with its own breakdown, then its roles
-                        h("li", { class: "flow-co" },
-                            h("a", { href: `#${g.cfg.slug}`, title: `Open ${coName(g.cfg)}` }, coName(g.cfg)),
-                            tally(g.xs)),
-                        ...[...g.xs]
-                        .sort((a, b) => FLOW_KINDS.indexOf(a.kind) - FLOW_KINDS.indexOf(b.kind)
-                            || (a.e.title || "").localeCompare(b.e.title || ""))
-                        .map(x => h("li", {},
-                            kindChip(x),
-                            x.kind !== "gone" && safeUrl(x.e.url)
-                                ? h("a", { class: "mf-role", href: safeUrl(x.e.url), target: "_blank", rel: "noopener" }, x.e.title)
-                                : h("span", { class: "mf-role" }, x.e.title),
-                            h("span", { class: "mf-loc", title: x.e.location || "" }, x.e.location || ""),
-                            h("span", { class: "mf-when", title: fmtStamp(x.e.date) }, fmtStamp(x.e.date).slice(11))))]))
-                    : h("p", { class: "caption" }, "No changes that day."));
-        }
 
         // lead with the single most telling read: hardest hirer for its size + worst repost pressure
         const topHi = rows.filter(r => r.headcount).map(r => ({ cfg: r.cfg, per: r.jobs / r.headcount * 100 }))
@@ -1667,7 +1639,7 @@
             leagueTable(rows));
 
         // what changed lately comes first; the league is the slower, standing comparison
-        app.replaceChildren(hero, movement, flow, league, charts);
+        app.replaceChildren(hero, flow, league, charts);
         for (const c of app.querySelectorAll(".pcard")) c._render();
     }
 

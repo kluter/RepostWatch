@@ -275,7 +275,8 @@ const Charts = (() => {
     // opts: {height, area, zeroBase, emptyMsg, tipTitle: Date => string for the tooltip heading,
     //        bars: {name, color, height, unit, at: t => tooltip value, points: [{t, v}]}: a strip of
     //               thin bars under the lines, one per point, centred on its t on the same time axis,
-    //        onPick: t => void (click on a day), picked: ms of the day to keep marked}
+    //        onPick: t => void (click on a day), picked: ms of the day to keep marked,
+    //        band: [ms, ms] shaded window, tipRows: t => [{color, value, name}] tooltip rows}
     function timeLine(container, series, opts = {}) {
         const all = series.flatMap(s => s.points);
         if (!all.length) return emptyNote(container, opts.emptyMsg || "No data yet.");
@@ -345,6 +346,17 @@ const Charts = (() => {
                 x: x(tt), y: height - 6,
                 "text-anchor": k === 0 ? "start" : k === picked.length - 1 ? "end" : "middle", class: "axis-label",
             }, s).textContent = fmtDate(new Date(tt));
+        }
+
+        // opts.band [ms, ms]: a shaded time window (e.g. "last 7 days") behind lines and bars; an
+        // end past the last point runs to the right edge, so a window reaching "now" stays visible
+        if (opts.band) {
+            const [a, b] = opts.band, bandBot = padT + plotH + stripGap + stripH;
+            const xa = a <= t0 ? padL : Math.min(width - padR, x(a)), xb = b >= t1 ? width - padR : Math.max(padL, x(b));
+            if (xb > xa) {
+                el("rect", { x: xa, y: padT, width: xb - xa, height: bandBot - padT, fill: tok("--accent"), opacity: 0.1 }, s);
+                el("line", { x1: xa, x2: xa, y1: padT, y2: bandBot, stroke: tok("--accent"), "stroke-width": 1, opacity: 0.6 }, s);
+            }
         }
 
         for (const sr of series) {

@@ -493,8 +493,6 @@ th.sortable .sort-arrow { color: var(--accent); margin-left: 4px; font-size: 8px
 .home-cards-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 14px; margin: 0 0 14px; }
 .home-cards-head h2 { margin: 0; }
 .home-cards-head .caption { font-size: 12.5px; }
-.home-cards-head .seg-toggle { margin-left: auto; align-self: center; }
-.mv-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 0 0 18px; }
 .mv-co-sel {
     font: 12.5px var(--f-sans); background: none; color: var(--text);
     border: none; border-bottom: 1px solid var(--border-2); padding: 4px 2px; outline: none; cursor: pointer;
@@ -521,7 +519,7 @@ a.mf-role:hover { color: var(--accent); }
 .mf-co { flex-shrink: 0; width: 130px; color: var(--text-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 a.mf-co { text-decoration: none; }
 a.mf-co:hover { color: var(--accent); }
-.mf-when { color: var(--faint); flex-shrink: 0; width: 84px; text-align: right; font: 11px var(--f-mono); }
+.mf-when { color: var(--faint); flex-shrink: 0; width: 118px; text-align: right; font: 11px var(--f-mono); }
 @media (max-width: 800px) { .mf-loc, .mf-times { display: none; } }
 .move-foot { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-top: 14px; }
 .move-foot .log-pager { margin-top: 0; }
@@ -550,20 +548,17 @@ a.mf-co:hover { color: var(--accent); }
 .dot.sev-stale   { background: var(--st-serious); }
 .dot.sev-flagged { background: var(--st-critical); }
 
-/* coming and going: the clicked day's reposts under the chart */
-.flow-day:not(:empty) { margin-top: 18px; }
-.flow-day-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 8px; }
-.flow-day-head h3 { margin: 0; font: 600 15px var(--f-sans); color: var(--text); white-space: nowrap; }
-.flow-day-head .caption { margin: 0; flex: 1; min-width: 0; }
-.flow-day-close { align-self: center; flex-shrink: 0; width: 28px; height: 28px; border: 1px solid var(--border-2); border-radius: 6px;
-    background: var(--raise); color: var(--text-2); font: 16px/1 var(--f-sans); cursor: pointer; }
-.flow-day-close:hover { color: var(--accent); border-color: var(--accent); }
+/* coming and going: chart, then the list of one window (last 24 hours / 7 days, or a clicked day) */
+.flow-note { margin: 10px 0 22px; max-width: 980px; }
+.flow-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 0 0 18px; }
+.flow-daypill { display: inline-flex; align-items: center; gap: 10px; height: 30px; padding: 0 10px 0 12px;
+    border: 1px solid var(--accent); border-radius: 4px; background: var(--raise); color: var(--text);
+    font: 600 12.5px var(--f-sans); cursor: pointer; }
+.flow-daypill[hidden] { display: none; }
+.flow-daypill span { color: var(--muted); font-size: 15px; line-height: 1; }
+.flow-daypill:hover span { color: var(--accent); }
 .flow-tally { font-size: 13px; color: var(--muted); }
 .flow-tally b { font: 600 13px var(--f-mono); }
-.ft-new { color: var(--s-aqua); }
-.ft-repost { color: var(--s-yellow); }
-.ft-gone { color: var(--s-red); }
-.flow-day-head .flow-tally { flex: 1; }
 .flow-day-list li.flow-co { height: 40px; padding-top: 10px; align-items: flex-end; gap: 16px; border-bottom-color: var(--border-2); }
 .flow-co a { font: 600 14px var(--f-sans); color: var(--text); text-decoration: none; }
 .flow-co a:hover { color: var(--accent); }

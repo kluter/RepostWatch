@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-17T20:46:25+00:00",
- "job_count": 195,
+ "fetched_at": "2026-12-18T10:47:09+00:00",
+ "job_count": 191,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -959,21 +959,6 @@
    "description_sha256": "19006312d6397311c9e5f5b55fe23d22ad60b34b474a4c8a039bdce0a28daea8"
   },
   {
-   "job_id": "4a1a3b22-abfc-478f-9897-f20bb7a959a4",
-   "lineage_key": "program-manager@espoo",
-   "title": "Program Manager",
-   "department": "Data",
-   "team": "Program Management",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": false,
-   "published_at": "2026-12-16T07:08:03.049+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/4a1a3b22-abfc-478f-9897-f20bb7a959a4",
-   "description_sha256": "b157cf7e08c9f58465fff2fb0f9e2bd489ea163d35245b0e9b1f674e0200bd13"
-  },
-  {
    "job_id": "4abdc8a8-5bc1-4378-9a16-378e1e6da262",
    "lineage_key": "senior-product-designer-missions-and-data@espoo",
    "title": "Senior Product Designer, Missions and Data",
@@ -1094,21 +1079,6 @@
    "published_at": "2026-11-24T14:28:01.459+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/5613d6f6-24be-4ebf-9b0e-a2284fd21650",
    "description_sha256": "ef5dd5ff5f6019f0780f0982fee984e535f60c02c6122d0b077cad541d1a97a2"
-  },
-  {
-   "job_id": "5b5c9b26-194c-402d-a46f-9d651ca7237e",
-   "lineage_key": "program-manager@united-arab-emirates",
-   "title": "Program Manager",
-   "department": "Data",
-   "team": "Program Management",
-   "location": "United Arab Emirates",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": false,
-   "published_at": "2026-12-16T07:01:35.582+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/5b5c9b26-194c-402d-a46f-9d651ca7237e",
-   "description_sha256": "ac797eef113c6e288bb3643492c06980138599a984a06368808934ef9572436e"
   },
   {
    "job_id": "5bc4767f-7ae6-429a-a784-a9d260680462",
@@ -2253,21 +2223,6 @@
    "description_sha256": "1360370080b19d22785c963767e5e33a853469c1c81555741b5ea6cde415da02"
   },
   {
-   "job_id": "c1fff2d2-baab-497e-b84e-6cef8483a1b6",
-   "lineage_key": "program-manager@uk",
-   "title": "Program Manager",
-   "department": "Data",
-   "team": "Program Management",
-   "location": "UK",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Remote",
-   "is_remote": true,
-   "published_at": "2026-12-16T07:33:14.703+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/c1fff2d2-baab-497e-b84e-6cef8483a1b6",
-   "description_sha256": "dad4620d14b5133c2bb846c3314a78cb5bece85e02ea17969b3bf3e2f2695fe5"
-  },
-  {
    "job_id": "c27729e6-99f6-4e62-bc39-1a7b5cc6ee8c",
    "lineage_key": "engineering-opportunities-haps@valencia",
    "title": "Engineering Opportunities - HAPS",
@@ -2638,24 +2593,6 @@
    "published_at": "2026-11-09T08:37:02.713+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/de5a67b2-af22-41a1-b615-32213e65160c",
    "description_sha256": "e95f96b479900999b5ac256b0c08bf8be3b4d101225368943794d16abec616d3"
-  },
-  {
-   "job_id": "deab9638-9ffd-451a-9594-5767ad74933d",
-   "lineage_key": "program-manager@paris",
-   "title": "Program Manager",
-   "department": "Data",
-   "team": "Program Management",
-   "location": "Paris",
-   "secondary_locations": [
-    "Lisbon",
-    "Valencia"
-   ],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": false,
-   "published_at": "2026-12-16T07:29:19.806+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/deab9638-9ffd-451a-9594-5767ad74933d",
-   "description_sha256": "163b76e0c7e0930181733a09672005e96a664542cb108f90336e4a0c087f1888"
   },
   {
    "job_id": "e1f46ed3-7938-49da-9486-5bd1ec99d6e1",

@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-18T01:48:52+00:00",
- "job_count": 130,
+ "fetched_at": "2026-12-18T10:47:09+00:00",
+ "job_count": 132,
  "jobs": [
   {
    "job_id": "7377994",
@@ -1086,21 +1086,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8324519",
-   "lineage_key": "customer-success-manager-defence-intelligence@singapore-remote",
-   "title": "Customer Success Manager, Defence & Intelligence",
-   "department": "Customer Success Management",
-   "team": "",
-   "location": "Singapore, remote",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-11-03T05:21:00-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8324519",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8334402",
    "lineage_key": "customer-success-manager-ii-commercial-markets@san-francisco-ca",
    "title": "Customer Success Manager II, Commercial Markets",
@@ -1158,36 +1143,6 @@
    "is_remote": false,
    "published_at": "2026-11-06T06:54:37-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8337803",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8337813",
-   "lineage_key": "software-engineer@berlin-germany",
-   "title": "Software Engineer",
-   "department": "Access",
-   "team": "",
-   "location": "Berlin, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-05T08:54:47-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8337813",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8345618",
-   "lineage_key": "software-engineer@ljubljana-slovenia",
-   "title": "Software Engineer",
-   "department": "Access",
-   "team": "",
-   "location": "Ljubljana, Slovenia",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-05T08:54:50-05:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8345618",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1626,6 +1581,36 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "8431754",
+   "lineage_key": "senior-software-engineer-platform@ljubljana-slovenia",
+   "title": "Senior Software Engineer, Platform",
+   "department": "Infrastructure and Operations",
+   "team": "",
+   "location": "Ljubljana, Slovenia",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-18T03:38:04-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8431754",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8433222",
+   "lineage_key": "senior-software-engineer-platform@graz-austria",
+   "title": "Senior Software Engineer, Platform",
+   "department": "Infrastructure and Operations",
+   "team": "",
+   "location": "Graz, Austria",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-18T03:38:07-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8433222",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "8438943",
    "lineage_key": "software-engineer@canada-remote",
    "title": "Software Engineer",
@@ -1941,6 +1926,36 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "8497191",
+   "lineage_key": "program-manager-germany-d-i@germany-remote",
+   "title": "Program Manager, Germany D&I",
+   "department": "Program Management (ProServ)",
+   "team": "",
+   "location": "Germany, Remote",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2026-12-18T01:38:42-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8497191",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8497193",
+   "lineage_key": "security-compliance-architect@berlin-germany",
+   "title": "Security Compliance Architect",
+   "department": "Security",
+   "team": "",
+   "location": "Berlin, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-18T04:27:23-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8497193",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "8498543",
    "lineage_key": "usg-program-manager@arlington-va",
    "title": "USG Program Manager",
@@ -1953,6 +1968,21 @@
    "is_remote": false,
    "published_at": "2026-12-17T19:17:23-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8498543",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8499195",
+   "lineage_key": "sales-development-representative@brazil-remote",
+   "title": "Sales Development Representative",
+   "department": "Sales Development and Inside Sales",
+   "team": "",
+   "location": "Brazil, Remote",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2026-12-18T04:55:47-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8499195",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

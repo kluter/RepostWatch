@@ -1023,7 +1023,9 @@
         const inWin = e => !!asOf && !!e.date && Date.parse(e.date) >= asOf.from * DAY_MS && Date.parse(e.date) < tEnd();
         const dayLabel = d => fmtLong(new Date(d * DAY_MS).toISOString());
         const asOfLabel = () => !asOf ? "" : asOf.from === asOf.to ? dayLabel(asOf.from)
-            : `${dayLabel(asOf.from)} to ${dayLabel(asOf.to)}`;
+            // "7 Jul – 18 Dec 2026": the year once when both ends share it
+            : dayLabel(asOf.from).slice(-4) === dayLabel(asOf.to).slice(-4)
+                ? `${dayLabel(asOf.from).slice(0, -5)} – ${dayLabel(asOf.to)}` : `${dayLabel(asOf.from)} – ${dayLabel(asOf.to)}`;
         // postings in the feed at time t: each one as its latest snapshot (events carry the whole
         // posting: title, location, publish date, link), so a relabelled role reads as it did then
         const rosterAt = t => {
@@ -1195,9 +1197,9 @@
             const pg = pageOf(filtered, logPage, logSize);
             logPage = pg.page;
 
-            rolesTitle.textContent = asOf ? "Roles, back then" : "Roles";
+            rolesTitle.textContent = "Roles";   // the date pill says when
             asOfPill.hidden = !asOf;
-            if (asOf) asOfPill.replaceChildren(asOf.from === asOf.to ? `as of ${asOfLabel()}` : `${asOfLabel()}`, h("span", {}, "×"));
+            if (asOf) asOfPill.replaceChildren(asOf.from === asOf.to ? `as of ${asOfLabel()}` : asOfLabel(), h("span", {}, "×"));
             viewSeg.replaceChildren(...Object.entries(ROLE_VIEWS).map(([v, label]) =>
                 h("button", { class: roleView === v ? "active" : "", "aria-pressed": String(roleView === v),
                     title: v === "reposted" ? "Roles reposted at least once (relisted, refreshed or new id), open or closed" : null,

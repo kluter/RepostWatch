@@ -389,7 +389,11 @@ body.home main { max-width: 1400px; }
 }
 
 /* ---- ROLES ---- one table, three views (open / reposted / closed), and the page's clock */
+/* the search starts small and grows into the space left over, so the head only wraps when
+   even a short search box no longer fits */
 .roles .sect-head { flex-wrap: wrap; row-gap: 10px; }
+.roles .sect-head .log-search { flex: 1 1 90px; width: auto; min-width: 90px; max-width: 260px; }
+.roles .flow-daypill { white-space: nowrap; }
 .role-views button { display: inline-flex; align-items: baseline; gap: 8px; padding: 4px 12px; }
 .role-views button b { font-weight: 600; color: var(--text-2); }
 .role-views button.active b { color: inherit; }

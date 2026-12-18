@@ -1,5 +1,7 @@
 # RepostWatch
 
+**Live dashboard: [kluter.github.io/RepostWatch](https://kluter.github.io/RepostWatch/)**
+
 Job postings that keep getting reposted over and over are a pet peeve of mine. So I built this little tool that keeps me up to date on the companies that I find interesting. RepostWatch shows me how fresh each posting really is.
 
 The way a company treats its job posts: 
@@ -63,30 +65,11 @@ python bot/add_note.py iceye --title "Role title" --location Berlin --first-seen
 - **steady.** Openings and closures roughly balance.
 - **new.** Tracked for less than 6 weeks, too early to judge.
 
-## Adding a company
+## What it can't see
 
-Add an entry to [companies.yaml](companies.yaml). The comment at the top lists every field. Supported job boards: Ashby, Greenhouse, Recruitee, Personio, Teamtailor, Workable and Lever. Pushing the change starts a poll right away, so the company shows up within minutes.
+The numbers are what the feeds show, nothing more. Repost counts are a floor, not a ceiling.
 
-Put its logo at `assets/companies/{slug}.png`, or set `logo:` for an SVG or another file name. Use a transparent background: every logo is rendered as a white silhouette. `logo_invert: false` shows the file as it is, colours included.
-
-## Layout
-
-```
-index.html, js/, css/      the dashboard (GitHub Pages serves the repo root)
-assets/                    fonts, map geometry, logos; everything is self-hosted
-data/{slug}/               per company: current_state.json (latest snapshot) and events.jsonl (full history)
-data/index.json            list of tracked companies, for the dashboard
-bot/                       poll.py and the two helpers
-companies.yaml             what to track
-.github/workflows/         the polling schedule
-```
-
-## Notes
-
-- **Remote** means fully remote. Hybrid roles are not counted as remote: they still bind you to an office.
-- A feed that suddenly lists zero jobs is only believed after 3 empty polls in a row; until then the dashboard shows the feed as "empty n/3".
-- Never run `bot/poll.py` against this repo's own `data/` while the bot owns it. `events.jsonl` merges with git's union strategy, so a local poll and the bot's poll would both land, and every event they share would be logged twice. Test in a scratch copy.
-
-## Credits
-
-Fonts: [Barlow](https://github.com/jpt/barlow) and [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono), both under the SIL Open Font License. Map: [Natural Earth](https://www.naturalearthdata.com/), public domain.
+- **Only changes between polls.** Feeds are read four times a day, so a role taken down and put back within a few hours never shows.
+- **Only public applicant-tracking feeds.** Never LinkedIn, job boards or anything behind a login.
+- **A role reposted under a new id is only matched by its title and location.** If HR renames it at the same time, it counts as a brand-new role.
+- **Refreshes only where the feed's date moves.** Personio and Lever publish a creation date only, so a refreshed posting there looks unchanged.

@@ -696,7 +696,9 @@
 
     // One dot per resolved location, sized by open-role count; remote roles pin to a region
     // centroid and are drawn as dashed rings ("somewhere around here").
-    function setupMap(el, jobs) {
+    // `frameJobs` (default: the same jobs) are fitted into view too, without dots, so a rewound
+    // map keeps today's frame and only widens when a past location needs it
+    function setupMap(el, jobs, frameJobs = jobs) {
         const locs = (geocache && geocache.locations) || {};
         const agg = new Map();
         for (const j of jobs) {
@@ -707,16 +709,17 @@
             cur.count++; agg.set(ck, cur);
         }
         const pts = [...agg.values()].sort((a, b) => b.count - a.count);
-        el._render = () => loadWorld().then(world => drawMap(el, world, pts));
+        const frame = [...pts, ...frameJobs.map(j => locs[(j.location || "").trim().toLowerCase()]).filter(Boolean)];
+        el._render = () => loadWorld().then(world => drawMap(el, world, pts, frame));
         el._render();
     }
 
-    function drawMap(el, world, pts) {
+    function drawMap(el, world, pts, frame = pts) {
         const W = el.clientWidth || 640, H = el.clientHeight || 380;
         // fit the projected bounds of the points (or the inhabited world when there are none),
         // with a minimum span so a one-city company still shows its region
-        const lons = pts.length ? pts.map(p => p.lon) : [-150, 170];
-        const lats = pts.length ? pts.map(p => p.lat) : [-50, 72];
+        const lons = frame.length ? frame.map(p => p.lon) : [-150, 170];
+        const lats = frame.length ? frame.map(p => p.lat) : [-50, 72];
         let [x0, x1] = [Math.min(...lons), Math.max(...lons)].map(mercX);
         let [y0, y1] = [Math.min(...lats), Math.max(...lats)].map(mercY);
         const MIN = mercX(26);
@@ -922,7 +925,6 @@
         const kindTotals = {};
         for (const e of republishes) kindTotals[e.kind] = (kindTotals[e.kind] || 0) + 1;
         const edits = events.filter(e => e.type === "edited").length;
-        const lastHc = A.lastHc;
         const nowMs = Date.now();
 
         const meta = document.getElementById("poll-meta");
@@ -952,21 +954,14 @@
             A.ghost ? [" ", h("b", {}, `${A.ghost} ghost role${A.ghost === 1 ? "" : "s"}`), ` ha${A.ghost === 1 ? "s" : "ve"} sat open for ${GHOST_DAYS}+ days without ever moving.`] : "");
         const head = h("header", { class: "co-head" }, h("h1", {}, name), dek);
 
-        // --- hero: overview map | figures column ---
-        const tiles = h("div", { id: "tiles" },
-            tile(state.job_count, "open roles", A.signal !== "new" ? `+${A.opened30} / −${A.closed30} in 30 days` : null, false,
-                "Positions currently listed in the company's public feed."),
-            tile(republishes.length, "reposted", kindsText(kindTotals) || "none observed", true,
-                "Times HR reposted a role since tracking began: relisted under the same id, refreshed publish date, or posted again under a new id."),
-            tile(edits, "edited in place", `${events.length} events since ${A.seed ? fmtDate(A.seed) : "n/a"}`, false,
-                "Postings changed without closing: title, location, workplace type or description. The event count covers every line in the log."),
-            lastHc ? tile(lastHc.value.toLocaleString("en-US"), "headcount",
-                `${lastHc.source}, ${fmtDate(lastHc.date)}, manual`, false,
-                "Most recent headcount, entered by hand from a public source. Never scraped or automated.") : null);
+        // --- hero: overview map | figures column --- both follow the page's clock (paintHero,
+        // below the roles section, fills them in and repaints them when a day is picked)
+        const tiles = h("div", { id: "tiles" });
         const mapEl = h("div", { id: "map" });
+        const mapBadge = h("span", { class: "map-badge" }, "Open roles by location");
         const hero = h("div", { class: "hero" },
             h("div", { class: "map-card" },
-                h("span", { class: "map-badge" }, "Open roles by location"), mapEl,
+                mapBadge, mapEl,
                 h("div", { class: "map-legend" }, h("span", {}, h("i"), "on site"), h("span", {}, h("i", { class: "remote" }), "remote, by region"))),
             tiles);
 
@@ -1300,8 +1295,41 @@
             base = null; logPage = 0;
             timeCard._render();
             refreshRoles();
+            paintHero(true);
         }
         refreshRoles();
+
+        // ---- the hero at the page's clock: tiles count what had happened by then, the map shows
+        // the roles open then. The map keeps today's frame and only widens when the past needs it,
+        // so dots grow and shrink in place instead of the whole map jumping.
+        function paintHero(drawMap) {
+            const t = tEnd(), past = events.filter(e => before(e, t));
+            const reps = past.filter(e => e.type === "republished");
+            const kinds = {};
+            for (const e of reps) kinds[e.kind] = (kinds[e.kind] || 0) + 1;
+            const nEdits = past.filter(e => e.type === "edited").length;
+            const life = past.filter(e => LIFECYCLE_TYPES.includes(e.type));
+            const in30 = life.filter(e => t - Date.parse(e.date) <= 30 * DAY_MS);
+            const came = in30.filter(A.arrives).length, left = in30.filter(e => e.type === "closed").length;
+            const hc = [...past].reverse().find(e => e.type === "headcount_manual") || null;
+            const openN = asOf ? base.open.length : state.job_count;
+            const showFlow = asOf ? A.seed && t - Date.parse(A.seed) > 42 * DAY_MS : A.signal !== "new";
+            const then = asOf ? ` at the end of ${dayLabel(asOf.to)}` : "";
+            tiles.replaceChildren(...present([
+                tile(openN, asOf ? "open roles then" : "open roles", showFlow ? `+${came} / −${left} in ${asOf ? "the 30 days before" : "30 days"}` : null, false,
+                    asOf ? `Positions listed in the company's public feed${then}.` : "Positions currently listed in the company's public feed."),
+                tile(reps.length, "reposted", kindsText(kinds) || "none observed", true,
+                    `Times HR reposted a role since tracking began${then}: relisted under the same id, refreshed publish date, or posted again under a new id.`),
+                tile(nEdits, "edited in place", `${past.length} events since ${A.seed ? fmtDate(A.seed) : "n/a"}`, false,
+                    "Postings changed without closing: title, location, workplace type or description. The event count covers every line in the log."),
+                hc ? tile(hc.value.toLocaleString("en-US"), "headcount", `${hc.source}, ${fmtDate(hc.date)}, manual`, false,
+                    "Most recent headcount, entered by hand from a public source. Never scraped or automated.") : null,
+            ]));
+            mapBadge.textContent = asOf ? `Open roles by location, ${dayLabel(asOf.to)}` : "Open roles by location";
+            if (drawMap) setupMap(mapEl, asOf ? base.open.map(r => r.j) : jobs, jobs);
+        }
+        paintHero(false);   // the map draws once the page is attached (setupMap below)
+
 
         // --- how long roles live --- the lifespan scatter (every role: days alive vs times posted)
         // beside the time-to-close spread (closed roles only). Both read in days, on the severity

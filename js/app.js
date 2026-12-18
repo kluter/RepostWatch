@@ -323,21 +323,23 @@
         }, "▸");
     }
 
-    // inline expanded row under a table row: one line per event (date, type, what it said or
-    // changed, optionally its ATS id). The label is shown when it differs from the current one,
-    // so the history doubles as the posting's label history.
-    function historyRow(colspan, hist, withId, currentLabel) {
+    // a posting's or role's history: one line per event (date, type, what it said or changed,
+    // optionally its ATS id). The label is shown when it differs from the current one, so the
+    // history doubles as the posting's label history. `mark` highlights one event.
+    function historyList(hist, withId, currentLabel, mark) {
         const note = hv => hv.type === "edited" ? editSummary(hv)
             : hv.type === "noted_manual" ? `first seen ${hv.first_seen} (${hv.source})`
             : labelOf(hv) && labelOf(hv) !== currentLabel ? `as “${labelOf(hv)}”` : "";
-        return h("tr", { class: "log-detail-row" },
-            h("td", { colspan },
-                h("ol", { class: "log-history" }, hist.map(hv =>
-                    h("li", {},
-                        h("span", { class: "dt log-history-date" }, fmtStamp(hv.date)),
-                        eventChip(hv),
-                        h("span", { class: "log-history-note", title: note(hv) }, note(hv)),
-                        withId ? h("span", { class: "log-history-id", title: hv.job_id || "" }, hv.job_id || "") : h("span"))))));
+        return h("ol", { class: "log-history" }, hist.map(hv =>
+            h("li", { class: hv === mark ? "is-mark" : "" },
+                h("span", { class: "dt log-history-date" }, fmtStamp(hv.date)),
+                eventChip(hv),
+                h("span", { class: "log-history-note", title: note(hv) }, note(hv)),
+                withId ? h("span", { class: "log-history-id", title: hv.job_id || "" }, hv.job_id || "") : h("span"))));
+    }
+    // the same, as an expanded row under a table row
+    function historyRow(colspan, hist, withId, currentLabel) {
+        return h("tr", { class: "log-detail-row" }, h("td", { colspan }, historyList(hist, withId, currentLabel)));
     }
 
     // fixed-layout table; cols carry pixel widths (w: 0 = flexible). minHeight reserves a full
@@ -1421,8 +1423,9 @@
             const kind = e.type === "opened" ? "new" : e.type === "republished" ? "repost" : e.type === "edited" ? "edited"
                 : e.type === "closed" ? (r.A.isFinalClose(e) ? "gone" : "closed") : null;
             if (!kind) continue;
-            const x = { e, kind, cfg: r.cfg, ms: Date.parse(e.date),
-                times: (e.job_id ? r.A.repostsOfId(e.job_id) : 0) + 1 };   // times the role has been published
+            const role = e.job_id ? r.A.roleOfId(e.job_id) : null;
+            const x = { e, kind, cfg: r.cfg, role, ms: Date.parse(e.date),
+                times: (role ? role.reposts : 0) + 1 };   // times the role has been published
             flowAll.push(x);
             const day = Math.floor(x.ms / DAY_MS);
             if (!dayEv.has(day)) dayEv.set(day, []);
@@ -1435,6 +1438,8 @@
         let flowWin = "24h";         // "24h" | "7d" | {from, to}: UTC day numbers picked on the chart (equal for one day)
         let flowKind = "", flowCo = "", flowQuery = "";
         let flowOpen = new Set();    // companies expanded past FLOW_GROUP_ROWS (reset per window)
+        const flowHist = new Set();  // rows (their x) whose role history is expanded inline
+        const FLOW_HIST_ROWS = 8;    // history lines shown inline; the company page has the rest
         const isSpan = () => typeof flowWin === "object";
         const oneDay = () => isSpan() && flowWin.from === flowWin.to;
         const dayLabel = d => fmtLong(new Date(d * DAY_MS).toISOString());
@@ -1561,14 +1566,31 @@
             const when = x => oneDay() ? fmtStamp(x.e.date).slice(11)
                 : isSpan() ? (st => `${fmtLong(st.slice(0, 10) + "T00:00:00Z").slice(0, -5)} ${st.slice(11)}`)(fmtStamp(x.e.date))   // date and time both in the active zone
                 : `${relTime(x.e.date)} ${fmtStamp(x.e.date).slice(11)}`;
-            const rowOf = x => h("li", {},
-                kindChip(x),
-                x.kind !== "gone" && x.kind !== "closed" && safeUrl(x.e.url)
-                    ? h("a", { class: "mf-role", href: safeUrl(x.e.url), target: "_blank", rel: "noopener" }, x.e.title)
-                    : h("span", { class: "mf-role" }, x.e.title),
-                h("span", { class: "mf-loc", title: x.e.location || "" }, x.e.location || ""),
-                h("span", { class: "mf-times", title: x.times > 1 ? `published ${x.times} times` : "" }, x.times > 1 ? `×${x.times}` : ""),
-                h("span", { class: "mf-when", title: fmtStamp(x.e.date) }, when(x)));
+            // a row whose role has more than this one event expands into the role's history
+            // (every id it was posted under), this row's event highlighted
+            const rowOf = x => {
+                const hist = x.role ? x.role.events : [];
+                const can = hist.length > 1, open = can && flowHist.has(x);
+                const flip = () => { flowHist.has(x) ? flowHist.delete(x) : flowHist.add(x); refreshFlowList(); };
+                const row = h("li", { class: can ? "has-history" + (open ? " open" : "") : "" },
+                    can ? rowToggle(open, `Show role history (${hist.length} events)`, flip) : h("span", { class: "row-toggle-gap" }),
+                    kindChip(x),
+                    x.kind !== "gone" && x.kind !== "closed" && safeUrl(x.e.url)
+                        ? h("a", { class: "mf-role", href: safeUrl(x.e.url), target: "_blank", rel: "noopener" }, x.e.title)
+                        : h("span", { class: "mf-role" }, x.e.title),
+                    h("span", { class: "mf-loc", title: x.e.location || "" }, x.e.location || ""),
+                    x.times > 1 && can
+                        ? h("button", { class: "mf-times", title: open ? "Hide history" : `published ${x.times} times: show history`,
+                            onclick: flip }, `×${x.times}`)
+                        : h("span", { class: "mf-times", title: x.times > 1 ? `published ${x.times} times` : "" }, x.times > 1 ? `×${x.times}` : ""),
+                    h("span", { class: "mf-when", title: fmtStamp(x.e.date) }, when(x)));
+                if (!open) return [row];
+                const extra = hist.length - FLOW_HIST_ROWS;
+                return [row, h("li", { class: "mf-history" },
+                    historyList(hist.slice(0, FLOW_HIST_ROWS), true, labelOf(x.role), x.e),
+                    extra > 0 ? h("a", { class: "mf-history-more", href: `#${x.cfg.slug}` },
+                        `${extra} older event${extra === 1 ? "" : "s"} on the ${coName(x.cfg)} page`) : null)];
+            };
             const tally = xs => h("span", { class: "flow-tally" }, FLOW_KINDS
                 .map(k => [k, xs.filter(x => x.kind === k).length]).filter(p => p[1])
                 .flatMap(([k, c], i) => [i ? " · " : "", h("b", { style: `color:${FLOW_COLOR[k]}` }, String(c)), ` ${FLOW_LABEL[k]}`]));
@@ -1593,7 +1615,7 @@
                 return [
                     h("li", { class: "flow-co" },
                         h("a", { href: `#${g.cfg.slug}`, title: `Open ${coName(g.cfg)}` }, coName(g.cfg)), tally(g.xs)),
-                    ...shown.map(rowOf),
+                    ...shown.flatMap(rowOf),
                     more,
                 ];
             })));

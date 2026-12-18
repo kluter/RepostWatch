@@ -480,11 +480,27 @@ th.sortable .sort-arrow { color: var(--accent); margin-left: 4px; font-size: 8px
 .league td.pos { color: var(--s-aqua); }
 
 /* ---- OVERVIEW ---- */
-.home-hero-lead { margin: 6px 0 44px; max-width: 1180px; }
+/* hero: the question on the left, the answers as a column of readouts on the right */
+.home-hero-lead { margin: 6px 0 52px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 380px); gap: 56px; align-items: center; }
+.hero-figs { border-left: 1px solid var(--border-2); padding-left: 32px; display: flex; flex-direction: column; }
+.hero-fig { padding: 14px 0; border-bottom: 1px solid var(--border); }
+.hero-fig:first-child { padding-top: 4px; }
+.hero-fig:last-child { border-bottom: none; padding-bottom: 4px; }
+.hero-fig-value { font: 600 40px/1 var(--f-display); letter-spacing: 0.01em; color: var(--text); font-variant-numeric: tabular-nums; }
+.hero-fig-value small { font: 700 12px var(--f-display); letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-2); margin-left: 10px; }
+.hero-fig.accent .hero-fig-value { color: var(--accent); text-shadow: 0 0 18px #3cc8ff55; }
+.hero-fig-label { font-size: 13px; line-height: 1.5; color: var(--muted); margin-top: 6px; }
+.hero-fig-label a { color: var(--text); font-weight: 600; text-decoration: none; }
+.hero-fig-label a:hover { color: var(--accent); }
+@media (max-width: 1100px) {
+    .home-hero-lead { grid-template-columns: 1fr; gap: 28px; }
+    .hero-figs { border-left: none; padding-left: 0; border-top: 1px solid var(--border-2); flex-direction: row; flex-wrap: wrap; gap: 0 28px; }
+    .hero-fig, .hero-fig:first-child, .hero-fig:last-child { flex: 1 1 170px; border-bottom: none; padding: 16px 0 0; }
+}
 .home-hero-lead .kicker { font: 700 13px var(--f-display); letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin: 0 0 14px; }
 .home-hero-lead h1 { margin: 0 0 18px; font: 700 66px/0.95 var(--f-display); letter-spacing: 0.01em; text-transform: uppercase; color: var(--text); }
 .home-hero-lead h1 em { font-style: normal; color: var(--accent); text-shadow: 0 0 28px #3cc8ff55; }
-.hero-callout { font: 400 20px/1.55 var(--f-sans); color: var(--text-2); margin: 0 0 14px; max-width: 880px; }
+.hero-callout { font: 400 19px/1.6 var(--f-sans); color: var(--text-2); margin: 0 0 14px; max-width: 760px; }
 .hero-callout b { font-weight: 600; color: var(--text); }
 .home-intro { font-size: 14.5px; line-height: 1.65; color: var(--muted); max-width: 780px; margin: 0; }
 .home-rule { display: none; }

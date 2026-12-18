@@ -1637,32 +1637,39 @@
         const topHi = rows.filter(r => r.headcount).map(r => ({ cfg: r.cfg, per: r.jobs / r.headcount * 100 }))
             .sort((a, b) => b.per - a.per)[0];
         const topFl = rows.filter(r => r.sev.flagged).sort((a, b) => b.sev.flagged - a.sev.flagged)[0];
-        const same = topHi && topFl && topHi.cfg.slug === topFl.cfg.slug;
-        const callout = same
-            ? [h("b", {}, topHi.cfg.name || topHi.cfg.slug),
-                ` is hiring hardest for its size (${Math.round(topHi.per)} open roles per 100 staff) and carries the most stale or reposted roles (${topFl.sev.flagged} flagged).`]
-            : [...(topHi ? [h("b", {}, topHi.cfg.name || topHi.cfg.slug), ` is hiring hardest for its size, ${Math.round(topHi.per)} open roles per 100 staff. `] : []),
-                ...(topFl ? [h("b", {}, topFl.cfg.name || topFl.cfg.slug), ` carries the most stale or reposted roles, ${topFl.sev.flagged} flagged.`] : [])];
         // companies whose feed has gone quiet: at most one role in, several out, over 6 weeks
         const frozen = rows.filter(r => r.A.signal === "freeze");
-        if (frozen.length) callout.push(" ", ...frozen.flatMap((r, i) => [
-            i ? (i === frozen.length - 1 ? " and " : ", ") : "",
-            h("b", {}, r.cfg.name || r.cfg.slug)]),
-            frozen.length === 1 ? " looks like a hiring freeze: hardly anything new in six weeks while roles keep closing."
-                : " look like hiring freezes: hardly anything new in six weeks while roles keep closing.");
         const reposts90 = rows.reduce((a, r) => a + r.A.reposts90, 0);
         const openAll = rows.reduce((a, r) => a + r.jobs, 0);
         const ghostAll = rows.reduce((a, r) => a + r.A.ghost, 0);
+
+        // hero: the question and how it is answered on the left, the answers as a column of
+        // readouts on the right (a big figure, what it counts, and the company where it has one)
+        const coLink = cfg => h("a", { href: `#${cfg.slug}`, title: `Open ${coName(cfg)}` }, coName(cfg));
+        const fig = (value, unit, label, co, accent) => h("div", { class: "hero-fig" + (accent ? " accent" : "") },
+            h("div", { class: "hero-fig-value" }, value, unit ? h("small", {}, unit) : null),
+            h("div", { class: "hero-fig-label" }, label, co ? [h("br"), ...[].concat(co)] : null));
+        const figs = [
+            fig(reposts90.toLocaleString("en-US"), "", "roles put back up in the last 90 days", null, true),
+            fig(ghostAll.toLocaleString("en-US"), "", `ghost roles: open ${GHOST_DAYS}+ days, never moved`),
+            topHi && fig(String(Math.round(topHi.per)), "open per 100 staff", "hiring hardest for its size", coLink(topHi.cfg)),
+            topFl && fig(String(topFl.sev.flagged), "flagged", "most stale or reposted roles", coLink(topFl.cfg)),
+            frozen.length && fig(String(frozen.length), "", frozen.length === 1
+                ? "looks like a hiring freeze: hardly anything new in six weeks while roles keep closing"
+                : "look like hiring freezes: hardly anything new in six weeks while roles keep closing",
+                frozen.flatMap((r, i) => [i ? ", " : "", coLink(r.cfg)])),
+        ].filter(Boolean);
         const hero = h("header", { class: "home-hero-lead" },
-            h("p", { class: "kicker" }, `${rows.length} companies · ${openAll.toLocaleString("en-US")} open roles · watched since July 2026`),
-            h("h1", {}, "Who keeps ", h("em", {}, "reposting"), " the same jobs?"),
-            h("p", { class: "hero-callout" },
-                "In the last 90 days, ", h("b", {}, `${reposts90} roles were put back up`), " across space, Earth-observation and defence employers, and ",
-                h("b", {}, `${ghostAll} ghost roles`), ` have sat open for ${GHOST_DAYS}+ days without ever moving. `, ...callout),
-            h("p", { class: "home-intro" },
-                "RepostWatch reads only public applicant-tracking feeds, never LinkedIn or anything behind a login. ",
-                "It polls every few hours and logs each opening, closure, repost and in-place edit, so a role that quietly ",
-                "reappears month after month, or lingers long after anyone meant to fill it, shows up here instead of blending in."));
+            h("div", { class: "home-hero-text" },
+                h("p", { class: "kicker" }, `${rows.length} companies · ${openAll.toLocaleString("en-US")} open roles · watched since July 2026`),
+                h("h1", {}, "Who keeps ", h("em", {}, "reposting"), " the same jobs?"),
+                h("p", { class: "hero-callout" },
+                    "RepostWatch follows the public job feeds of space, Earth-observation and defence employers and logs every opening, ",
+                    "closure, repost and in-place edit. A role that quietly reappears month after month, or lingers long after anyone ",
+                    "meant to fill it, shows up here instead of blending in."),
+                h("p", { class: "home-intro" },
+                    "Public applicant-tracking feeds only, never LinkedIn or anything behind a login. Polled every few hours.")),
+            h("div", { class: "hero-figs" }, figs));
 
         const league = h("section", {},
             h("div", { class: "home-cards-head" },

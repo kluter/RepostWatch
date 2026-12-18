@@ -112,6 +112,7 @@ const Charts = (() => {
             sw.className = (s.shape || shape) === "line" ? "swatch-line" : "swatch-rect";
             sw.style.background = s.color;
             key.append(sw, document.createTextNode(s.name));
+            if (s.help) { key.title = s.help; key.classList.add("has-help"); }   // explanation on hover
             lg.appendChild(key);
         }
         container.appendChild(lg);
@@ -277,6 +278,8 @@ const Charts = (() => {
     //               thin bars under the lines, one per point, centred on its t on the same time axis,
     //        onPick: t => void (click on a day), picked: ms of the day to keep marked,
     //        band: [ms, ms] shaded window, tipRows: t => [{color, value, name}] tooltip rows}
+    // series and bars may carry help: text shown when hovering their legend key.
+    // Returns {xAt: ms => px} for lining things up under the chart.
     function timeLine(container, series, opts = {}) {
         const all = series.flatMap(s => s.points);
         if (!all.length) return emptyNote(container, opts.emptyMsg || "No data yet.");
@@ -438,6 +441,9 @@ const Charts = (() => {
         });
         hit.addEventListener("pointerleave", () => { cross.setAttribute("visibility", "hidden"); hideTooltip(); });
         legend(container, bars ? [...series, { ...bars, shape: "rect" }] : series, "line");
+        // where a time sits on the drawn chart, in px from its left edge, so a caller can line
+        // things up under it (the svg is drawn at the container's width, so px are CSS px)
+        return { xAt: ms => ms <= t0 ? padL : ms >= t1 ? width - padR : x(ms) };
     }
 
     // ================= scatter =================

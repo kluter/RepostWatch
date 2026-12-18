@@ -176,7 +176,7 @@ const Charts = (() => {
         const colW = Math.min(24, band * 0.62);
         const SEG_GAP = 2;   // surface gap between stacked segments
 
-        const labelEvery = Math.ceil(categories.length / Math.floor(plotW / 52));
+        const labelEvery = Math.ceil(categories.length / Math.max(1, Math.floor(plotW / 52)));
         categories.forEach((cat, i) => {
             const x = padL + i * band + (band - colW) / 2;
             let acc = 0;

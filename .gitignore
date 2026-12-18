@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 .venv/
+
+# local test suite: never pushed
+tests/

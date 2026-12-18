@@ -448,6 +448,19 @@ def load_history(events_path: Path):
     return closes_by_lineage, closes_by_id, seed
 
 
+def pub_refreshed(old: str, new: str) -> bool:
+    """Did a posting's publish timestamp really move? Both sides must be present: a date the
+    feed stops sending (or only starts sending) is not HR republishing anything. When both
+    parse, they are compared as instants, so a format-only change ('Z' vs '+00:00', added
+    milliseconds, another offset for the same moment) is not a refresh."""
+    if not old or not new or old == new:
+        return False
+    a, b = parse_ts(old), parse_ts(new)
+    if a is not None and b is not None:
+        return a != b
+    return True
+
+
 def diff_events(company, source, prev_jobs, cur_jobs, closes_by_lineage, closes_by_id, seed, now) -> list[dict]:
     prev_by_id = {j["job_id"]: j for j in prev_jobs}
     cur_by_id = {j["job_id"]: j for j in cur_jobs}
@@ -497,7 +510,7 @@ def diff_events(company, source, prev_jobs, cur_jobs, closes_by_lineage, closes_
         else:
             prev = prev_by_id[jid]
             prev_pub = prev["published_at"]
-            if prev_pub and job["published_at"] != prev_pub:
+            if pub_refreshed(prev_pub, job["published_at"]):
                 # The observed ICEYE mechanism: the job never leaves the feed,
                 # it just gets a fresh publishedAt.
                 events.append(make_event("republished", company, source, job, now_iso,

@@ -205,13 +205,19 @@ body.home main { max-width: 1400px; }
     .brand { width: 200px; }
 }
 @media (max-width: 800px) {
-    #layout, body.home #layout { grid-template-columns: 1fr; }
+    /* minmax(0, ...): a plain 1fr column grows to its widest table; this way the tables
+       scroll inside their own .tablewrap and the page itself never scrolls sideways */
+    #layout, body.home #layout { grid-template-columns: minmax(0, 1fr); }
     #rail, #detail { position: static; height: auto; overflow: visible; border: none; border-bottom: 1px solid var(--border); grid-column: auto; }
     #rail { padding: 10px 0; }
     #rail .co-nav { flex-direction: row; flex-wrap: wrap; }
     .side-intro { display: none; }
     .brand { width: auto; }
     main { padding: 22px 16px 64px; }
+    .nav-main { padding: 0 12px; }   /* the 24px gutters pushed the GitHub icon off a 390px screen */
+    /* one column of facts: the two-column split from the 1480px rule overflows sideways here */
+    #detail { columns: auto; padding: 22px 16px 32px; }
+    #detail .side-sect { break-before: auto; margin-top: 18px; }
     #poll-meta { display: none; }
 }
 
@@ -450,9 +456,16 @@ th.sortable .sort-arrow { color: var(--accent); margin-left: 4px; font-size: 8px
     height: auto; white-space: normal; overflow: visible; padding: 0; background: var(--panel-2);
 }
 .log-history { list-style: none; margin: 0; padding: 10px 14px 12px 28px; display: flex; flex-direction: column; gap: 6px; border-left: 2px solid var(--accent); }
-.log-history li { display: grid; grid-template-columns: 124px 104px minmax(0, 1fr) auto; align-items: center; justify-items: start; column-gap: 12px; font-size: 12px; }
+.log-history li { display: grid; grid-template-columns: 124px 30px 104px minmax(0, 1fr) auto; align-items: center; justify-items: start; column-gap: 12px; font-size: 12px; }
 .log-history-date { color: var(--text-2); }
 .log-history-id { color: var(--faint); font: 11px var(--f-mono); }
+/* the same id as the line above: dimmed, so a change of id stands out */
+.log-history-id.same { opacity: 0.4; }
+/* #1, #2, ...: each time the role was put up; the ×N counters show the last number */
+.log-history-no { font: 600 11px var(--f-mono); color: var(--s-yellow); }
+.live-tag { display: inline-block; margin-right: 10px; padding: 1px 7px; border-radius: 3px; vertical-align: 1px;
+    font: 600 10px var(--f-mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--s-aqua);
+    border: 1px solid color-mix(in srgb, var(--s-aqua) 45%, transparent); background: color-mix(in srgb, var(--s-aqua) 10%, transparent); }
 .log-history-note { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; }
 
 /* lifeline: a role's whole life on one line, tracking start -> today */
@@ -483,13 +496,13 @@ th.sortable .sort-arrow { color: var(--accent); margin-left: 4px; font-size: 8px
 /* hero: the question on the left, the answers as a column of readouts on the right */
 .home-hero-lead { margin: 6px 0 52px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 380px); gap: 56px; align-items: center; }
 .hero-figs { border-left: 1px solid var(--border-2); padding-left: 32px; display: flex; flex-direction: column; }
-.hero-fig { padding: 14px 0; border-bottom: 1px solid var(--border); }
-.hero-fig:first-child { padding-top: 4px; }
-.hero-fig:last-child { border-bottom: none; padding-bottom: 4px; }
-.hero-fig-value { font: 600 40px/1 var(--f-display); letter-spacing: 0.01em; color: var(--text); font-variant-numeric: tabular-nums; }
+.hero-fig { padding: 11px 0; border-bottom: 1px solid var(--border); }
+.hero-fig:first-child { padding-top: 2px; }
+.hero-fig:last-child { border-bottom: none; padding-bottom: 2px; }
+.hero-fig-value { font: 600 36px/1 var(--f-display); letter-spacing: 0.01em; color: var(--text); font-variant-numeric: tabular-nums; }
 .hero-fig-value small { font: 700 12px var(--f-display); letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-2); margin-left: 10px; }
 .hero-fig.accent .hero-fig-value { color: var(--accent); text-shadow: 0 0 18px #3cc8ff55; }
-.hero-fig-label { font-size: 13px; line-height: 1.5; color: var(--muted); margin-top: 6px; }
+.hero-fig-label { font-size: 13px; line-height: 1.45; color: var(--muted); margin-top: 5px; }
 .hero-fig-label a { color: var(--text); font-weight: 600; text-decoration: none; }
 .hero-fig-label a:hover { color: var(--accent); }
 @media (max-width: 1100px) {
@@ -499,6 +512,9 @@ th.sortable .sort-arrow { color: var(--accent); margin-left: 4px; font-size: 8px
 }
 .home-hero-lead .kicker { font: 700 13px var(--f-display); letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); margin: 0 0 14px; }
 .home-hero-lead h1 { margin: 0 0 18px; font: 700 66px/0.95 var(--f-display); letter-spacing: 0.01em; text-transform: uppercase; color: var(--text); }
+/* two fixed lines ("who keeps reposting / the same jobs?"), never a one-word orphan; a
+   narrow screen lets each line wrap on its own */
+.home-hero-lead h1 > span { display: block; }
 .home-hero-lead h1 em { font-style: normal; color: var(--accent); text-shadow: 0 0 28px #3cc8ff55; }
 .hero-callout { font: 400 19px/1.6 var(--f-sans); color: var(--text-2); margin: 0 0 14px; max-width: 760px; }
 .hero-callout b { font-weight: 600; color: var(--text); }

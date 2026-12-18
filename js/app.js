@@ -334,9 +334,34 @@
     // history doubles as the posting's label history. `mark` (a Set of events) highlights some.
     // `live` (a Set of ATS ids in the feed right now) tags each live id once, on its newest
     // line, so a role with two copies up at once reads that way (hist is newest first).
+    // a rename nobody saw happen: the posting carries a new title or location from this line on,
+    // with no `edited` event in between (feeds relabel in place, and edits are only logged since
+    // 15 Dec 2026). The change is spelled out on the first line that shows it, common words
+    // trimmed: "title …Berlin → …Germany · location Berlin → Munich".
+    function trimCommon(a, b) {
+        let p = 0;
+        while (p < a.length && p < b.length && a[p] === b[p]) p++;
+        p = a.lastIndexOf(" ", p) + 1;                     // back to a word boundary
+        return p > 8 ? [`…${a.slice(p)}`, `…${b.slice(p)}`] : [a, b];
+    }
+    function renameNote(hv, older) {
+        if (!older || hv.type === "edited") return "";
+        const parts = [];
+        for (const f of ["title", "location"]) {
+            const a = (older[f] || "").replace(/\s+/g, " ").trim(), b = (hv[f] || "").replace(/\s+/g, " ").trim();   // spacing alone is no rename
+            if (a === b || !a || !b) continue;
+            const [x, y] = f === "title" ? trimCommon(a, b) : [a, b];
+            parts.push(`${f} ${x} → ${y}`);
+        }
+        return parts.length ? `renamed: ${parts.join(" · ")}` : "";
+    }
     const ordinal = n => n + (n % 100 >= 11 && n % 100 <= 13 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
     function historyList(hist, withId, currentLabel, mark, live) {
-        const note = hv => hv.type === "edited" ? editSummary(hv)
+        // the next older line of the same posting (same ATS id), for spotting a rename in place
+        const olderOf = i => hist.slice(i + 1).find(o => o.type !== "noted_manual" && labelOf(o) && o.job_id === hist[i].job_id);
+        const renames = hist.map((hv, i) => hv.type === "noted_manual" ? "" : renameNote(hv, olderOf(i)));
+        const note = (hv, i) => hv.type === "edited" ? editSummary(hv)
+            : renames[i] ? renames[i]
             : hv.type === "noted_manual" ? `first seen ${hv.first_seen} (${hv.source})`
             : labelOf(hv) && labelOf(hv) !== currentLabel ? `as “${labelOf(hv)}”` : "";
         const seen = new Set();
@@ -354,7 +379,8 @@
                 h("span", { class: "log-history-no", title: hv.pubNo ? `put up for the ${ordinal(hv.pubNo)} time` : "" },
                     hv.pubNo ? `#${hv.pubNo}` : ""),
                 eventChip(hv),
-                h("span", { class: "log-history-note", title: note(hv) }, note(hv)),
+                h("span", { class: "log-history-note" + (renames[i] ? " renamed" : ""),
+                    title: renames[i] ? `renamed in place some time after the posting's line below (no edit was logged then):\n${labelOf(olderOf(i))}\n→ ${labelOf(hv)}` : note(hv, i) }, note(hv, i)),
                 withId ? h("span", { class: "log-history-id" + (i && hist[i - 1].job_id === hv.job_id ? " same" : ""),
                     title: hv.job_id || "" }, liveTag(hv), hv.job_id || "") : h("span"))));
     }

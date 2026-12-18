@@ -473,6 +473,7 @@ th.sortable .sort-arrow { color: var(--accent); margin-left: 4px; font-size: 8px
     font: 600 10px var(--f-mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--s-aqua);
     border: 1px solid color-mix(in srgb, var(--s-aqua) 45%, transparent); background: color-mix(in srgb, var(--s-aqua) 10%, transparent); }
 .log-history-note { color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 100%; }
+.log-history-note.renamed { color: var(--s-violet); }   /* a rename no edit event caught, in the edit colour */
 
 /* lifeline: a role's whole life on one line, tracking start -> today */
 .lifeline { display: block; width: 100%; height: 16px; overflow: visible; }

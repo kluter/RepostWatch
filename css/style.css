@@ -229,7 +229,7 @@ body.home main { max-width: 1400px; }
     color: var(--text); margin: 0 0 14px;
 }
 #app > section > h2::before, #app > section > .sect-head h2::before,
-#app > section > .log-grid > .log-main > .sect-head h2::before, #app > section > .home-cards-head h2::before {
+#app > section > .home-cards-head h2::before {
     counter-increment: sect; content: counter(sect, decimal-leading-zero);
     font: 600 11px var(--f-mono); color: var(--accent); letter-spacing: 0; margin-right: 12px;
     padding: 2px 5px; border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); border-radius: 3px; vertical-align: 1px;
@@ -370,33 +370,35 @@ body.home main { max-width: 1400px; }
 .chip.sig-new       { --c: var(--faint); }
 .relabel { color: var(--s-violet); margin-right: 8px; cursor: help; font-size: 12px; }
 
-/* ---- SEVERITY LEGEND ---- a row of four filters between a table's heading and the table,
-   so the table gets the full width. (DOM order is heading+table, then legend; `display:
-   contents` on the wrapper lets flex `order` slot the legend in between.) */
-.log-grid { display: flex; flex-direction: column; }
-.log-main { display: contents; }
-.log-main > .sect-head { order: 0; }
-.log-legend { order: 1; min-width: 0; display: flex; align-items: stretch; margin: 0 0 18px; }
-.log-main > :not(.sect-head) { order: 2; }
-.log-legend-title {
-    flex: 0 0 auto; display: flex; align-items: center; padding-right: 18px;
-    font: 700 11px var(--f-display); letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted);
-    writing-mode: vertical-rl; transform: rotate(180deg); border-right: none;
-}
-.log-legend-pills { flex: 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+/* ---- SEVERITY STRIP ---- a row of four filters between the roles heading and the table, so
+   the table gets the full width. The table's own Severity column names what it counts. */
+.log-legend { min-width: 0; margin: 0 0 18px; }
+.log-legend-pills { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .sev-pill {
     display: flex; align-items: center; gap: 14px; padding: 10px 16px;
     border-left: 1px solid var(--border); border-top: 2px solid transparent; cursor: pointer;
     transition: background .12s, border-color .12s;
 }
+.sev-pill:first-child { border-left-color: transparent; }
 .sev-pill:hover { background: var(--raise); }
 .sev-pill.active { border-top-color: var(--accent); background: var(--raise); }
 .sev-pill b { font: 600 36px/1 var(--f-display); color: var(--text); min-width: 44px; font-variant-numeric: tabular-nums; }
 .sev-rule { font: 11px var(--f-mono); color: var(--muted); margin-top: 5px; }
 @media (max-width: 900px) {
     .log-legend-pills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .log-legend-title { display: none; }
 }
+
+/* ---- ROLES ---- one table, three views (open / reposted / closed), and the page's clock */
+.roles .sect-head { flex-wrap: wrap; row-gap: 10px; }
+.role-views button { display: inline-flex; align-items: baseline; gap: 8px; padding: 4px 12px; }
+.role-views button b { font-weight: 600; color: var(--text-2); }
+.role-views button.active b { color: inherit; }
+.roles .flow-daypill { height: 26px; }
+.roles-empty { margin: 18px 0 0; }
+.mini-btn.on { color: var(--accent); border-color: var(--accent); }
+/* rows that changed inside the picked days carry a bar on their left edge */
+.log-table tr.in-win > td:first-child { box-shadow: inset 2px 0 0 var(--accent); }
+.log-table td.ll-cell { padding-top: 0; padding-bottom: 0; }
 
 /* ---- CONTROLS ---- */
 .mini-btn {
@@ -439,8 +441,8 @@ th.sortable { cursor: pointer; user-select: none; }
 th.sortable:hover { color: var(--text); }
 th.sortable .sort-arrow { color: var(--accent); margin-left: 4px; font-size: 8px; }
 
-/* fixed-layout tables (open / closed / republished): fixed row height, so paging never jumps */
-.log-table { table-layout: fixed; min-width: 860px; }
+/* fixed-layout tables (open / reposted / closed): fixed row height, so paging never jumps */
+.log-table { table-layout: fixed; min-width: 1000px; }   /* the lifeline column needs room */
 .log-table th, .log-table td { overflow: hidden; text-overflow: ellipsis; }
 .log-table td.wrap { white-space: nowrap; min-width: 0; }
 .log-table tbody td { height: 36px; }
@@ -641,3 +643,15 @@ button.mf-times:hover, .move-feed li.open button.mf-times { text-decoration: und
 .legend .key.has-help:hover { color: var(--text); }
 .flow-chart .legend { justify-content: center; margin-top: 18px; }
 .flow-chart svg { user-select: none; }   /* dragging across the chart selects days, not text */
+
+/* time to close: one strip under the lifespan scatter, a count and bin under each segment */
+.close-strip { margin-top: 28px; }
+.close-strip-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; margin-bottom: 10px; }
+.close-strip-head h3 { margin: 0; font: 600 15px var(--f-sans); color: var(--text); }
+.close-strip-head .caption { font-size: 12px; }
+.close-median { margin-left: auto; font: 11px var(--f-mono); color: var(--muted); }
+.close-median b { font: 600 20px/1 var(--f-display); color: var(--text); }
+.sevbar-seg.quick { background: color-mix(in srgb, var(--st-good) 55%, transparent); }
+.close-strip-keys { display: flex; gap: 2px; margin-top: 8px; font: 11px var(--f-mono); color: var(--muted); }
+.close-strip-keys span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.close-strip-keys b { color: var(--text); font-weight: 600; }

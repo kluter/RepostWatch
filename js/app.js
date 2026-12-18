@@ -78,28 +78,25 @@
     let cache = {};        // slug -> {state, events}
     let geocache = { locations: {} };
     let polledAt = null;   // bot's last run time (index.json polled_at) — proves the scraper is live
+    // the company page's roles section: one table, three views, shared filters
+    let roleView = "open";    // "open" | "reposted" | "closed"
     let logQuery = "";
     let logSev = new Set();   // active severity filters (empty = show all)
-    let logPage = 0;          // current page in the event log
+    let logPage = 0;          // current page
     let logSize = 10;         // rows per page; toggles 10 <-> 25
-    let logOpen = new Set();   // job_ids whose per-listing history is expanded inline
-    let closedQuery = "";
-    let closedPage = 0;
-    let closedSev = new Set();
-    let closedSize = 10;
-    let repQuery = "";
-    let repPage = 0;
-    let repSize = 10;
-    let repOpen = new Set();   // lineage_keys whose repost/id history is expanded inline
+    let logOpen = new Set();   // rows whose history is expanded inline (job ids, role keys, close events)
+    let asOf = null;          // the page's clock: null = today, or {from, to} UTC day numbers picked on the timeline
+    let onlyChanged = false;  // with a picked day: only rows that changed then
     // rows are a fixed height (see .log-table tbody td in the CSS) so every page is the same
     // height and the Prev/Next pager never moves — and no scrollbar. This reserves a full
     // page of height via min-height, so a short last page doesn't pull the pager up.
     const ROW_H = 32, HEAD_H = 30;                       // must match the CSS row / header height
     const bodyHeight = n => `${HEAD_H + n * ROW_H}px`;
-    const defaultSort = () => ({ col: 5, dir: -1 });   // 5 = Published, newest first
+    const defaultSort = () => ({ col: 6, dir: -1 });   // 6 = Published, newest first
     let logSort = defaultSort();
     const resetLogState = () => {
-        logQuery = ""; logSev = new Set(); logPage = 0; logSize = 10; logOpen = new Set(); logSort = defaultSort();
+        roleView = "open"; logQuery = ""; logSev = new Set(); logPage = 0; logSize = 10; logOpen = new Set(); logSort = defaultSort();
+        asOf = null; onlyChanged = false;
     };
     const cap = s => s ? s[0].toUpperCase() + s.slice(1) : s;
 
@@ -239,11 +236,9 @@
         for (const x of list) counts[sevOf(x)]++;
         return counts;
     };
-    // severity legend column, also a filter: toggle a pill to constrain the adjacent
-    // table to that severity (multiple active); onToggle re-renders that table.
+    // severity strip, also a filter: toggle a pill to constrain the table under it
     function severityLegend(counts, activeSet, onToggle) {
-        return h("div", { class: "log-legend" },
-            h("div", { class: "log-legend-title" }, "Repost severity"),
+        return h("div", { class: "log-legend", title: "Repost severity: click to filter the table (several at once)" },
             h("div", { class: "log-legend-pills" },
                 SEV.map(s => {
                     const pill = h("div", {
@@ -272,35 +267,39 @@
     }
 
     const SEV_RANK = { fresh: 1, aging: 2, stale: 3, flagged: 4 };
+    const LL_W = 160, LL_H = 16;   // lifeline size (see lifeline())
     // open-roles roster columns; a row is { j: current job, ev: its latest event, sev, history, prior, ghost }
     const LOG_COLS = [
         { label: "Observed",  w: 140, val: r => r.ev.date || "",                  defDir: -1 },
         { label: "Type",      w: 104, val: r => r.ev.kind || r.ev.type,           defDir: 1 },
         { label: "Title",     w: 0,   val: r => (r.j.title || "").toLowerCase(),  defDir: 1 },
         { label: "Location",  w: 140, val: r => r.j.location || "",               defDir: 1 },
+        { label: "Lifeline",  w: LL_W + 20, val: r => r.role.publishes || 0,  defDir: -1,
+            help: "the role's whole life since tracking began; click to sort by times posted" },
         { label: "Severity",  w: 104,  val: r => SEV_RANK[r.sev] || 0,             defDir: -1 },
         { label: "Published", w: 116, val: r => r.j.published_at || "",          defDir: -1 },
         { label: "ATS id",    w: 96,  val: r => r.j.job_id || "",                 defDir: 1 },
     ];
 
     // Renders an already-sorted, already-paged list of roster rows. Sorting and paging live in
-    // refreshLog so a header click stays local (no full re-render). Title, location and link come
+    // refreshRoles so a header click stays local (no full re-render). Title, location and link come
     // from the CURRENT feed snapshot (postings get relabelled in place), the type and observed
     // time from the posting's latest event. A posting with more than one event gets a caret
     // that expands its history inline.
-    function logTable(rows, onSort, onToggle, heightPx) {
+    // `extra.lifelineCell(role)` draws the lifeline cell; `extra.marks(history)` picks history lines to highlight
+    function logTable(rows, onSort, onToggle, heightPx, extra) {
         const head = LOG_COLS.map((c, i) => h("th", {
-            class: "sortable",
+            class: "sortable", title: c.help || null,
             onclick: () => onSort(i),
         }, c.label, logSort.col === i ? h("span", { class: "sort-arrow" }, logSort.dir === 1 ? "▲" : "▼") : null));
         const body = [];
-        for (const { j, ev, sev, history, prior, ghost } of rows) {
+        for (const { j, ev, sev, history, prior, ghost, role, changed } of rows) {
             const expandable = (history || []).length > 1;
             const open = expandable && logOpen.has(j.job_id);
             const toggle = expandable
                 ? rowToggle(open, `Show history (${history.length} events)`, () => onToggle(j.job_id))
                 : h("span", { class: "row-toggle-gap" });
-            body.push(h("tr", { class: expandable ? "has-history" : "" },
+            body.push(h("tr", { class: (expandable ? "has-history" : "") + (changed ? " in-win" : "") },
                 h("td", { class: "dt" }, fmtStamp(ev.date)),
                 h("td", {}, eventChip(ev)),
                 h("td", { class: "wrap", title: [j.title, ...prior.map(l => `was: ${l}`)].join("\n") },
@@ -309,15 +308,16 @@
                     ghost ? h("span", { class: "chip ghost", title: `listed ${GHOST_DAYS}+ days, never closed or reposted` }, "ghost") : null,
                     jobLink(j)),
                 h("td", { title: j.location || "" }, j.location || ""),
+                extra.lifelineCell(role),
                 h("td", {}, sev ? chip(`sev-${sev}`, sev) : ""),
                 h("td", { class: "dt", title: `published ${fmtPublished(j.published_at)}` }, fmtDate(j.published_at)),
                 atsIdCell(j.job_id)));
-            if (open) body.push(historyRow(LOG_COLS.length, history, false, labelOf(j)));   // one posting: its id is the row's
+            if (open) body.push(historyRow(LOG_COLS.length, history, false, labelOf(j), null, extra.marks(history)));   // one posting: its id is the row's
         }
         return fixedTable(LOG_COLS, head, body, heightPx);
     }
 
-    // ---- shared table / paging pieces (event log, republished, closed, coming and going) ----
+    // ---- shared table / paging pieces (roles section, coming and going) ----
     const atsIdCell = id => h("td", { class: "ats-id", title: id || "" }, id || "");
 
     function rowToggle(open, showTitle, onToggle) {
@@ -359,8 +359,8 @@
                     title: hv.job_id || "" }, liveTag(hv), hv.job_id || "") : h("span"))));
     }
     // the same, as an expanded row under a table row
-    function historyRow(colspan, hist, withId, currentLabel, live) {
-        return h("tr", { class: "log-detail-row" }, h("td", { colspan }, historyList(hist, withId, currentLabel, null, live)));
+    function historyRow(colspan, hist, withId, currentLabel, live, mark) {
+        return h("tr", { class: "log-detail-row" }, h("td", { colspan }, historyList(hist, withId, currentLabel, mark, live)));
     }
 
     // fixed-layout table; cols carry pixel widths (w: 0 = flexible). minHeight reserves a full
@@ -403,10 +403,10 @@
     // league table, so every view agrees on identity, ages and repost counts.
     // =====================================================================================
 
-    // How a republish happened. All three are reposts (HR touched the posting); the kind
+    // How a repost happened. All three are reposts (HR touched the posting); the kind
     // only says how.
     const REPOST_KINDS = {
-        relisted: "unlisted, then put back up under the same ATS id",
+        relisted: "unlisted, then reposted under the same ATS id",
         refreshed: "publish date refreshed while it stayed listed",
         "new id": "closed, then posted again under a new ATS id",
     };
@@ -421,8 +421,8 @@
     // Display-only normalisation; the log on disk is append-only and never rewritten.
     //  - order by observation time (a union merge or a backdated manual line can land out of order)
     //  - an older poller filed a posting that came back >60 days after closing as `initialized`
-    //    (a baseline straggler). We watched it close and return, so it is a republish.
-    //  - tag each republish with its kind (relisted / refreshed / new id). Until 2026-12-15 the
+    //    (a baseline straggler). We watched it close and return, so it is a repost.
+    //  - tag each repost with its kind (relisted / refreshed / new id). Until 2026-12-15 the
     //    poller also filed a posting that came back under its OWN id as `new_job_id`; an earlier
     //    close of that same id marks those, so they read as relisted.
     function normalizeEvents(events) {
@@ -621,7 +621,7 @@
             headcount: lastHc ? lastHc.value : null, lastHc,
             medianClose: median(closes.map(daysListed)),
             reposts90: events.filter(e => e.type === "republished" && within(e, 90)).length,
-            // distinct roles behind those reposts: a role put back up three times counts once
+            // distinct roles behind those reposts: a role reposted three times counts once
             repostRoles90: new Set(events.filter(e => e.type === "republished" && within(e, 90)).map(e => idx.ofEvent(e))).size,
             ghost: jobs.filter(isGhost).length,
         };
@@ -659,7 +659,6 @@
     // Listed periods are bars (one per posting; a gap is time off the feed); a tall accent tick
     // is a repost (relisted / new id), a short accent tick a refreshed date, red a close, violet
     // an in-place edit. Roles listed before tracking began start at the left edge.
-    const LL_W = 160, LL_H = 16;
     function lifeline(role, t0, t1) {
         const x = t => Math.max(0, Math.min(LL_W, ((t - t0) / (t1 - t0 || 1)) * LL_W));
         const svg = svgEl("svg", { class: "lifeline", viewBox: `0 0 ${LL_W} ${LL_H}`, preserveAspectRatio: "none" });
@@ -691,7 +690,7 @@
             else svgEl("line", { class: cls, x1: cx.toFixed(1), x2: cx.toFixed(1), y1: LL_H / 2 - half, y2: LL_H / 2 + half }, svg);
         }
         svgEl("title", {}, svg).textContent =
-            `${role.publishes}× posted · listed ${bars.length} time${bars.length === 1 ? "" : "s"} · ${fmtDate(new Date(t0).toISOString())} → today`;
+            `${role.publishes}× posted · listed ${bars.length} time${bars.length === 1 ? "" : "s"} · ${fmtDate(new Date(t0).toISOString())} → ${Date.now() - t1 < DAY_MS ? "today" : fmtDate(new Date(t1 - 1).toISOString())}`;
         return svg;
     }
 
@@ -786,15 +785,15 @@
     }
     function eventChip(ev) {
         if (ev.type === "republished")
-            return h("span", { class: "chip republished", title: `republished: ${REPOST_KINDS[ev.kind] || "posted again"}` },
-                ev.kind || "republished");
+            return h("span", { class: "chip republished", title: `reposted: ${REPOST_KINDS[ev.kind] || "posted again"}` },
+                ev.kind || "reposted");
         if (ev.type === "edited") return h("span", { class: "chip edited", title: editSummary(ev) }, "edited");
         return chip(ev.type);
     }
 
     // ---- the tag key: each pill, a tiny lifeline of what happened, and a few words ----
     // The glyphs use the lifeline's own marks (bar = listed, gap = off the feed, tall accent tick
-    // = put back up, short accent tick = date moved, red = taken down, violet = edited), so the
+    // = reposted, short accent tick = date moved, red = taken down, violet = edited), so the
     // key also teaches how to read the lifelines on the company pages.
     const GLYPHS = {   // [bars [x1, x2, dashed?], ticks [class, x, half-height]] on a 48 x 12 box
         opened:      [[[16, 48]], []],
@@ -838,7 +837,7 @@
         [chip("opened"), "opened", "first time up"],
         [chip("initialized"), "initialized", "already up when tracking began"],
         [repostPill("refreshed"), "refreshed", "never came down, date moved to look new"],
-        [repostPill("relisted"), "relisted", "taken down, the same ad put back"],
+        [repostPill("relisted"), "relisted", "taken down, the same ad reposted"],
         [repostPill("new id"), "new id", "taken down, posted again as a new ad"],
         [eventChip({ type: "edited" }), "edited", "changed in place"],
         [chip("closed"), "closed", "taken down"],
@@ -900,17 +899,20 @@
             h("dl", { class: "side-facts" }, derived.map(([k, v, help]) => factRow(k, v, help))));
     }
 
-    // monthly in/out of the feed for the momentum chart (last 12 months of observations)
-    function monthlyFlow(A) {
-        const inM = new Map(), outM = new Map();
+    // weekly in/out of the feed for the momentum chart: every week (Monday start) since tracking
+    // began, empty weeks included, so a quiet stretch shows as a gap rather than vanishing
+    function weeklyFlow(A) {
+        const inW = new Map(), outW = new Map();
         for (const e of A.events) {
             if (!e.date) continue;
-            const m = monthKey(e.date);
-            if (A.arrives(e)) inM.set(m, (inM.get(m) || 0) + 1);
-            else if (e.type === "closed") outM.set(m, (outM.get(m) || 0) + 1);
+            const w = weekStart(e.date);
+            if (A.arrives(e)) inW.set(w, (inW.get(w) || 0) + 1);
+            else if (e.type === "closed") outW.set(w, (outW.get(w) || 0) + 1);
         }
-        const months = monthRange([...inM.keys(), ...outM.keys()].map(m => ({ published_at: m })));
-        return { months, opened: months.map(m => inM.get(m) || 0), closed: months.map(m => outM.get(m) || 0) };
+        const weeks = [];
+        if (A.seed) for (let t = Date.parse(weekStart(A.seed) + "T00:00:00Z"); t <= Date.now(); t += 7 * DAY_MS)
+            weeks.push(new Date(t).toISOString().slice(0, 10));
+        return { weeks, came: weeks.map(w => inW.get(w) || 0), left: weeks.map(w => outW.get(w) || 0) };
     }
 
     function renderCompany(slug, A) {
@@ -922,9 +924,6 @@
         const edits = events.filter(e => e.type === "edited").length;
         const lastHc = A.lastHc;
         const nowMs = Date.now();
-
-        // click a pill to filter the open-roles table to that severity (multiple active)
-        const logLegend = severityLegend(A.sev, logSev, () => { logPage = 0; refreshLog(); });
 
         const meta = document.getElementById("poll-meta");
         const ranAt = polledAt ? `${fmtStamp(polledAt)} ${zoneLabel()}` : "";
@@ -946,9 +945,9 @@
             `${name} lists `, h("b", {}, `${state.job_count} open role${state.job_count === 1 ? "" : "s"}`), ". ",
             A.seed ? `Since ${fmtLong(A.seed)} it has ` : "It has ",
             republishes.length
-                ? [`put roles back up `, h("em", {}, `${republishes.length} time${republishes.length === 1 ? "" : "s"}`),
+                ? [`reposted roles `, h("em", {}, `${republishes.length} time${republishes.length === 1 ? "" : "s"}`),
                     topKind ? `, ${Object.keys(kindTotals).length > 1 ? "mostly " : ""}${HOW[topKind[0]] || topKind[0]}` : "", ", "]
-                : "not put a single role back up, ",
+                : "not reposted a single role, ",
             edits ? `edited ${edits} in place and closed ${closedN}.` : `and closed ${closedN}.`,
             A.ghost ? [" ", h("b", {}, `${A.ghost} ghost role${A.ghost === 1 ? "" : "s"}`), ` ha${A.ghost === 1 ? "s" : "ve"} sat open for ${GHOST_DAYS}+ days without ever moving.`] : "");
         const head = h("header", { class: "co-head" }, h("h1", {}, name), dek);
@@ -957,8 +956,8 @@
         const tiles = h("div", { id: "tiles" },
             tile(state.job_count, "open roles", A.signal !== "new" ? `+${A.opened30} / −${A.closed30} in 30 days` : null, false,
                 "Positions currently listed in the company's public feed."),
-            tile(republishes.length, "republished", kindsText(kindTotals) || "none observed", true,
-                "Times HR put a role back up since tracking began: relisted under the same id, refreshed publish date, or reposted under a new id."),
+            tile(republishes.length, "reposted", kindsText(kindTotals) || "none observed", true,
+                "Times HR reposted a role since tracking began: relisted under the same id, refreshed publish date, or posted again under a new id."),
             tile(edits, "edited in place", `${events.length} events since ${A.seed ? fmtDate(A.seed) : "n/a"}`, false,
                 "Postings changed without closing: title, location, workplace type or description. The event count covers every line in the log."),
             lastHc ? tile(lastHc.value.toLocaleString("en-US"), "headcount",
@@ -976,7 +975,7 @@
         const perMonth = months.map(m => jobs.filter(j => monthKey(j.published_at) === m).length);
         const hasDepts = jobs.some(j => deptOf(cfg, j));
         const gridNow = h("div", { class: "chart-grid" },
-            card("Postings published per month", "Publish dates of currently listed roles. Republishing refreshes the date.",
+            card("Postings published per month", "Publish dates of currently listed roles. A refresh repost moves the date.",
                 p => Charts.columns(p, months, [{ name: "postings", color: C.blue, values: perMonth }],
                     { catLabel: monthLabel, catTitle: monthTitle })),
             card("Open roles by department", "currently listed",
@@ -986,7 +985,7 @@
             card("Open roles by location", "primary location of currently listed roles",
                 p => Charts.barsH(p, countBy(jobs, j => j.location, 10), { color: C.aqua, unit: "roles" })));
 
-        // --- over time ---
+        // --- open roles per day (feeds the timeline under the hero) ---
         const oot = openOverTime(events);
         // A stable roster still tells a story: carry the current count forward to today so it
         // draws a flat line to the present instead of stopping dead at the last change.
@@ -995,115 +994,22 @@
             const last = oot[oot.length - 1];
             if (+today > +last.t) oot.push({ t: today, v: last.v });
         }
-        const weekCounts = new Map();            // "week|type" -> count, one pass over the log
-        for (const e of events) {
-            if (!CHANGE_TYPES.includes(e.type)) continue;
-            const k = `${weekStart(e.date)}|${e.type}`;
-            weekCounts.set(k, (weekCounts.get(k) || 0) + 1);
-        }
-        const weeks = [...new Set([...weekCounts.keys()].map(k => k.split("|")[0]))].sort().slice(-16);
-        const wkSeries = [
-            { name: "opened", color: C.aqua },
-            { name: "republished", color: C.yellow },
-            { name: "edited", color: C.violet },
-            { name: "closed", color: C.red },
-        ].map(s => ({ ...s, values: weeks.map(w => weekCounts.get(`${w}|${s.name}`) || 0) }));
-
-        const gridTime = h("div", { class: "chart-grid" },
-            card("Open roles over time", "replayed from the event log, carried forward to today",
-                p => oot.length < 2
-                    ? Charts.emptyNote(p, `${oot.length} data point so far (${state.job_count} open roles). The line fills in once tracking spans a day.`)
-                    : Charts.timeLine(p, [{ name: "open roles", color: C.blue, points: oot }], { area: true, zeroBase: false })),
-            card("Events per week", "Stacked by type. Initial import excluded.",
-                p => Charts.columns(p, weeks, wkSeries,
-                    { emptyMsg: "No post-import events yet. Fills in as the polls observe changes." })),
-            card("Time to close", "how long roles stayed listed before they closed, counted from first sighting (reposts don't restart the clock)",
-                p => {
-                    const closes = events.filter(e => e.type === "closed" && e.date);
-                    if (closes.length < 3)
-                        return Charts.emptyNote(p, closes.length
-                            ? `Only ${closes.length} closed role${closes.length === 1 ? "" : "s"} so far; the spread fills in as more close.`
-                            : "No roles have closed since tracking began.");
-                    const bins = [["<1mo", 30], ["1-2mo", 60], ["2-3mo", 90], ["3-6mo", 180], ["6mo+", Infinity]];
-                    const counts = bins.map(() => 0);
-                    for (const e of closes) counts[bins.findIndex(([, max]) => A.daysListed(e) < max)]++;
-                    return Charts.columns(p, bins.map(([lab]) => lab), [{ name: "roles", color: C.blue, values: counts }]);
-                }));
-
-        // --- hiring momentum --- (full width: monthly in vs out of the feed, net marked)
-        const flow = monthlyFlow(A);
+        // --- hiring momentum --- (full width: weekly in vs out of the feed, net marked). Weekly,
+        // like the timeline above it; it also stands in for the old "events per week" chart (the
+        // timeline's tooltip has each day's counts by type, edits and refreshes included).
+        const flow = weeklyFlow(A);
+        const weekLabel = w => fmtLong(w + "T00:00:00Z").slice(0, -5);
+        const weekTitle = w => `week of ${fmtLong(w + "T00:00:00Z")}${w === flow.weeks[flow.weeks.length - 1] ? " (so far)" : ""}`;
         const momentumPlot = h("div", { class: "plot" });
         const momentumCard = h("div", { class: "pcard" },
             h("div", { class: "pcard-head" }, signalChip(A.signal)),
             h("p", { class: "caption" },
-                `Roles coming into the feed (new, or back after a close) above the line, roles leaving it below, per month; the tick marks the net. Last 30 days: +${A.opened30} / −${A.closed30}.`),
+                `Roles coming into the feed (new, or reposted after a close) above the line, roles leaving it below, per week; the tick marks the net. Last 30 days: +${A.opened30} / −${A.closed30}.`),
             momentumPlot);
-        momentumCard._render = () => Charts.diverging(momentumPlot, flow.months,
-            { name: "came in", color: C.aqua, values: flow.opened },
-            { name: "left", color: C.red, values: flow.closed },
-            { catLabel: monthLabel, catTitle: monthTitle, emptyMsg: "No movement observed yet." });
-
-        // --- republished roles --- (the flagship view; only shown once there is data)
-        const repeats = [...A.roles.values()].filter(r => r.reposts > 0)
-            .sort((a, b) => b.reposts - a.reposts || (a.title || "").localeCompare(b.title || ""));
-        let repSection = null;
-        if (repeats.length) {
-            // every lifeline shares one time axis: tracking start -> today
-            const llStart = Date.parse(A.seed) || nowMs - 180 * DAY_MS;
-            const liveIds = new Set(A.jobs.map(j => j.job_id));   // ids in the feed now, tagged in histories
-            const REP_COLS = [
-                { label: "Role", w: 0 }, { label: "Location", w: 110 }, { label: "Lifeline", w: LL_W + 20 }, { label: "Posted", w: 76 },
-                { label: "How", w: 150 }, { label: "Cadence", w: 96 },
-                { label: "First seen", w: 106 }, { label: "Status", w: 92 },
-            ];
-            const repMatch = r => {
-                const q = repQuery.trim().toLowerCase();
-                return !q || r.events.some(e => `${e.title || ""} ${e.location || ""} ${e.job_id || ""}`.toLowerCase().includes(q))
-                    || `${r.title} ${r.location}`.toLowerCase().includes(q);
-            };
-            const repBody = h("div");
-            const repPager = h("div");
-            const repControls = h("span", { class: "log-controls" });
-            const refreshRep = () => {
-                const filtered = repeats.filter(repMatch);
-                const pg = pageOf(filtered, repPage, repSize);
-                repPage = pg.page;
-                repBody.replaceChildren(fixedTable(REP_COLS, plainHead(REP_COLS), pg.shown.flatMap(r => {
-                    const hist = r.events;
-                    const open = repOpen.has(r.key);
-                    const toggle = rowToggle(open, `Show posting history (${hist.length} events)`,
-                        () => { repOpen.has(r.key) ? repOpen.delete(r.key) : repOpen.add(r.key); refreshRep(); });
-                    const isOpen = A.openRoleKeys.has(r.key);
-                    const cad = A.cadence(r);
-                    const rows = [h("tr", { class: "has-history" },
-                        h("td", { class: "wrap", title: r.title || "" }, toggle, r.title),
-                        h("td", { title: r.location || "" }, r.location || ""),
-                        h("td", { class: "ll-cell" }, lifeline(r, llStart, nowMs)),
-                        h("td", { class: "num", title: "times put up: the numbered lines of its history" }, `${r.publishes}×`),
-                        h("td", { title: Object.keys(r.kinds).map(k => `${k}: ${REPOST_KINDS[k]}`).join("\n") }, kindsText(r.kinds)),
-                        h("td", { class: "num", title: cad ? `put back up about every ${cad} days` : "needs two reposts to tell" },
-                            cad ? `~${cad}d` : ""),
-                        h("td", { class: "dt" }, fmtDate(MIN_DAY(r.first, r.noted))),
-                        h("td", {}, chip(isOpen ? "opened" : "closed", isOpen ? "open" : "closed")))];
-                    if (open) rows.push(historyRow(REP_COLS.length, hist, true, labelOf(r), liveIds));   // a role may span several ids
-                    return rows;
-                }), bodyHeight(Math.min(repSize, filtered.length))));
-                repControls.replaceChildren(...present([
-                    sizeToggle(repSize, filtered.length, n => { repSize = n; repPage = 0; refreshRep(); })]));
-                repPager.replaceChildren(...present([
-                    pager(repPage, pg.pages, repSize, filtered.length, p => { repPage = p; refreshRep(); })]));
-            };
-            const repSearch = h("input", {
-                class: "log-search", type: "search", placeholder: "Filter republished roles…",
-                value: repQuery, "aria-label": "Filter republished roles",
-                oninput: e => { repQuery = e.target.value; repPage = 0; refreshRep(); },
-            });
-            refreshRep();
-            repSection = h("section", {},
-                h("div", { class: "sect-head" }, h("h2", {}, "Republished roles"), repSearch, repControls),
-                repBody,
-                repPager);
-        }
+        momentumCard._render = () => Charts.diverging(momentumPlot, flow.weeks,
+            { name: "came in", color: C.aqua, values: flow.came },
+            { name: "left", color: C.red, values: flow.left },
+            { catLabel: weekLabel, catTitle: weekTitle, emptyMsg: "No movement observed yet." });
 
         // every title + location a posting ever carried, keyed by job id, so a search matches a role
         // by ANY label it has had. Companies relabel postings in place (the founding example: an
@@ -1114,144 +1020,292 @@
         for (const e of events) if (e.job_id) addText(e.job_id, `${e.title || ""} ${e.location || ""} ${e.job_id}`);
         for (const j of jobs) addText(j.job_id, `${j.title || ""} ${j.location || ""}`);
 
-        // --- open roles --- (the live roster: one row per posting in the feed, labelled as it
-        // reads NOW, with the type of its latest event; the full lifecycle of that listing,
-        // closures, reopens and edits included, expands inline)
-        const rosterRows = jobs.map(j => {
-            const p = A.postings.get(j.job_id);
-            const history = p ? p.events : [];
-            const ev = history.find(e => e.type !== "closed") || { type: "initialized", date: state.fetched_at };
-            const prior = (p ? p.labels : []).filter(l => l !== labelOf(j));
-            return { j, ev, history, prior, sev: A.jobSev(j), ghost: A.isGhost(j) };
-        });
-        const matchQuery = r => {
-            const q = logQuery.trim().toLowerCase();
-            if (!q) return true;
-            return (r.j.title || "").toLowerCase().includes(q)
+        // ---- the page's clock ---- `asOf` is null (today) or a day / span picked on the timeline.
+        // The roles section then shows the board as it stood at the end of that day (the event log
+        // is replayed up to it), lifelines stop there, and changes inside the picked days are marked.
+        const tEnd = () => asOf ? Math.min((asOf.to + 1) * DAY_MS, nowMs) : nowMs;
+        const before = (e, t) => !e.date || Date.parse(e.date) < t;
+        const inWin = e => !!asOf && !!e.date && Date.parse(e.date) >= asOf.from * DAY_MS && Date.parse(e.date) < tEnd();
+        const dayLabel = d => fmtLong(new Date(d * DAY_MS).toISOString());
+        const asOfLabel = () => !asOf ? "" : asOf.from === asOf.to ? dayLabel(asOf.from)
+            : `${dayLabel(asOf.from)} to ${dayLabel(asOf.to)}`;
+        // postings in the feed at time t: each one as its latest snapshot (events carry the whole
+        // posting: title, location, publish date, link), so a relabelled role reads as it did then
+        const rosterAt = t => {
+            const live = new Map();
+            for (const e of events) {                      // oldest first (normalizeEvents)
+                if (!e.job_id || !e.date || !LIFECYCLE_TYPES.includes(e.type)) continue;
+                if (Date.parse(e.date) >= t) break;
+                if (e.type === "closed") live.delete(e.job_id);
+                else live.set(e.job_id, e);
+            }
+            return [...live.values()];
+        };
+        // a role as it stood at time t: only what had happened by then
+        const roleAt = (r, t) => {
+            if (!asOf) return r;
+            const evs = r.events.filter(e => before(e, t));
+            const reps = evs.filter(e => e.type === "republished");
+            const kinds = {};
+            for (const e of reps) kinds[e.kind] = (kinds[e.kind] || 0) + 1;
+            const first = evs.filter(e => e.type !== "closed" && e.type !== "noted_manual")
+                .reduce((m, e) => MIN_DAY(m, e.published_at || e.date), "");
+            return { ...r, events: evs, reposts: reps.length, repostEvents: reps, kinds, first,
+                publishes: evs.filter(e => PUBLISH_TYPES.has(e.type)).length,
+                lastDate: (evs.find(e => e.type !== "noted_manual") || {}).date || "" };
+        };
+
+        // ---- one roles section, three views ---- open postings, roles that were reposted, and
+        // postings that closed. They share one search, one severity filter, one pager and one key,
+        // and every row carries its role's lifeline on the same time axis (tracking start to the
+        // page's clock), so the key explains everything on screen.
+        const llStart = Date.parse(A.seed) || nowMs - 180 * DAY_MS;
+        const liveNow = new Set(jobs.map(j => j.job_id));
+        // severity a role had WHEN IT CLOSED (how long it had been listed since first sighting,
+        // not "now"); fixed per event, so computed once
+        const closedAll = events.filter(e => e.type === "closed")
+            .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+        const closedSevMap = new Map(closedAll.map(ev =>
+            [ev, sevByDays(A.daysListed(ev), A.repostsBefore(ev.job_id, ev.date))]));
+
+        // rows for all three views at the page's clock; rebuilt only when the clock moves
+        let base = null;
+        const buildBase = () => {
+            const t = tEnd(), tIso = new Date(t).toISOString();
+            const roster = asOf ? rosterAt(t) : jobs;
+            const roleCache = new Map();
+            const roleT = r => roleCache.get(r) || (roleCache.set(r, roleAt(r, t)), roleCache.get(r));
+            const open = roster.map(j => {
+                const p = A.postings.get(j.job_id);
+                const history = (p ? p.events : []).filter(e => before(e, t));
+                const ev = history.find(e => e.type !== "closed") || { type: "initialized", date: state.fetched_at };
+                const prior = [...new Set(history.map(labelOf).filter(Boolean))].filter(l => l !== labelOf(j));
+                let sev, ghost;
+                if (!asOf) { sev = A.jobSev(j); ghost = A.isGhost(j); }
+                else {
+                    const age = ageDays(A.postingStart(j.job_id) || j.published_at, t);
+                    const reps = A.repostsBefore(j.job_id, tIso);
+                    sev = sevByDays(age, reps);
+                    ghost = age >= GHOST_DAYS && reps === 0 && !history.some(e => e.type === "closed");
+                }
+                return { key: j.job_id, j, ev, history, prior, sev, ghost, role: roleT(A.roleOfId(j.job_id)),
+                    changed: history.some(inWin) };
+            });
+            const openKeys = new Set(roster.map(j => A.roleOfId(j.job_id).key));
+            const reposted = [...A.roles.values()].map(roleT).filter(r => r.reposts > 0).map(r => {
+                const isOpen = openKeys.has(r.key);
+                const alive = Math.max(0, Math.floor(((isOpen ? t : Date.parse(r.lastDate)) - Date.parse(MIN_DAY(r.first, r.noted))) / DAY_MS));
+                return { key: r.key, r, isOpen, sev: sevByDays(Number.isFinite(alive) ? alive : 0, r.reposts), changed: r.events.some(inWin) };
+            }).sort((a, b) => b.r.reposts - a.r.reposts || (a.r.title || "").localeCompare(b.r.title || ""));
+            const closed = closedAll.filter(ev => before(ev, t)).map(ev => ({
+                key: ev, ev, sev: closedSevMap.get(ev), role: roleT(A.roleOfId(ev.job_id)), changed: inWin(ev) }));
+            base = { t, open, reposted, closed };
+        };
+
+        const ROLE_VIEWS = { open: "Open", reposted: "Reposted", closed: "Closed" };
+        const LL_COL = { label: "Lifeline", w: LL_W + 20 };
+        const REP_COLS = [
+            { label: "Role", w: 0 }, { label: "Location", w: 120 }, LL_COL, { label: "Posted", w: 76 },
+            { label: "How", w: 150 }, { label: "Cadence", w: 90 }, { label: "Severity", w: 104 }, { label: "Status", w: 92 },
+        ];
+        const CLOSED_COLS = [
+            { label: "Closed", w: 140 }, { label: "Title", w: 0 }, { label: "Location", w: 140 }, LL_COL,
+            { label: "Severity", w: 104 }, { label: "Days listed", w: 104 }, { label: "ATS id", w: 96 },
+        ];
+        const lifelineCell = role => h("td", { class: "ll-cell" }, lifeline(role, llStart, base.t));
+        const matchers = {
+            open: (r, q) => (r.j.title || "").toLowerCase().includes(q)
                 || (r.j.location || "").toLowerCase().includes(q)
                 || (r.ev.kind || r.ev.type || "").toLowerCase().includes(q)
                 || (q === "ghost" && r.ghost)
-                || (jobHistoryText.get(r.j.job_id) || "").includes(q);   // match any past label
+                || (jobHistoryText.get(r.j.job_id) || "").includes(q),   // match any past label
+            reposted: ({ r }, q) => r.events.some(e => `${e.title || ""} ${e.location || ""} ${e.job_id || ""}`.toLowerCase().includes(q))
+                || `${r.title} ${r.location}`.toLowerCase().includes(q),
+            closed: ({ ev }, q) => (ev.title || "").toLowerCase().includes(q) || (ev.location || "").toLowerCase().includes(q)
+                || (jobHistoryText.get(ev.job_id) || "").includes(q),   // e.g. find the "Berlin" role that closed as "Germany"
         };
+        const toggleRow = k => { logOpen.has(k) ? logOpen.delete(k) : logOpen.add(k); refreshRoles(); };
         const onSort = i => {
             if (logSort.col === i) logSort.dir *= -1;
             else logSort = { col: i, dir: LOG_COLS[i].defDir };
             logPage = 0;
-            refreshLog();   // local: no full re-render, so the map/charts aren't rebuilt
+            refreshRoles();
         };
-        const toggleRow = jid => { logOpen.has(jid) ? logOpen.delete(jid) : logOpen.add(jid); refreshLog(); };
+        // marks: rows (and history lines) that changed inside the picked days
+        const winMarks = hist => asOf ? new Set(hist.filter(inWin)) : null;
+        const tableFor = (view, shown, height) => {
+            const live = asOf ? null : liveNow;   // "open now" tags only make sense today
+            if (view === "open") return logTable(shown, onSort, toggleRow, height, { lifelineCell, marks: winMarks });
+            if (view === "reposted") return fixedTable(REP_COLS, plainHead(REP_COLS), shown.flatMap(({ key, r, isOpen, sev, changed }) => {
+                const open = logOpen.has(key);
+                const cad = A.cadence(r);
+                const rows = [h("tr", { class: "has-history" + (changed ? " in-win" : "") },
+                    h("td", { class: "wrap", title: r.title || "" },
+                        rowToggle(open, `Show posting history (${r.events.length} events)`, () => toggleRow(key)), r.title),
+                    h("td", { title: r.location || "" }, r.location || ""),
+                    lifelineCell(r),
+                    h("td", { class: "num", title: `times put up: the numbered lines of its history. First seen ${fmtDate(MIN_DAY(r.first, r.noted))}` }, `${r.publishes}×`),
+                    h("td", { title: Object.keys(r.kinds).map(k => `${k}: ${REPOST_KINDS[k]}`).join("\n") }, kindsText(r.kinds)),
+                    h("td", { class: "num", title: cad ? `reposted about every ${cad} days` : "needs two reposts to tell" }, cad ? `~${cad}d` : ""),
+                    h("td", {}, chip(`sev-${sev}`, sev)),
+                    h("td", {}, chip(isOpen ? "opened" : "closed", isOpen ? "open" : "closed")))];
+                if (open) rows.push(historyRow(REP_COLS.length, r.events, true, labelOf(r), live, winMarks(r.events)));   // a role may span several ids
+                return rows;
+            }), height);
+            return fixedTable(CLOSED_COLS, plainHead(CLOSED_COLS), shown.flatMap(({ key, ev, sev, role, changed }) => {
+                const can = role.events.length > 1, open = can && logOpen.has(key);
+                const rows = [h("tr", { class: (can ? "has-history" : "") + (changed ? " in-win" : "") },
+                    h("td", { class: "dt" }, fmtStamp(ev.date)),
+                    h("td", { class: "wrap", title: ev.title || "" },
+                        can ? rowToggle(open, `Show role history (${role.events.length} events)`, () => toggleRow(key)) : h("span", { class: "row-toggle-gap" }),
+                        jobLink(ev)),
+                    h("td", { title: ev.location || "" }, ev.location || ""),
+                    lifelineCell(role),
+                    h("td", {}, chip(`sev-${sev}`, sev)),
+                    h("td", { class: "num", title: `published ${fmtPublished(ev.published_at)}, first sighting ${fmtDate(A.postingStart(ev.job_id) || ev.published_at)}` },
+                        String(A.daysListed(ev))),
+                    atsIdCell(ev.job_id))];
+                if (open) rows.push(historyRow(CLOSED_COLS.length, role.events, true, labelOf(ev), live, new Set([ev])));
+                return rows;
+            }), height);
+        };
 
-        // The table and its controls re-render locally on search / sort / paging so the
-        // search box keeps focus and the rest of the page (map, charts) isn't rebuilt.
-        const logBody = h("div");
-        const logControls = h("span", { class: "log-controls" });
-        const bottomWrap = h("div");
-        function refreshLog() {
-            const col = LOG_COLS[logSort.col];
-            const decorated = rosterRows.filter(r => matchQuery(r) && (logSev.size === 0 || logSev.has(r.sev)));
-            decorated.sort((a, b) => {
-                const va = col.val(a), vb = col.val(b);
-                return (va < vb ? -1 : va > vb ? 1 : 0) * logSort.dir;
-            });
-            const total = decorated.length;
-            const ds = defaultSort();
-            const filtering = logQuery.trim() || logSev.size;
-            const modified = filtering || logSort.col !== ds.col || logSort.dir !== ds.dir;
+        const rolesTitle = h("h2", {});
+        const viewSeg = h("div", { class: "seg-toggle role-views" });
+        const asOfPill = h("button", { class: "flow-daypill", title: "Back to today", onclick: () => setAsOf(null) });
+        const rolesSearch = h("input", {
+            class: "log-search", type: "search", placeholder: "Filter by title, past titles…",
+            value: logQuery, "aria-label": "Filter roles",
+            oninput: e => { logQuery = e.target.value; logPage = 0; refreshRoles(); },
+        });
+        const rolesControls = h("span", { class: "log-controls" });
+        const sevSlot = h("div", { class: "log-legend-slot" });
+        const rolesBody = h("div");
+        const rolesPager = h("div");
 
-            const pg = pageOf(decorated, logPage, logSize);
+        function refreshRoles() {
+            if (!base) buildBase();
+            const lists = { open: base.open, reposted: base.reposted, closed: base.closed };
+            const all = lists[roleView];
+            const q = logQuery.trim().toLowerCase();
+            const searched = all.filter(r => (!q || matchers[roleView](r, q)) && (!onlyChanged || r.changed));
+            const filtered = searched.filter(r => logSev.size === 0 || logSev.has(r.sev));
+            if (roleView === "open") {
+                const col = LOG_COLS[logSort.col];
+                filtered.sort((a, b) => {
+                    const va = col.val(a), vb = col.val(b);
+                    return (va < vb ? -1 : va > vb ? 1 : 0) * logSort.dir;
+                });
+            }
+            const pg = pageOf(filtered, logPage, logSize);
             logPage = pg.page;
-            logBody.replaceChildren(logTable(pg.shown, onSort, toggleRow, bodyHeight(Math.min(logSize, total))));
 
-            logControls.replaceChildren(...present([
-                sizeToggle(logSize, total, n => { logSize = n; logPage = 0; refreshLog(); }),
-                // full re-render: the severity legend holds the active filter set, so it is rebuilt too
-                modified ? h("button", { class: "mini-btn", onclick: () => { resetLogState(); route(); } }, "Reset") : null,
+            rolesTitle.textContent = asOf ? "Roles, back then" : "Roles";
+            asOfPill.hidden = !asOf;
+            if (asOf) asOfPill.replaceChildren(asOf.from === asOf.to ? `as of ${asOfLabel()}` : `${asOfLabel()}`, h("span", {}, "×"));
+            viewSeg.replaceChildren(...Object.entries(ROLE_VIEWS).map(([v, label]) =>
+                h("button", { class: roleView === v ? "active" : "", "aria-pressed": String(roleView === v),
+                    title: v === "reposted" ? "Roles reposted at least once (relisted, refreshed or new id), open or closed" : null,
+                    onclick: () => { if (roleView !== v) { roleView = v; logPage = 0; logSev = new Set(); refreshRoles(); } } },
+                    label, h("b", {}, String(lists[v].length)))));
+            // the severity strip counts what the view shows before its own filter, so every
+            // count stays visible while one is picked
+            sevSlot.replaceChildren(severityLegend(tallySev(searched, r => r.sev), logSev, () => { logPage = 0; refreshRoles(); }));
+
+            const ds = defaultSort();
+            const modified = logQuery.trim() || logSev.size || onlyChanged || logSort.col !== ds.col || logSort.dir !== ds.dir;
+            const changedN = all.filter(r => r.changed).length;
+            rolesControls.replaceChildren(...present([
+                asOf ? h("button", { class: "mini-btn" + (onlyChanged ? " on" : ""), "aria-pressed": String(onlyChanged),
+                    title: `Only rows with a change ${asOf.from === asOf.to ? "on that day" : "in those days"}`,
+                    onclick: () => { onlyChanged = !onlyChanged; logPage = 0; refreshRoles(); } },
+                    `Changed then (${changedN})`) : null,
+                sizeToggle(logSize, filtered.length, n => { logSize = n; logPage = 0; refreshRoles(); }),
+                modified ? h("button", { class: "mini-btn", onclick: () => {
+                    logQuery = ""; rolesSearch.value = ""; logSev = new Set(); logPage = 0; onlyChanged = false; logSort = defaultSort(); refreshRoles();
+                } }, "Reset") : null,
             ]));
 
-            bottomWrap.replaceChildren(...present([
-                pager(logPage, pg.pages, logSize, total, p => { logPage = p; refreshLog(); })]));
+            rolesBody.replaceChildren(filtered.length
+                ? tableFor(roleView, pg.shown, bodyHeight(Math.min(logSize, filtered.length)))
+                : h("p", { class: "caption roles-empty" }, all.length
+                    ? "No roles match these filters."
+                    : roleView === "reposted" ? "No role had been reposted by then."
+                    : roleView === "closed" ? "No roles had closed by then." : "No open roles."));
+            rolesPager.replaceChildren(...present([
+                pager(logPage, pg.pages, logSize, filtered.length, p => { logPage = p; refreshRoles(); })]));
         }
-        const searchInput = h("input", {
-            class: "log-search", type: "search", placeholder: "Filter by title, past titles…",
-            value: logQuery, "aria-label": "Filter open roles",
-            oninput: e => { logQuery = e.target.value; logPage = 0; refreshLog(); },
-        });
-        refreshLog();
-        const logSection = h("section", {},
-            h("div", { class: "log-grid" },
-                h("div", { class: "log-main" },
-                    h("div", { class: "sect-head" },
-                        h("h2", {}, `Open roles (${jobs.length})`),
-                        searchInput,
-                        logControls,
-                        COMPANY_KEY()),   // what the tags in the tables and histories mean, on demand
-                    logBody),
-                logLegend),
-            bottomWrap);   // pager below the grid, so the legend stops at the last row
 
-        // --- closed roles --- (searchable, paginated log of jobs that left the feed)
-        const closedAll = events.filter(e => e.type === "closed")
-            .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
-        // severity a role had WHEN IT CLOSED (how long it had been listed since first sighting,
-        // not "now"); fixed per event, so computed once rather than on every filter / render pass
-        const closedSevMap = new Map(closedAll.map(ev =>
-            [ev, sevByDays(A.daysListed(ev), A.repostsBefore(ev.job_id, ev.date))]));
-        const closedSevOf = ev => closedSevMap.get(ev);
-        const CLOSED_COLS = [
-            { label: "Closed", w: 140 }, { label: "Title", w: 0 }, { label: "Location", w: 140 },
-            { label: "Severity", w: 104 }, { label: "Published", w: 116 }, { label: "Days listed", w: 108 },
-            { label: "ATS id", w: 96 },
-        ];
-        let closedSection;
-        if (!closedAll.length) {
-            closedSection = h("section", {}, h("h2", {}, "Closed roles"),
-                h("p", { class: "caption" }, "No roles have closed since tracking began."));
-        } else {
-            const closedSevCounts = tallySev(closedAll, closedSevOf);
-            const closedMatch = ev => {
-                const q = closedQuery.trim().toLowerCase();
-                return !q || (ev.title || "").toLowerCase().includes(q) || (ev.location || "").toLowerCase().includes(q)
-                    || (jobHistoryText.get(ev.job_id) || "").includes(q);   // match any past label (e.g. find the "Berlin" role that closed as "Germany")
-            };
-            const closedBody = h("div");
-            const closedPager = h("div");
-            const closedControls = h("span", { class: "log-controls" });
-            const refreshClosed = () => {
-                const filtered = closedAll.filter(ev =>
-                    closedMatch(ev) && (closedSev.size === 0 || closedSev.has(closedSevOf(ev))));
-                const pg = pageOf(filtered, closedPage, closedSize);
-                closedPage = pg.page;
-                closedBody.replaceChildren(fixedTable(CLOSED_COLS, plainHead(CLOSED_COLS), pg.shown.map(ev => h("tr", {},
-                    h("td", { class: "dt" }, fmtStamp(ev.date)),
-                    h("td", { class: "wrap", title: ev.title || "" }, jobLink(ev)),
-                    h("td", {}, ev.location || ""),
-                    h("td", {}, chip(`sev-${closedSevOf(ev)}`, closedSevOf(ev))),
-                    h("td", { class: "dt", title: `published ${fmtPublished(ev.published_at)}` }, fmtDate(ev.published_at)),
-                    h("td", { class: "num", title: `from first sighting ${fmtDate(A.postingStart(ev.job_id) || ev.published_at)}` },
-                        String(A.daysListed(ev))),
-                    atsIdCell(ev.job_id))), bodyHeight(Math.min(closedSize, filtered.length))));
-                closedControls.replaceChildren(...present([
-                    sizeToggle(closedSize, filtered.length, n => { closedSize = n; closedPage = 0; refreshClosed(); })]));
-                closedPager.replaceChildren(...present([
-                    pager(closedPage, pg.pages, closedSize, filtered.length, p => { closedPage = p; refreshClosed(); })]));
-            };
-            const closedSearch = h("input", {
-                class: "log-search", type: "search", placeholder: "Filter closed roles…",
-                value: closedQuery, "aria-label": "Filter closed roles",
-                oninput: e => { closedQuery = e.target.value; closedPage = 0; refreshClosed(); },
+        const rolesSection = h("section", { class: "roles" },
+            h("div", { class: "sect-head" }, rolesTitle, viewSeg, asOfPill, rolesSearch, rolesControls,
+                COMPANY_KEY()),   // what the tags and the lifelines mean, on demand
+            sevSlot,
+            rolesBody,
+            rolesPager);
+
+        // ---- the timeline: open roles per day, reposts as bars under it. Click a day or drag
+        // across days to rewind the roles section; the same day again goes back to today.
+        const ootT = oot.map(p => +p.t);
+        const openAt = ms => { let v = 0; for (let i = 0; i < ootT.length && ootT[i] <= ms; i++) v = oot[i].v; return v; };
+        const dayCount = new Map();   // "day|type" -> count
+        for (const e of events) {
+            if (!e.date || !CHANGE_TYPES.includes(e.type)) continue;
+            const k = `${Math.floor(Date.parse(e.date) / DAY_MS)}|${e.type}`;
+            dayCount.set(k, (dayCount.get(k) || 0) + 1);
+        }
+        const cnt = (d, type) => dayCount.get(`${d}|${type}`) || 0;
+        const repBars = [];
+        if (oot.length) for (let d = Math.floor(ootT[0] / DAY_MS); d <= Math.floor(nowMs / DAY_MS); d++)
+            repBars.push({ t: new Date(d * DAY_MS), v: cnt(d, "republished") });
+        const timePlot = h("div", { class: "plot" });
+        const timeCard = h("section", { class: "pcard time-card" },
+            h("div", { class: "home-cards-head" }, h("h2", {}, "Open roles over time"),
+                h("span", { class: "caption" }, "replayed from the event log; click a day or drag across days to see the roles below as they stood then")),
+            timePlot);
+        timeCard._render = () => {
+            if (oot.length < 2) {
+                Charts.emptyNote(timePlot, `${oot.length} data point so far (${state.job_count} open roles). The line fills in once tracking spans a day.`);
+                return;
+            }
+            const one = asOf && asOf.from === asOf.to;
+            Charts.timeLine(timePlot, [{ name: "open roles", color: C.blue, points: oot }], {
+                area: true, zeroBase: false, height: 200,
+                tipTitle: t => fmtLong(t.toISOString()),
+                tipRows: t => {
+                    const d = Math.round(+t / DAY_MS);
+                    return [
+                        { color: C.blue, value: openAt((d + 1) * DAY_MS - 1), name: "open at day's end" },
+                        { color: C.aqua, value: cnt(d, "opened"), name: "opened" },
+                        { color: C.yellow, value: cnt(d, "republished"), name: "reposted" },
+                        { color: C.violet, value: cnt(d, "edited"), name: "edited" },
+                        { color: C.red, value: cnt(d, "closed"), name: "closed" },
+                    ];
+                },
+                bars: { name: "reposts per day", color: C.yellow, height: 48, unit: "a day", points: repBars,
+                    help: "Every time HR reposted a role that day: relisted, refreshed, or posted again under a new id." },
+                band: asOf && !one ? [(asOf.from - 0.5) * DAY_MS, (asOf.to + 0.5) * DAY_MS] : null,
+                picked: one ? asOf.from * DAY_MS : null,
+                onPick: t => {
+                    const d = Math.round(+t / DAY_MS);
+                    setAsOf(one && asOf.from === d ? null : { from: d, to: d });
+                },
+                onPickRange: (a, b) => setAsOf({ from: Math.round(+a / DAY_MS), to: Math.round(+b / DAY_MS) }),
             });
-            const closedLegend = severityLegend(closedSevCounts, closedSev, () => { closedPage = 0; refreshClosed(); });
-            refreshClosed();
-            closedSection = h("section", {},
-                h("div", { class: "log-grid" },
-                    h("div", { class: "log-main" },
-                        h("div", { class: "sect-head" }, h("h2", {}, "Closed roles"), closedSearch, closedControls),
-                        closedBody),
-                    closedLegend),
-                closedPager);   // pager below the grid, so the legend stops at the last row
+        };
+        function setAsOf(w) {
+            // today alone is just "today"; a span may run up to today (its end is clamped to now)
+            const today = Math.floor(nowMs / DAY_MS);
+            asOf = !w || w.from >= today ? null : { from: w.from, to: Math.min(w.to, today) };
+            if (!asOf) onlyChanged = false;
+            base = null; logPage = 0;
+            timeCard._render();
+            refreshRoles();
         }
+        refreshRoles();
 
-        // --- lingering vs reposting --- (each role: how long it has been alive vs times posted)
+        // --- how long roles live --- the lifespan scatter (every role: days alive vs times posted)
+        // beside the time-to-close spread (closed roles only). Both read in days, on the severity
+        // model's own cutoffs, so they line up with the chips in the roles table.
         const scatterPts = [...A.roles.values()].map(r => {
             const open = A.openRoleKeys.has(r.key);
             const start = Date.parse(MIN_DAY(r.first, r.noted));
@@ -1259,17 +1313,17 @@
             return { x: Math.round((end - start) / DAY_MS), y: Math.max(1, r.publishes || 0), label: r.title,
                 color: open ? C.blue : C.gray };
         }).filter(p => Number.isFinite(p.x) && p.x >= 0);
-        // full-width, non-collapsible panel; rendered after attach (below) so it sizes to the real width
+        // non-collapsible panels; rendered after attach (below) so they size to the real width
         const scatterPlot = h("div", { class: "plot" });
         const scatterCard = h("div", { class: "pcard" },
-            h("h3", {}, "Role lifespan vs times posted"),
+            h("h3", {}, "Lingering vs reposting"),
             h("p", { class: "caption" },
                 "each dot is a role, placed by days alive (x, log scale) and how many times it has been posted (rows). The dashed line sits at 90 days alive, the severity model's stale cutoff, and is centred so the four zones stay balanced. Top rows are reposted roles; top-right is long-lived and recycled."),
             scatterPlot);
         scatterCard._render = () => scatterPts.length < 3
             ? Charts.emptyNote(scatterPlot, "Not enough roles tracked yet to show a pattern.")
             : Charts.scatter(scatterPlot, scatterPts, {
-                xUnit: "d", xName: "days alive", yName: "times posted", height: 240,
+                xUnit: "d", xName: "days alive", yName: "times posted", height: 480,
                 legendItems: [{ name: "open", color: C.blue }, { name: "closed", color: C.gray }],
                 // y collapses onto three rows (bottom-first); "posted once" gets the bottom half
                 bands: [
@@ -1287,22 +1341,45 @@
                     ],
                 },
             });
-        const scatterSection = h("section", {}, h("h2", {}, "Lingering vs reposting"), scatterCard);
+
+        // time to close, as one strip under the scatter: closed roles split by how long they were
+        // listed, binned on the severity cutoffs (45 / 90 / 120 days) and coloured by the severity
+        // that age alone would earn. The first bin is split off so quick closes stand out.
+        const closesAll = events.filter(e => e.type === "closed" && e.date);
+        const CLOSE_BINS = [["under 14d", 14, "fresh quick"], ["14–44d", 45, "fresh"], ["45–89d", 90, "aging"],
+            ["90–119d", 120, "stale"], ["120d+", Infinity, "flagged"]];
+        const closeCounts = CLOSE_BINS.map(() => 0);
+        for (const e of closesAll) closeCounts[CLOSE_BINS.findIndex(([, max]) => A.daysListed(e) < max)]++;
+        const closeStrip = h("div", { class: "close-strip" },
+            h("div", { class: "close-strip-head" },
+                h("h3", {}, "Time to close"),
+                h("span", { class: "caption" }, closesAll.length
+                    ? `${closesAll.length} closed role${closesAll.length === 1 ? "" : "s"}, days listed from first sighting (reposts don't restart the clock)`
+                    : "no roles have closed since tracking began"),
+                A.medianClose != null ? h("span", { class: "close-median" }, "median ", h("b", {}, String(Math.round(A.medianClose))), " days") : null),
+            closesAll.length ? [
+                h("div", { class: "sevbar-track" }, CLOSE_BINS.map(([lab, , cls], i) => closeCounts[i]
+                    ? h("span", { class: `sevbar-seg ${cls.split(" ").map(c => c === "quick" ? c : `sev-${c}`).join(" ")}`,
+                        style: `flex:${closeCounts[i]}`, title: `${closeCounts[i]} closed after ${lab}` }) : null)),
+                h("div", { class: "close-strip-keys" }, CLOSE_BINS.map(([lab], i) => closeCounts[i]
+                    ? h("span", { style: `flex:${closeCounts[i]}`, title: `${closeCounts[i]} closed after ${lab}` },
+                        h("b", {}, String(closeCounts[i])), ` ${lab}`) : null)),
+            ] : null);
+        const lifeSection = h("section", {}, h("h2", {}, "How long roles live"), scatterCard, closeStrip);
 
         app.replaceChildren(...[
             head,
             hero,
-            logSection,                                                   // open roles up top
-            repSection,                                                   // republished roles, flagship view, above the graphs
+            timeCard,                                                     // the page's clock: pick a day to rewind the roles
+            rolesSection,                                                 // open / reposted / closed, one table
             h("section", {}, h("h2", {}, "Current picture"), gridNow),    // stat graphs below
-            h("section", {}, h("h2", {}, "Over time"), gridTime),
             h("section", {}, h("h2", {}, "Hiring momentum"), momentumCard),
-            scatterSection,                                               // role lifespan vs repost count
-            closedSection,                                                // closed-jobs log at the bottom
+            lifeSection,                                                  // lifespans: scatter + time to close
         ].filter(Boolean));
 
         setupMap(mapEl, jobs);   // must run after the element is attached to the DOM
         // render the full-width panels now that they are attached, so they use the real width
+        timeCard._render();
         momentumCard._render();
         scatterCard._render();
     }
@@ -1317,7 +1394,7 @@
         const name = cfg.name || slug, ats = cap(cfg.ats || "ATS");
         return [
             h("p", {},
-                "RepostWatch tracks how job postings change over time: when roles open, close, and get republished. ",
+                "RepostWatch tracks how job postings change over time: when roles open, close, and get reposted. ",
                 "It reads only public applicant-tracking feeds, never LinkedIn or anything behind a login."),
             h("p", {},
                 h("b", {}, name), " runs its hiring on ", h("b", {}, ats),
@@ -1402,7 +1479,7 @@
         { label: "Ghost", num: true, val: r => r.A.ghost, cell: r => String(r.A.ghost),
             help: `ghost jobs: open roles listed ${GHOST_DAYS}+ days that never closed or got reposted` },
         { label: "Reposts 90d", num: true, val: r => r.A.reposts90, cell: r => String(r.A.reposts90),
-            help: "republishes observed in the last 90 days (relisted, refreshed or new id)" },
+            help: "reposts observed in the last 90 days (relisted, refreshed or new id)" },
         { label: "Signal", cls: "shrink", val: r => ["freeze", "shrinking", "steady", "growing", "new"].indexOf(r.A.signal),
             cell: r => signalChip(r.A.signal), help: "hiring momentum read from the last 30 to 42 days" },
     ];
@@ -1469,7 +1546,7 @@
             h("div", { class: "side-intro" },
                 h("p", {},
                     h("b", {}, "RepostWatch"),
-                    ` tracks the public job feeds of ${companies.length} space, Earth-observation and defence companies, logging every time a role opens, closes, or is quietly republished.`)),
+                    ` tracks the public job feeds of ${companies.length} space, Earth-observation and defence companies, logging every time a role opens, closes, or is quietly reposted.`)),
             h("nav", { class: "co-nav", "aria-label": "Overview" },
                 h("a", { class: "nav-co overview", href: "#", "data-co": "" }, "Overview")),
             h("div", { class: "side-sect" }, "Companies", h("span", { class: "count" }, String(companies.length))),
@@ -1555,7 +1632,7 @@
         const flowKey = tagKey([
             [chip("opened", "new"), "opened", "first time up"],
             [repostPill("refreshed"), "refreshed", "never came down, date moved to look new"],
-            [repostPill("relisted"), "relisted", "taken down, the same ad put back"],
+            [repostPill("relisted"), "relisted", "taken down, the same ad reposted"],
             [repostPill("new id"), "new id", "taken down, posted again as a new ad"],
             [eventChip({ type: "edited" }), "edited", "changed in place"],
             [h("span", { class: "chip closed" }, "gone"), "closed", "taken down, not back"],
@@ -1626,7 +1703,7 @@
                         return ["new", "gone", "repost", "edited"].map(k => ({ color: FLOW_COLOR[k], value: count(d, k), name: FLOW_LABEL[k] }));
                     },
                     bars: { name: "reposts per day", color: C.yellow, height: 64, unit: "reposts a day", points: repBars,
-                        help: "Every time HR put a role back up that day: relisted, reposted under a new id, or refreshed. Edits stay off the chart; they are in the list below." },
+                        help: "Every time HR reposted a role that day: relisted, refreshed, or posted again under a new id. Edits stay off the chart; they are in the list below." },
                     band,
                     picked: oneDay() ? flowWin.from * DAY_MS : null,
                     onPick: t => {
@@ -1788,7 +1865,7 @@
             h("div", { class: "hero-fig-value" }, value, unit ? h("small", {}, unit) : null),
             h("div", { class: "hero-fig-label" }, label, co ? [" · ", ...[].concat(co)] : null));
         const figs = [
-            fig(repostRoles90.toLocaleString("en-US"), "", "roles put back up in the last 90 days", null, true),
+            fig(repostRoles90.toLocaleString("en-US"), "", "roles reposted in the last 90 days", null, true),
             fig(ghostAll.toLocaleString("en-US"), "", `ghost roles: open ${GHOST_DAYS}+ days, never moved`),
             topHi && fig(String(Math.round(topHi.per)), "open per 100 staff", "hiring hardest for its size", coLink(topHi.cfg)),
             topFl && fig(String(topFl.sev.flagged), "flagged", "most stale or reposted roles", coLink(topFl.cfg)),
@@ -1846,8 +1923,6 @@
         initTz();
         addEventListener("hashchange", () => {
             resetLogState();
-            closedQuery = ""; closedPage = 0; closedSev = new Set(); closedSize = 10;
-            repQuery = ""; repPage = 0; repSize = 10; repOpen = new Set();
             route();
         });
         // charts size to their container, so a width change redraws them in place. No full

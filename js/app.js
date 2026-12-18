@@ -181,7 +181,7 @@
 
     // ---- render blocks ----
     // a figure: big serif number, small-caps label, a mono footnote. `accent` sets the number in
-    // the repost amber (used for the repost count, the metric the whole site is about).
+    // the repost accent blue (used for the repost count, the metric the whole site is about).
     function tile(value, label, sub, accent, help) {
         return h("div", { class: "tile" + (accent ? " accent" : ""), title: help || "" },
             h("div", { class: "value" }, String(value)),
@@ -656,8 +656,8 @@
     const mercY = lat => Math.log(Math.tan(Math.PI / 4 + Math.max(-85, Math.min(85, lat)) * Math.PI / 360));
 
     // Lifeline: a role's whole life on one line, from the start of tracking (t0) to today (t1).
-    // Listed periods are bars (one per posting; a gap is time off the feed); a tall amber tick
-    // is a repost (relisted / new id), a short amber tick a refreshed date, red a close, violet
+    // Listed periods are bars (one per posting; a gap is time off the feed); a tall accent tick
+    // is a repost (relisted / new id), a short accent tick a refreshed date, red a close, violet
     // an in-place edit. Roles listed before tracking began start at the left edge.
     const LL_W = 160, LL_H = 16;
     function lifeline(role, t0, t1) {
@@ -791,6 +791,58 @@
         if (ev.type === "edited") return h("span", { class: "chip edited", title: editSummary(ev) }, "edited");
         return chip(ev.type);
     }
+
+    // ---- the tag key: each pill, a tiny lifeline of what happened, and a few words ----
+    // The glyphs use the lifeline's own marks (bar = listed, gap = off the feed, tall accent tick
+    // = put back up, short accent tick = date moved, red = taken down, violet = edited), so the
+    // key also teaches how to read the lifelines on the company pages.
+    const GLYPHS = {   // [bars [x1, x2, dashed?], ticks [class, x, half-height]] on a 48 x 12 box
+        opened:      [[[16, 48]], []],
+        initialized: [[[0, 48]], []],
+        refreshed:   [[[0, 48]], [["ll-refresh", 24, 4]]],
+        relisted:    [[[0, 18], [30, 48]], [["ll-close", 18, 4], ["ll-repost", 30, 5]]],
+        "new id":    [[[0, 18], [30, 48, true]], [["ll-close", 18, 4], ["ll-repost", 30, 5]]],
+        edited:      [[[0, 48]], [["ll-edit", 24, 3]]],
+        closed:      [[[0, 30]], [["ll-close", 30, 4]]],
+        back:        [[[0, 18], [30, 48]], [["ll-close", 18, 4]]],
+    };
+    function tagGlyph(kind) {
+        const [bars, ticks] = GLYPHS[kind];
+        const svg = svgEl("svg", { class: "lifeline tag-glyph", viewBox: "0 0 48 12", "aria-hidden": "true" });
+        svgEl("line", { class: "ll-track", x1: 0, x2: 48, y1: 6, y2: 6 }, svg);
+        for (const [a, b, dashed] of bars)
+            svgEl("line", { class: "ll-listed" + (dashed ? " other" : ""), x1: a, x2: b, y1: 6, y2: 6 }, svg);
+        for (const [cls, x, half] of ticks)
+            cls === "ll-repost" || cls === "ll-edit"
+                ? svgEl("rect", { class: cls, x: x - 1, y: 6 - half, width: 2, height: half * 2 }, svg)
+                : svgEl("line", { class: cls, x1: x, x2: x, y1: 6 - half, y2: 6 + half }, svg);
+        return svg;
+    }
+    // items: [pill node, glyph kind, caption]
+    // shown on demand: a small button that opens a panel over the page, one tag per row in
+    // aligned columns, so the little lines stack and refreshed / relisted / new id compare at a
+    // glance. `align` says which edge of the button the panel hangs from.
+    const tagKey = (items, align = "left") => h("details", { class: `tag-help ${align}` },
+        h("summary", { class: "mini-btn", title: "What the tags in this list mean" }, "What the tags mean"),
+        h("div", { class: "tag-key", role: "note", "aria-label": "What the tags mean" },
+            items.flatMap(([pill, kind, text]) => [h("span", { class: "tag-key-pill" }, pill), tagGlyph(kind), h("span", { class: "tag-key-text" }, text)])));
+    // one open key at a time; a click elsewhere or Escape closes it
+    document.addEventListener("click", e => {
+        for (const d of document.querySelectorAll("details.tag-help[open]")) if (!d.contains(e.target)) d.open = false;
+    });
+    document.addEventListener("keydown", e => {
+        if (e.key === "Escape") for (const d of document.querySelectorAll("details.tag-help[open]")) d.open = false;
+    });
+    const repostPill = kind => eventChip({ type: "republished", kind });
+    const COMPANY_KEY = () => tagKey([
+        [chip("opened"), "opened", "first time up"],
+        [chip("initialized"), "initialized", "already up when tracking began"],
+        [repostPill("refreshed"), "refreshed", "never came down, date moved to look new"],
+        [repostPill("relisted"), "relisted", "taken down, the same ad put back"],
+        [repostPill("new id"), "new id", "taken down, posted again as a new ad"],
+        [eventChip({ type: "edited" }), "edited", "changed in place"],
+        [chip("closed"), "closed", "taken down"],
+    ], "right");
 
     function renderSidebar(slug, A) {
         const { cfg, state, jobs } = A;
@@ -1131,7 +1183,8 @@
                     h("div", { class: "sect-head" },
                         h("h2", {}, `Open roles (${jobs.length})`),
                         searchInput,
-                        logControls),
+                        logControls,
+                        COMPANY_KEY()),   // what the tags in the tables and histories mean, on demand
                     logBody),
                 logLegend),
             bottomWrap);   // pager below the grid, so the legend stops at the last row
@@ -1498,6 +1551,16 @@
         const flowCtl = h("div", { class: "flow-ctl" });
         const flowStats = h("div", { class: "move-row" });
         const flowBody = h("div", { class: "move-feed-wrap" });
+        // the tags the list uses, each with a tiny lifeline of what happened
+        const flowKey = tagKey([
+            [chip("opened", "new"), "opened", "first time up"],
+            [repostPill("refreshed"), "refreshed", "never came down, date moved to look new"],
+            [repostPill("relisted"), "relisted", "taken down, the same ad put back"],
+            [repostPill("new id"), "new id", "taken down, posted again as a new ad"],
+            [eventChip({ type: "edited" }), "edited", "changed in place"],
+            [h("span", { class: "chip closed" }, "gone"), "closed", "taken down, not back"],
+            [h("span", { class: "chip closed" }, "closed"), "back", "taken down, came back later"],
+        ], "right");
 
         const setWin = w => { flowWin = w; flowOpen = new Set(); flow._render(); };
         const winSeg = h("div", { class: "seg-toggle" }, Object.keys(FLOW_WINDOWS).map(w =>
@@ -1519,7 +1582,10 @@
             h("div", { class: "home-cards-head" }, h("h2", {}, "Coming and going"),
                 h("span", { class: "caption" }, "every role that came, went, got reposted or edited, all companies; hover the legend for what counts")),
             flowPlot,
-            h("div", { class: "flow-panel" }, flowCaret, flowCtl, flowStats, flowBody));
+            h("div", { class: "flow-panel" }, flowCaret, flowCtl,
+                // the counters, with the tag key in the row's bottom-right corner
+                h("div", { class: "flow-stats-row" }, flowStats, flowKey),
+                flowBody));
 
         flow._render = () => {
             // window controls reflect the state

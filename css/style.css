@@ -476,6 +476,22 @@ th.sortable .sort-arrow { color: var(--accent); margin-left: 4px; font-size: 8px
 .lifeline .ll-refresh { stroke: var(--accent); stroke-width: 1.5; }
 .lifeline .ll-close { stroke: var(--s-red); stroke-width: 1.5; }
 .lifeline .ll-edit { fill: var(--s-violet); }
+/* tag key: a button that opens a panel over the page, one tag per row: pill | line | words */
+.tag-help { position: relative; }
+.tag-help > summary { list-style: none; cursor: pointer; user-select: none; }
+.tag-help > summary::-webkit-details-marker { display: none; }
+.tag-help > summary::before { content: "?"; display: inline-block; width: 14px; height: 14px; margin-right: 6px; border-radius: 50%;
+    border: 1px solid currentColor; font: 700 9px/13px var(--f-mono); text-align: center; vertical-align: 1px; }
+.tag-help[open] > summary { color: var(--accent); border-color: var(--accent); }
+.tag-key { position: absolute; top: calc(100% + 8px); z-index: 40; width: max-content; max-width: calc(100vw - 32px);
+    display: grid; grid-template-columns: max-content 48px minmax(0, max-content); justify-items: start; align-items: center; gap: 9px 14px; padding: 14px 16px 12px;
+    background: var(--panel-2, #0f1a2e); border: 1px solid var(--border-2); border-radius: 6px; box-shadow: 0 12px 32px #0009; }
+.tag-help.left .tag-key { left: 0; }
+.tag-help.right .tag-key { right: 0; }
+.tag-key-pill .chip { width: auto; }
+.tag-key-text { font: 11.5px/1.4 var(--f-mono); color: var(--text-2); }
+.tag-key .tag-glyph { width: 48px; height: 12px; overflow: visible; }   /* beats .pcard svg { width: 100% } */
+.lifeline .ll-listed.other { stroke-dasharray: 3 2; }   /* a different posting (new id) */
 
 /* ---- COMPANY LEAGUE ---- auto layout: numbers shrink to fit, the roster bar takes the rest */
 .league { table-layout: auto; }
@@ -614,6 +630,10 @@ button.mf-times:hover, .move-feed li.open button.mf-times { text-decoration: und
     border-left: 1px solid color-mix(in srgb, var(--accent) 26%, transparent); }
 .flow-caret[hidden] { display: none; }
 .flow-hint { font: 11px var(--f-mono); color: var(--faint); }
+/* counters left, the tag key button in the bottom-right corner; it drops under them on a narrow screen */
+.flow-stats-row { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 6px 24px; margin: 0 0 18px; }
+.flow-stats-row .move-row { margin: 0; }
+.flow-stats-row .tag-help { margin-left: auto; margin-bottom: 4px; }
 .flow-panel .move-feed-wrap { border-top-color: color-mix(in srgb, var(--accent) 30%, transparent); }
 .flow-empty { margin: 14px 0; }
 .flow-day-list li.flow-more { height: 44px; justify-content: center; border-bottom: none; }

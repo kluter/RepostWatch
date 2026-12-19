@@ -2,8 +2,8 @@
  "company": "helsing",
  "source": "greenhouse",
  "board": "helsing",
- "fetched_at": "2026-12-18T16:28:21+00:00",
- "job_count": 155,
+ "fetched_at": "2026-12-19T10:17:27+00:00",
+ "job_count": 153,
  "jobs": [
   {
    "job_id": "4125061101",
@@ -906,21 +906,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "4969183101",
-   "lineage_key": "guidance-navigation-control-engineer@london",
-   "title": "Guidance, Navigation & Control Engineer",
-   "department": "Physical Products",
-   "team": "",
-   "location": "London",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-04T13:25:18-04:00",
-   "url": "https://helsing.ai/jobs/4969183101?gh_jid=4969183101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "4969604101",
    "lineage_key": "commercial-director@london",
    "title": "Commercial Director",
@@ -963,21 +948,6 @@
    "is_remote": false,
    "published_at": "2026-09-10T04:00:37-04:00",
    "url": "https://helsing.ai/jobs/4972029101?gh_jid=4972029101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "4972083101",
-   "lineage_key": "guidance-navigation-control-engineer@munich",
-   "title": "Guidance, Navigation, & Control Engineer",
-   "department": "Hardware",
-   "team": "",
-   "location": "Munich",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-10T03:59:48-04:00",
-   "url": "https://helsing.ai/jobs/4972083101?gh_jid=4972083101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

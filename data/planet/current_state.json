@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-18T20:48:01+00:00",
- "job_count": 126,
+ "fetched_at": "2026-12-19T01:43:38+00:00",
+ "job_count": 128,
  "jobs": [
   {
    "job_id": "7377994",
@@ -474,7 +474,7 @@
    "job_id": "8226128",
    "lineage_key": "program-manager-german-civil-government@berlin-germany",
    "title": "Program Manager, German Civil Government",
-   "department": "Pre-Sales and Services",
+   "department": "Program Management (ProServ)",
    "team": "",
    "location": "Berlin, Germany",
    "secondary_locations": [],
@@ -1098,6 +1098,21 @@
    "is_remote": false,
    "published_at": "2026-11-17T13:59:31-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8354045",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8386123",
+   "lineage_key": "production-control-specialist@san-francisco-ca",
+   "title": "Production Control Specialist",
+   "department": "Production",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-18T19:28:13-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8386123",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -1878,6 +1893,21 @@
    "is_remote": false,
    "published_at": "2026-12-18T11:00:35-05:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8499878",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "8500768",
+   "lineage_key": "manufacturing-test-engineer@san-francisco-ca",
+   "title": "Manufacturing Test Engineer",
+   "department": "Manufacturing Test Engineering",
+   "team": "",
+   "location": "San Francisco, CA",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-18T16:46:56-05:00",
+   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8500768",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

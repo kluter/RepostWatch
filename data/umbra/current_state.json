@@ -2,8 +2,8 @@
  "company": "umbra",
  "source": "workable",
  "board": "umbra-1",
- "fetched_at": "2026-12-18T01:48:52+00:00",
- "job_count": 24,
+ "fetched_at": "2026-12-19T01:43:38+00:00",
+ "job_count": 23,
  "jobs": [
   {
    "job_id": "076F11402A",
@@ -265,23 +265,6 @@
    "published_at": "2026-06-25T00:00:00+00:00",
    "url": "https://apply.workable.com/j/71AA98A76F",
    "description_sha256": "3f359e0fcb8167e061089c08d7ebf28091244c195fcf9291b0b09511b19d40e7"
-  },
-  {
-   "job_id": "76F6FBBAB5",
-   "lineage_key": "program-manager-global@arlington-united-states",
-   "title": "Program Manager (Global)",
-   "department": "Mission Solutions",
-   "team": "",
-   "location": "Arlington, United States",
-   "secondary_locations": [
-    "Reston, United States"
-   ],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-19T00:00:00+00:00",
-   "url": "https://apply.workable.com/j/76F6FBBAB5",
-   "description_sha256": "72010331eb30b9d8e324ca7ea90777919912611e74cc7b97e1762e606f87327f"
   },
   {
    "job_id": "8E57BC8D50",

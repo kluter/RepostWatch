@@ -2,8 +2,8 @@
  "company": "kpler",
  "source": "lever",
  "board": "kpler",
- "fetched_at": "2026-12-18T20:48:01+00:00",
- "job_count": 90,
+ "fetched_at": "2026-12-19T15:34:13+00:00",
+ "job_count": 88,
  "jobs": [
   {
    "job_id": "01b41ab1-7860-43b2-a0be-bc2c974b1686",
@@ -435,21 +435,6 @@
    "description_sha256": "c1d32153fabd146a3bd90a108c0abdf0be62f1acf2038857dffba384c90ffdba"
   },
   {
-   "job_id": "515819c1-26ad-443a-9f0a-5285acf606db",
-   "lineage_key": "team-lead-sales-specialist-power-gas@london",
-   "title": "Team Lead – Sales Specialist, Power & Gas",
-   "department": "Commercial",
-   "team": "Sales Specialist",
-   "location": "London",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-11-26T09:16:11.984000+00:00",
-   "url": "https://jobs.lever.co/kpler/515819c1-26ad-443a-9f0a-5285acf606db",
-   "description_sha256": "3b564f60189e9c89aecbac63b1c8ef87b6c9bbf1bc2a2a83239c74425b4d0261"
-  },
-  {
    "job_id": "530bbf6f-490a-4bb5-8f07-685e1fbe36ec",
    "lineage_key": "talent-acquisition-partner-ftc-engineering@london",
    "title": "Talent Acquisition Partner FTC, Engineering",
@@ -653,21 +638,6 @@
    "published_at": "2026-09-14T14:56:47.333000+00:00",
    "url": "https://jobs.lever.co/kpler/74de4815-c366-4b45-a41d-3fd57ce12ce7",
    "description_sha256": "f73b725855bb217e6606c74b35b35839716c70e24ae65d110caf3aa47bd81749"
-  },
-  {
-   "job_id": "764db18a-b285-4be5-bf7e-c27c43214bb4",
-   "lineage_key": "sales-specialist-dry-bulk@london",
-   "title": "Sales Specialist – Dry Bulk",
-   "department": "Commercial",
-   "team": "Sales Specialist",
-   "location": "London",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-10-06T11:02:30.270000+00:00",
-   "url": "https://jobs.lever.co/kpler/764db18a-b285-4be5-bf7e-c27c43214bb4",
-   "description_sha256": "65c19ac397fa429a659bf8c9fc79aea0125bf60b050102f03262a665b007b667"
   },
   {
    "job_id": "7c05bdbd-4fe3-4063-9a81-3c80abe0b661",

@@ -2,8 +2,8 @@
  "company": "helsing",
  "source": "greenhouse",
  "board": "helsing",
- "fetched_at": "2026-12-19T10:17:27+00:00",
- "job_count": 153,
+ "fetched_at": "2026-12-21T12:19:37+00:00",
+ "job_count": 152,
  "jobs": [
   {
    "job_id": "4125061101",
@@ -2103,21 +2103,6 @@
    "is_remote": false,
    "published_at": "2026-12-10T09:47:42-05:00",
    "url": "https://helsing.ai/jobs/5057072101?gh_jid=5057072101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "5058121101",
-   "lineage_key": "security-coordination-corporate-security@munich",
-   "title": "Security Coordination - Corporate Security",
-   "department": "Corporate Security",
-   "team": "",
-   "location": "Munich",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-04T06:41:56-05:00",
-   "url": "https://helsing.ai/jobs/5058121101?gh_jid=5058121101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

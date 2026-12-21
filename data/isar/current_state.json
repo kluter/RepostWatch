@@ -2,8 +2,8 @@
  "company": "isar",
  "source": "greenhouse",
  "board": "isaraerospace",
- "fetched_at": "2026-12-20T20:17:02+00:00",
- "job_count": 157,
+ "fetched_at": "2026-12-21T12:19:37+00:00",
+ "job_count": 155,
  "jobs": [
   {
    "job_id": "4206414101",
@@ -1702,8 +1702,8 @@
   },
   {
    "job_id": "5022215101",
-   "lineage_key": "manufacturing-engineer-m-f-d@parsdorf-bavaria-germany",
-   "title": "Manufacturing Engineer (m/f/d)",
+   "lineage_key": "junior-manufacturing-engineer-m-f-d@parsdorf-bavaria-germany",
+   "title": "(Junior) Manufacturing Engineer (m/f/d)",
    "department": "Production, Operations & Quality",
    "team": "",
    "location": "Parsdorf, Bavaria, Germany",
@@ -1893,21 +1893,6 @@
    "is_remote": false,
    "published_at": "2026-11-23T10:44:41-05:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5043163101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "5043842101",
-   "lineage_key": "working-student-systems-engineering-m-f-d@parsdorf-bavaria-germany",
-   "title": "Working Student Systems Engineering, (m/f/d)",
-   "department": "Spectrum",
-   "team": "",
-   "location": "Parsdorf, Bavaria, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-24T08:51:16-05:00",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5043842101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -2118,21 +2103,6 @@
    "is_remote": false,
    "published_at": "2026-12-08T11:33:05-05:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5072731101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "5075372101",
-   "lineage_key": "working-student-propulsion-f-m-d@parsdorf-bavaria-germany",
-   "title": "Working Student, Propulsion (f/m/d)",
-   "department": "Propulsion",
-   "team": "",
-   "location": "Parsdorf, Bavaria, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-11T09:21:06-05:00",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5075372101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

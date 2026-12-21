@@ -2,8 +2,8 @@
  "company": "spire",
  "source": "greenhouse",
  "board": "spire",
- "fetched_at": "2026-12-16T15:37:42+00:00",
- "job_count": 18,
+ "fetched_at": "2026-12-21T12:19:37+00:00",
+ "job_count": 17,
  "jobs": [
   {
    "job_id": "6729465",
@@ -138,21 +138,6 @@
    "is_remote": false,
    "published_at": "2026-06-03T08:58:39-04:00",
    "url": "https://spire.com/careers/job-openings/job/?gh_jid=7976858&gh_jid=7976858",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8074204",
-   "lineage_key": "spacecraft-electronics-engineer@munich-bavaria-germany",
-   "title": "Spacecraft Electronics Engineer",
-   "department": "Engineering",
-   "team": "",
-   "location": "Munich, Bavaria, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-07-22T09:08:08-04:00",
-   "url": "https://spire.com/careers/job-openings/job/?gh_jid=8074204&gh_jid=8074204",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

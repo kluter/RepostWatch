@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-21T01:35:50+00:00",
- "job_count": 127,
+ "fetched_at": "2026-12-21T12:19:37+00:00",
+ "job_count": 125,
  "jobs": [
   {
    "job_id": "7377994",
@@ -306,21 +306,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8178696",
-   "lineage_key": "director-of-sales-europe@united-kingdom-remote",
-   "title": "Director of Sales, Europe",
-   "department": "Sales Manager",
-   "team": "",
-   "location": "United Kingdom, Remote",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-09-10T03:31:55-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8178696",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8185816",
    "lineage_key": "senior-identity-platform-engineer@ljubljana-slovenia",
    "title": "Senior Identity Platform Engineer",
@@ -588,21 +573,6 @@
    "is_remote": false,
    "published_at": "2026-10-08T11:56:43-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8240591",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8245407",
-   "lineage_key": "director-of-sales-europe@germany-remote",
-   "title": "Director of Sales, Europe",
-   "department": "Sales Manager",
-   "team": "",
-   "location": "Germany, Remote",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": true,
-   "published_at": "2026-10-01T04:54:06-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8245407",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

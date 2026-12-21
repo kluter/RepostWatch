@@ -2,8 +2,8 @@
  "company": "kpler",
  "source": "lever",
  "board": "kpler",
- "fetched_at": "2026-12-19T15:34:13+00:00",
- "job_count": 88,
+ "fetched_at": "2026-12-21T12:19:37+00:00",
+ "job_count": 87,
  "jobs": [
   {
    "job_id": "01b41ab1-7860-43b2-a0be-bc2c974b1686",
@@ -810,21 +810,6 @@
    "published_at": "2026-11-24T16:16:36.784000+00:00",
    "url": "https://jobs.lever.co/kpler/9db34ae0-d835-4654-8f41-6ec5f6ea3e19",
    "description_sha256": "4f82ac5ab63b13574d748b1c175b2c87d27a872169517bedd8d763b830a88a0f"
-  },
-  {
-   "job_id": "9e074aba-4ada-4fbe-806e-aca30a92e831",
-   "lineage_key": "lng-natural-gas-analyst@london",
-   "title": "LNG & Natural Gas Analyst",
-   "department": "Business Units",
-   "team": "LNG",
-   "location": "London",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-11-13T11:07:32.959000+00:00",
-   "url": "https://jobs.lever.co/kpler/9e074aba-4ada-4fbe-806e-aca30a92e831",
-   "description_sha256": "2326b171b11d61fc42743756fb5f1f660edd4ebf821a882dfbe82981a870b7b0"
   },
   {
    "job_id": "9e07834d-855a-4971-ab40-d8b34ddb3075",

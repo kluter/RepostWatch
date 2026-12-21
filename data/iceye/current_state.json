@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-21T12:19:37+00:00",
- "job_count": 189,
+ "fetched_at": "2026-12-21T19:54:58+00:00",
+ "job_count": 190,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -1183,7 +1183,7 @@
    "is_remote": false,
    "published_at": "2026-12-18T16:37:07.656+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/607e3d1d-fbca-4435-b3a3-caef31c578e3",
-   "description_sha256": "504c3c7bba8bff79a3d81b74a0ac43ae3d170fbfdc6c48b6fd7d192e87b728e0"
+   "description_sha256": "02b2f371df47ee18ab4c21b25fde1f53ca320e18f96f26e9d380712124433e0c"
   },
   {
    "job_id": "60a82dbd-bc69-4de4-a133-c58ee0256716",
@@ -1516,21 +1516,6 @@
    "published_at": "2026-12-08T16:53:18.934+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/7b6576da-319d-4819-8aff-945974181b3b",
    "description_sha256": "3e00f00f8bd6729fe1727be306c76294c7b36052962f37148fbfa02640db7682"
-  },
-  {
-   "job_id": "7cea5b4d-0431-4c60-b1e3-1d3d2b4ed9b0",
-   "lineage_key": "senior-flight-dynamics-engineer@espoo",
-   "title": "Senior Flight Dynamics Engineer",
-   "department": "Engineering",
-   "team": "Orbit Control",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": false,
-   "published_at": "2026-11-30T15:26:03.870+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/7cea5b4d-0431-4c60-b1e3-1d3d2b4ed9b0",
-   "description_sha256": "a031f5a133900cb6500137d1b17296fcbd7e54b78590745c9fc279c75b543aff"
   },
   {
    "job_id": "7e1be691-32b2-4a35-9338-8fec83b67c55",
@@ -2326,6 +2311,21 @@
    "description_sha256": "d19cf956e7488a64ccfad39645476c8f3a89c2d8802f1570a30b3220e10fa845"
   },
   {
+   "job_id": "c9b5fbdc-affa-4718-8bfa-33367fd66085",
+   "lineage_key": "av-engineer@espoo",
+   "title": "AV Engineer",
+   "department": "Operations",
+   "team": "Support & Assets",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-21T12:52:15.938+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/c9b5fbdc-affa-4718-8bfa-33367fd66085",
+   "description_sha256": "3b74deb00cad52653f0245f15abf79c40faa5e9e255f5b75e5e20250d59f6679"
+  },
+  {
    "job_id": "c9efcbfb-8542-413e-8bbc-4ef9178dab31",
    "lineage_key": "senior-operations-specialist@valencia",
    "title": "Senior Operations Specialist",
@@ -2606,6 +2606,21 @@
    "published_at": "2026-12-18T17:59:21.561+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/e28c6e08-79ca-442b-aae8-adb02ee56076",
    "description_sha256": "c7b9df23b77cbdf7367112a8e6df99107c76c722522959b1222efe85966ccf4d"
+  },
+  {
+   "job_id": "e2b9ddd2-53f9-4a08-b7fe-ebe8904283d3",
+   "lineage_key": "intern-subsystem-assembly-engineering@athens",
+   "title": "Intern - Subsystem Assembly Engineering",
+   "department": "Global Manufacturing Organization",
+   "team": "GR Satellite Production",
+   "location": "Athens",
+   "secondary_locations": [],
+   "employment_type": "Intern",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-21T15:12:36.147+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/e2b9ddd2-53f9-4a08-b7fe-ebe8904283d3",
+   "description_sha256": "f1b7d9cc82539fd2475939e1a354f99b19974202830a5e1fed36067aa3fa159d"
   },
   {
    "job_id": "e358575f-01c4-40ce-aac5-68f7255fce67",

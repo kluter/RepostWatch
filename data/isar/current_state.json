@@ -2,8 +2,8 @@
  "company": "isar",
  "source": "greenhouse",
  "board": "isaraerospace",
- "fetched_at": "2026-12-21T12:19:37+00:00",
- "job_count": 155,
+ "fetched_at": "2026-12-21T19:54:58+00:00",
+ "job_count": 159,
  "jobs": [
   {
    "job_id": "4206414101",
@@ -2316,6 +2316,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "5084602101",
+   "lineage_key": "engine-assembly-manager-spectrum-ait@parsdorf-bavaria-germany",
+   "title": "Engine Assembly Manager, Spectrum AIT",
+   "department": "Spectrum AIT",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-21T08:20:14-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5084602101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "5085196101",
    "lineage_key": "senior-electrical-engineer-m-f-d-ground-systems@parsdorf-bavaria-germany",
    "title": "Senior Electrical Engineer (m/f/d), Ground Systems",
@@ -2328,6 +2343,51 @@
    "is_remote": false,
    "published_at": "2026-12-20T13:08:31-05:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5085196101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5085978101",
+   "lineage_key": "plm-administrator-integrated-spectrum-design-f-m-d@parsdorf-bavaria-germany",
+   "title": "PLM Administrator, Integrated Spectrum Design (f/m/d)",
+   "department": "Integrated Spectrum Design",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-21T09:35:53-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5085978101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5086049101",
+   "lineage_key": "manager-core-platform-hybrid-cloud-f-m-d@parsdorf-bavaria-germany",
+   "title": "Manager Core Platform & Hybrid Cloud (f/m/d)",
+   "department": "AI & Data Transformation",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-21T10:29:41-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5086049101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5086200101",
+   "lineage_key": "manager-composite-manufacturing-m-f-d@parsdorf-bavaria-germany",
+   "title": "Manager Composite Manufacturing (m/f/d)",
+   "department": "Production, Operations & Quality",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-21T11:16:57-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5086200101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

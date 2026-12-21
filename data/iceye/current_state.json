@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-19T10:17:27+00:00",
- "job_count": 194,
+ "fetched_at": "2026-12-21T01:35:50+00:00",
+ "job_count": 192,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -1246,21 +1246,6 @@
    "published_at": "2026-11-09T13:36:35.474+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/670ef77a-137f-49a5-895b-8ff1dfafcc59",
    "description_sha256": "9f1fcdcc677f18f0805fa2c449bbace913d7702ef8c779d62ab01d1e70e89b64"
-  },
-  {
-   "job_id": "67928e92-3ef8-4028-83f5-325a420a0973",
-   "lineage_key": "iceye-intern-lab-missions-line-of-business@espoo",
-   "title": "ICEYE Intern Lab: Missions Line of Business",
-   "department": "Missions",
-   "team": "Missions",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": false,
-   "published_at": "2026-11-12T17:43:23.117+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/67928e92-3ef8-4028-83f5-325a420a0973",
-   "description_sha256": "aa5936840832edcbdcc9baa3e9857c82cdb855407d40480b91ac490c0e26f105"
   },
   {
    "job_id": "67b84d2a-1f66-473a-b24c-b7ba35f02fe5",
@@ -2638,21 +2623,6 @@
    "published_at": "2026-11-20T09:45:17.604+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/de2950d6-f413-4e74-a1dd-4ef3c62b74ab",
    "description_sha256": "6dc9c93da332076a6e018872e77403223e9b96301e31100c95cb51a6d399bef8"
-  },
-  {
-   "job_id": "de5a67b2-af22-41a1-b615-32213e65160c",
-   "lineage_key": "iceye-intern-lab-product-management@espoo",
-   "title": "ICEYE Intern Lab: Product Management",
-   "department": "Product",
-   "team": "Product Management",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "OnSite",
-   "is_remote": false,
-   "published_at": "2026-11-09T08:37:02.713+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/de5a67b2-af22-41a1-b615-32213e65160c",
-   "description_sha256": "e95f96b479900999b5ac256b0c08bf8be3b4d101225368943794d16abec616d3"
   },
   {
    "job_id": "e1f46ed3-7938-49da-9486-5bd1ec99d6e1",

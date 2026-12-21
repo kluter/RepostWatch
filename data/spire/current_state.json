@@ -2,8 +2,8 @@
  "company": "spire",
  "source": "greenhouse",
  "board": "spire",
- "fetched_at": "2026-12-21T12:19:37+00:00",
- "job_count": 17,
+ "fetched_at": "2026-12-21T23:15:00+00:00",
+ "job_count": 16,
  "jobs": [
   {
    "job_id": "6729465",
@@ -153,21 +153,6 @@
    "is_remote": false,
    "published_at": "2026-07-31T10:32:47-04:00",
    "url": "https://spire.com/careers/job-openings/job/?gh_jid=8095214&gh_jid=8095214",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8171029",
-   "lineage_key": "program-coordinator-federal-programs@washington-district-of-columbia-united-states",
-   "title": "Program Coordinator - Federal Programs",
-   "department": "Program Management",
-   "team": "",
-   "location": "Washington, District of Columbia, United States",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-07T05:53:11-04:00",
-   "url": "https://spire.com/careers/job-openings/job/?gh_jid=8171029&gh_jid=8171029",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

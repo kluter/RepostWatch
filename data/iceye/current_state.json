@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-22T12:04:09+00:00",
- "job_count": 191,
+ "fetched_at": "2026-12-22T17:38:52+00:00",
+ "job_count": 194,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -96,21 +96,6 @@
    "published_at": "2026-11-23T14:17:53.826+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/0b21baf2-aca9-49d5-8a8e-d49803845f14",
    "description_sha256": "f1c9e3e9b68ca22184d007c99f3b0507ce4eba700be90da24ae6d26c5d80e1cb"
-  },
-  {
-   "job_id": "0bcc9e17-7eec-4648-bb5a-298f3f84794d",
-   "lineage_key": "engineering-supply-chain-manager-electronics@netherlands",
-   "title": "Engineering Supply Chain Manager (Electronics)",
-   "department": "Global Manufacturing Organization",
-   "team": "Supply Chain Electronics",
-   "location": "Netherlands",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-22T12:51:19.729+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/0bcc9e17-7eec-4648-bb5a-298f3f84794d",
-   "description_sha256": "a972588ecdde86c00c883ebd999d5e36377c673bea359f43477f4e3e5d03099a"
   },
   {
    "job_id": "0e38b99f-7936-4b44-9bf5-5b77cc175af0",
@@ -233,6 +218,23 @@
    "description_sha256": "31b513a8d3d7508c3a89d813b80eff02082daa024a9c3de0d4de7852f79ead09"
   },
   {
+   "job_id": "16d27d7d-496a-49d4-86ea-32546c787771",
+   "lineage_key": "senior-program-manager-spain@valencia",
+   "title": "Senior Program Manager - Spain",
+   "department": "Missions",
+   "team": "Missions Programs",
+   "location": "Valencia",
+   "secondary_locations": [
+    "Madrid"
+   ],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-22T12:05:30.331+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/16d27d7d-496a-49d4-86ea-32546c787771",
+   "description_sha256": "d00cdc3100ce198b9e6a7e24d2997f128eb3403ade951e5cd4318b184b4be29a"
+  },
+  {
    "job_id": "18952119-94cf-46c8-a6b8-9c05df99dd34",
    "lineage_key": "satellite-production-technician-integration-mechanical-thermal@valencia",
    "title": "Satellite Production Technician, Integration, Mechanical & Thermal",
@@ -246,6 +248,21 @@
    "published_at": "2026-11-27T16:40:59.895+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/18952119-94cf-46c8-a6b8-9c05df99dd34",
    "description_sha256": "b551c6d802ad4804cfdc6284e8ec875d1f0fdf58155b87d53c04bed538a6ed37"
+  },
+  {
+   "job_id": "18c4e6f4-1765-4820-9e3b-504e527142cd",
+   "lineage_key": "program-manager-portugal@lisbon",
+   "title": "Program Manager - Portugal",
+   "department": "Missions",
+   "team": "Missions Programs",
+   "location": "Lisbon",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-22T14:31:22.372+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/18c4e6f4-1765-4820-9e3b-504e527142cd",
+   "description_sha256": "c4357037651c96775cc96760cc754e166b1586e2649f5868ac048bec9ef76aed"
   },
   {
    "job_id": "19d29db2-9a39-4e9b-967a-c63105c1eeaa",
@@ -926,7 +943,22 @@
    "is_remote": false,
    "published_at": "2026-12-22T10:53:13.345+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/46d1c835-f9d4-451a-b1ec-19d996bde8cd",
-   "description_sha256": "bf87e0ccb1797d65b219095d851b35cacdd5497d85026cf83b86f9fbe2ed0cfe"
+   "description_sha256": "613e71ca7ec624c1c7c7e8aa839d6838698862c898999dd6f2af70724cdc115f"
+  },
+  {
+   "job_id": "46e14931-12f9-4d9a-a5b0-943251e89397",
+   "lineage_key": "intern-ait-engineering@athens",
+   "title": "Intern - AIT Engineering",
+   "department": "Global Manufacturing Organization",
+   "team": "GR Satellite Production RF",
+   "location": "Athens",
+   "secondary_locations": [],
+   "employment_type": "Intern",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-22T12:58:15.816+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/46e14931-12f9-4d9a-a5b0-943251e89397",
+   "description_sha256": "b08f993f324a648e2c1fe514fc8442e401e673764ec481e9d680061311406349"
   },
   {
    "job_id": "46e20f89-4110-4db0-839f-4b5994b0e14f",
@@ -1820,6 +1852,21 @@
    "published_at": "2026-11-20T12:41:30.576+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/9649c999-70dc-4620-9487-e664767fa88d",
    "description_sha256": "7725d2e1016c95da5d99cf53474faa633f2ca7b2e5635c0a4867db288b1318da"
+  },
+  {
+   "job_id": "98e6b1c7-adc5-492a-999e-0bce44f39029",
+   "lineage_key": "enterprise-risk-officer@espoo",
+   "title": "Enterprise Risk Officer",
+   "department": "Finance",
+   "team": "Finance",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-22T12:22:52.715+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/98e6b1c7-adc5-492a-999e-0bce44f39029",
+   "description_sha256": "3905c3c8dc6be799070bad31af2d7ebe1f04d1466eda381c750048f1fb5bcfd4"
   },
   {
    "job_id": "9c37d56f-492b-4167-809a-ebb61ef7d793",

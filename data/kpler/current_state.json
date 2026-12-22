@@ -2,8 +2,8 @@
  "company": "kpler",
  "source": "lever",
  "board": "kpler",
- "fetched_at": "2026-12-21T23:15:00+00:00",
- "job_count": 81,
+ "fetched_at": "2026-12-22T17:38:52+00:00",
+ "job_count": 80,
  "jobs": [
   {
    "job_id": "01b41ab1-7860-43b2-a0be-bc2c974b1686",
@@ -967,23 +967,6 @@
    "published_at": "2026-11-10T18:26:34.183000+00:00",
    "url": "https://jobs.lever.co/kpler/bd5649cc-7502-4332-8b6f-437dfca04671",
    "description_sha256": "76d570231119b4fcdd00fb8dbee8def02f967b628bda6737d03430fd735359d5"
-  },
-  {
-   "job_id": "c51380da-4888-4609-8fc1-c16cc8b7d25a",
-   "lineage_key": "data-analyst-vessel-particulars@greece",
-   "title": "Data Analyst (Vessel Particulars)",
-   "department": "Product",
-   "team": "Product Data Platform",
-   "location": "Greece",
-   "secondary_locations": [
-    "Singapore"
-   ],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-10-16T16:48:43.611000+00:00",
-   "url": "https://jobs.lever.co/kpler/c51380da-4888-4609-8fc1-c16cc8b7d25a",
-   "description_sha256": "07dbff056a6a4d13d3de95e883ef08c4005eac1d226e01d4f924f04414bf1d85"
   },
   {
    "job_id": "c7409152-aa25-4564-8bde-76c3ecc70049",

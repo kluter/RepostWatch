@@ -2,8 +2,8 @@
  "company": "isar",
  "source": "greenhouse",
  "board": "isaraerospace",
- "fetched_at": "2026-12-22T12:04:09+00:00",
- "job_count": 166,
+ "fetched_at": "2026-12-22T17:38:52+00:00",
+ "job_count": 167,
  "jobs": [
   {
    "job_id": "4206414101",
@@ -1942,8 +1942,8 @@
   },
   {
    "job_id": "5058839101",
-   "lineage_key": "spectrum-value-stream-leader-m-f-d@parsdorf-bavaria-germany",
-   "title": "Spectrum Value Stream Leader (m/f/d)",
+   "lineage_key": "manager-spectrum-value-stream-m-f-d@parsdorf-bavaria-germany",
+   "title": "Manager Spectrum Value Stream (m/f/d)",
    "department": "Production, Operations & Quality",
    "team": "",
    "location": "Parsdorf, Bavaria, Germany",
@@ -2088,21 +2088,6 @@
    "is_remote": false,
    "published_at": "2026-12-08T11:33:05-05:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5072731101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "5075436101",
-   "lineage_key": "propulsion-development-engineer-propulsion-f-m-d@parsdorf-bavaria-germany",
-   "title": "Propulsion Development Engineer, Propulsion (f/m/d)",
-   "department": "Propulsion",
-   "team": "",
-   "location": "Parsdorf, Bavaria, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-17T04:10:06-05:00",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5075436101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -2493,6 +2478,36 @@
    "is_remote": false,
    "published_at": "2026-12-22T06:17:53-05:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5086808101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5087091101",
+   "lineage_key": "forward-deployed-ai-engineer-f-m-d@parsdorf-bavaria-germany",
+   "title": "Forward Deployed AI Engineer (f/m/d)",
+   "department": "AI & Data Transformation",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-22T08:23:56-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087091101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5087105101",
+   "lineage_key": "senior-agent-platform-engineer-f-m-d@parsdorf-bavaria-germany",
+   "title": "Senior Agent Platform Engineer (f/m/d)",
+   "department": "AI & Data Transformation",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-22T08:19:52-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087105101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

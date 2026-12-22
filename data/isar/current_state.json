@@ -2,8 +2,8 @@
  "company": "isar",
  "source": "greenhouse",
  "board": "isaraerospace",
- "fetched_at": "2026-12-22T17:38:52+00:00",
- "job_count": 167,
+ "fetched_at": "2026-12-22T21:40:19+00:00",
+ "job_count": 171,
  "jobs": [
   {
    "job_id": "4206414101",
@@ -2508,6 +2508,66 @@
    "is_remote": false,
    "published_at": "2026-12-22T08:19:52-05:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087105101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5087207101",
+   "lineage_key": "manager-of-ait-technicians-spectrum-ait@kiruna-norrbotten-sweden",
+   "title": "Manager of AIT Technicians, Spectrum AIT",
+   "department": "Spectrum AIT",
+   "team": "",
+   "location": "Kiruna, Norrbotten, Sweden",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-22T13:24:15-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087207101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5087466101",
+   "lineage_key": "manager-of-maintenance-technicians-spectrum-ait@kiruna-norrbotten-sweden",
+   "title": "Manager of Maintenance Technicians, Spectrum AIT",
+   "department": "Spectrum AIT",
+   "team": "",
+   "location": "Kiruna, Norrbotten, Sweden",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-22T14:15:12-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087466101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5087497101",
+   "lineage_key": "propulsion-test-design-manager-spectrum-ait@kiruna-norrbotten-sweden",
+   "title": "Propulsion Test Design Manager, Spectrum AIT",
+   "department": "Spectrum AIT",
+   "team": "",
+   "location": "Kiruna, Norrbotten, Sweden",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-22T14:36:42-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087497101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5087512101",
+   "lineage_key": "test-operations-manager-spectrum-ait@kiruna-norrbotten-sweden",
+   "title": "Test Operations Manager, Spectrum AIT",
+   "department": "Spectrum AIT",
+   "team": "",
+   "location": "Kiruna, Norrbotten, Sweden",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-22T14:50:50-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087512101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-22T17:38:52+00:00",
- "job_count": 194,
+ "fetched_at": "2026-12-22T21:40:19+00:00",
+ "job_count": 195,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -96,6 +96,21 @@
    "published_at": "2026-11-23T14:17:53.826+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/0b21baf2-aca9-49d5-8a8e-d49803845f14",
    "description_sha256": "f1c9e3e9b68ca22184d007c99f3b0507ce4eba700be90da24ae6d26c5d80e1cb"
+  },
+  {
+   "job_id": "0bcc9e17-7eec-4648-bb5a-298f3f84794d",
+   "lineage_key": "engineering-supply-chain-manager-electronics@amsterdam",
+   "title": "Engineering Supply Chain Manager (Electronics)",
+   "department": "Global Manufacturing Organization",
+   "team": "Supply Chain Electronics",
+   "location": "Amsterdam",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-22T17:53:43.073+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/0bcc9e17-7eec-4648-bb5a-298f3f84794d",
+   "description_sha256": "a972588ecdde86c00c883ebd999d5e36377c673bea359f43477f4e3e5d03099a"
   },
   {
    "job_id": "0e38b99f-7936-4b44-9bf5-5b77cc175af0",

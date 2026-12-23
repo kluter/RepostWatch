@@ -2,8 +2,8 @@
  "company": "spire",
  "source": "greenhouse",
  "board": "spire",
- "fetched_at": "2026-12-21T23:15:00+00:00",
- "job_count": 16,
+ "fetched_at": "2026-12-23T17:30:41+00:00",
+ "job_count": 14,
  "jobs": [
   {
    "job_id": "6729465",
@@ -96,21 +96,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "7904704",
-   "lineage_key": "salesforce-administrator-developer@boulder",
-   "title": "Salesforce Administrator & Developer",
-   "department": "Marketing",
-   "team": "",
-   "location": "Boulder",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-24T09:14:18-04:00",
-   "url": "https://spire.com/careers/job-openings/job/?gh_jid=7904704&gh_jid=7904704",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "7961005",
    "lineage_key": "business-development-manager-federal-isr@washington-dc",
    "title": "Business Development Manager, Federal ISR",
@@ -168,21 +153,6 @@
    "is_remote": false,
    "published_at": "2026-10-21T08:21:28-04:00",
    "url": "https://spire.com/careers/job-openings/job/?gh_jid=8173569&gh_jid=8173569",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8230260",
-   "lineage_key": "salesforce-administrator-developer@washington-dc",
-   "title": "Salesforce Administrator & Developer",
-   "department": "Marketing",
-   "team": "",
-   "location": "Washington DC",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-24T09:12:14-04:00",
-   "url": "https://spire.com/careers/job-openings/job/?gh_jid=8230260&gh_jid=8230260",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

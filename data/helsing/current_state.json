@@ -2,8 +2,8 @@
  "company": "helsing",
  "source": "greenhouse",
  "board": "helsing",
- "fetched_at": "2026-12-23T11:49:17+00:00",
- "job_count": 151,
+ "fetched_at": "2026-12-23T17:30:41+00:00",
+ "job_count": 153,
  "jobs": [
   {
    "job_id": "4125061101",
@@ -303,6 +303,21 @@
    "is_remote": false,
    "published_at": "2026-05-01T11:28:04-04:00",
    "url": "https://helsing.ai/jobs/4856801101?gh_jid=4856801101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "4862537101",
+   "lineage_key": "procurement-project-manager@munich",
+   "title": "Procurement Project Manager",
+   "department": "Core Operations",
+   "team": "",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-05-08T09:18:26-04:00",
+   "url": "https://helsing.ai/jobs/4862537101?gh_jid=4862537101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -2178,6 +2193,21 @@
    "is_remote": false,
    "published_at": "2026-12-13T23:05:16-05:00",
    "url": "https://helsing.ai/jobs/5075907101?gh_jid=5075907101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5077915101",
+   "lineage_key": "systems-architect-land@munich",
+   "title": "Systems Architect - Land",
+   "department": "Systems Architecture",
+   "team": "",
+   "location": "Munich",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-23T07:03:32-05:00",
+   "url": "https://helsing.ai/jobs/5077915101?gh_jid=5077915101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

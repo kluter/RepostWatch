@@ -2,7 +2,7 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-23T11:49:17+00:00",
+ "fetched_at": "2026-12-23T17:30:41+00:00",
  "job_count": 195,
  "jobs": [
   {
@@ -2113,6 +2113,21 @@
    "description_sha256": "be69b3d9d8900204280275e5cdf02b186c9e6cac8baf7245006ec78d489a3e78"
   },
   {
+   "job_id": "b211a282-aff4-4f43-bb86-9c4aa8c454fb",
+   "lineage_key": "senior-security-engineer@espoo",
+   "title": "Senior Security Engineer",
+   "department": "Security",
+   "team": "Security",
+   "location": "Espoo",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-23T13:14:40.105+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/b211a282-aff4-4f43-bb86-9c4aa8c454fb",
+   "description_sha256": "bada4028e82197f41ee9f7beb64dee8e1311dc3491adcfacdf086c3b1914fa04"
+  },
+  {
    "job_id": "b42d7e40-8956-4c73-b6eb-594f3de7ef74",
    "lineage_key": "mechanical-thermal-ait-engineer@warsaw",
    "title": "Mechanical & Thermal AIT Engineer",
@@ -2698,21 +2713,6 @@
    "published_at": "2026-12-21T15:12:36.147+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/e2b9ddd2-53f9-4a08-b7fe-ebe8904283d3",
    "description_sha256": "f1b7d9cc82539fd2475939e1a354f99b19974202830a5e1fed36067aa3fa159d"
-  },
-  {
-   "job_id": "e358575f-01c4-40ce-aac5-68f7255fce67",
-   "lineage_key": "senior-staff-grc-engineer-security@espoo",
-   "title": "Senior/Staff GRC Engineer (Security)",
-   "department": "Security",
-   "team": "Security",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": false,
-   "published_at": "2026-11-20T13:16:52.999+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/e358575f-01c4-40ce-aac5-68f7255fce67",
-   "description_sha256": "2bced256d44452103e0e41cb9b9c7cfd57047004b160c94827a0df4def4c50e2"
   },
   {
    "job_id": "e4352b9f-b2e4-461f-a486-9073f0fe889f",

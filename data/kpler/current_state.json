@@ -2,8 +2,8 @@
  "company": "kpler",
  "source": "lever",
  "board": "kpler",
- "fetched_at": "2026-12-22T17:38:52+00:00",
- "job_count": 80,
+ "fetched_at": "2026-12-23T11:49:17+00:00",
+ "job_count": 78,
  "jobs": [
   {
    "job_id": "01b41ab1-7860-43b2-a0be-bc2c974b1686",
@@ -139,21 +139,6 @@
    "published_at": "2026-10-27T11:42:43.060000+00:00",
    "url": "https://jobs.lever.co/kpler/19dc1d40-6a2f-47a2-bca6-64c845938625",
    "description_sha256": "768315627911efc8a938cb2d427fea099579226a009d23ebb5452d9b4402c42b"
-  },
-  {
-   "job_id": "253cb923-88b8-4dac-abd6-e498852ebb95",
-   "lineage_key": "commercial-manager-south-east-asia-maritime-shipping-new-business@singapore",
-   "title": "Commercial Manager, South East Asia  - Maritime/ Shipping (New Business)",
-   "department": "Commercial",
-   "team": "Sales - Mid Market APAC",
-   "location": "Singapore",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-06-17T12:56:14.240000+00:00",
-   "url": "https://jobs.lever.co/kpler/253cb923-88b8-4dac-abd6-e498852ebb95",
-   "description_sha256": "85daaeffba338e45dac460be25d7f0dc76fb7c8fbb62c5db408855b04d8de9ef"
   },
   {
    "job_id": "277d7691-3890-4953-9fac-8503c1f36061",
@@ -982,21 +967,6 @@
    "published_at": "2026-04-08T13:53:44.143000+00:00",
    "url": "https://jobs.lever.co/kpler/c7409152-aa25-4564-8bde-76c3ecc70049",
    "description_sha256": "195cf11ba09f0934e23e0cd0aa52f2fa3b1357834fdc5f1b29a7b1c3fdcafe41"
-  },
-  {
-   "job_id": "c921bf16-0821-4f20-8721-9148e6ddae37",
-   "lineage_key": "account-manager-maritime-data-technology-providers-europe@london",
-   "title": "Account Manager – Maritime Data & Technology Providers – Europe",
-   "department": "Commercial",
-   "team": "Sales - Mid Market EMEA",
-   "location": "London",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "hybrid",
-   "is_remote": false,
-   "published_at": "2026-11-06T11:39:06.087000+00:00",
-   "url": "https://jobs.lever.co/kpler/c921bf16-0821-4f20-8721-9148e6ddae37",
-   "description_sha256": "d2dc056a43134de52b09c5a6eaf3b4d14e375614447d46c37542e691a630424a"
   },
   {
    "job_id": "cc4c0731-55f9-41b2-9522-da42d024183c",

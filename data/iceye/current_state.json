@@ -2,7 +2,7 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-22T21:40:19+00:00",
+ "fetched_at": "2026-12-23T11:49:17+00:00",
  "job_count": 195,
  "jobs": [
   {
@@ -143,21 +143,6 @@
    "description_sha256": "f9b25ae444017d4c57d348544ca6e8994c86c654dcf149ba460d3abe95964a45"
   },
   {
-   "job_id": "0ec684ef-3442-4bd5-bc10-3d7e415c8a85",
-   "lineage_key": "protective-services-lead@espoo",
-   "title": "Protective Services Lead",
-   "department": "Security",
-   "team": "Security",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": false,
-   "published_at": "2026-10-07T12:23:00.019+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/0ec684ef-3442-4bd5-bc10-3d7e415c8a85",
-   "description_sha256": "9e4d614c196ff1cadc93e355d83ea703a6bc4b3b9ad125af4ccc6af184fda3d1"
-  },
-  {
    "job_id": "12b33d44-fcd2-4704-b231-cfd1d61920e9",
    "lineage_key": "export-control-specialist@munich",
    "title": "Export Control Specialist",
@@ -248,6 +233,21 @@
    "published_at": "2026-12-22T12:05:30.331+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/16d27d7d-496a-49d4-86ea-32546c787771",
    "description_sha256": "d00cdc3100ce198b9e6a7e24d2997f128eb3403ade951e5cd4318b184b4be29a"
+  },
+  {
+   "job_id": "179e5e07-767b-4f7b-8b5b-32d0b0c9e08f",
+   "lineage_key": "lab-technician@warsaw",
+   "title": "Lab Technician",
+   "department": "Global Manufacturing Organization",
+   "team": "Global Manufacturing Organization",
+   "location": "Warsaw",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-23T08:24:27.970+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/179e5e07-767b-4f7b-8b5b-32d0b0c9e08f",
+   "description_sha256": "112b50bc0debc63edabc2b4b3d969dd42d700864e3c74aff24c87b6cfd4d3da1"
   },
   {
    "job_id": "18952119-94cf-46c8-a6b8-9c05df99dd34",
@@ -413,21 +413,6 @@
    "published_at": "2026-10-15T08:51:54.185+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/20f2a26f-9f84-4ece-b366-a5221fb8fc0d",
    "description_sha256": "a129cf611917ea4ab0c4d76858684dfeb89c6df6d1337c568cc574df47fde167"
-  },
-  {
-   "job_id": "212bc5da-f585-414e-9d71-fc944fce1d8d",
-   "lineage_key": "engineering-supply-chain-manager-mechanical@germany",
-   "title": "Engineering Supply Chain Manager (Mechanical)",
-   "department": "Global Manufacturing Organization",
-   "team": "Supply Chain Mechanisms",
-   "location": "Germany",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-22T12:55:10.278+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/212bc5da-f585-414e-9d71-fc944fce1d8d",
-   "description_sha256": "1f07a8a2ccae243e9eb8fd28e169624148c77e112eaebc82189af768ade43330"
   },
   {
    "job_id": "21b391ff-d574-48ec-8ca6-2bc0b97e9dd8",
@@ -973,7 +958,7 @@
    "is_remote": false,
    "published_at": "2026-12-22T12:58:15.816+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/46e14931-12f9-4d9a-a5b0-943251e89397",
-   "description_sha256": "b08f993f324a648e2c1fe514fc8442e401e673764ec481e9d680061311406349"
+   "description_sha256": "e72ff0ee4e9163a0cfbd4c500c43c6d81175320521a8d9aee6e14d4fe1e6392b"
   },
   {
    "job_id": "46e20f89-4110-4db0-839f-4b5994b0e14f",
@@ -1762,21 +1747,6 @@
    "description_sha256": "917e4b050ffd83326817185eeeed7656179211ee5312fd7274fa55b728e06901"
   },
   {
-   "job_id": "9109656d-4637-4fac-9192-8b61b4b9b568",
-   "lineage_key": "engineering-supply-chain-manager-electronics@germany",
-   "title": "Engineering Supply Chain Manager (Electronics)",
-   "department": "Global Manufacturing Organization",
-   "team": "Supply Chain Electronics",
-   "location": "Germany",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "OnSite",
-   "is_remote": false,
-   "published_at": "2026-10-22T12:52:39.711+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/9109656d-4637-4fac-9192-8b61b4b9b568",
-   "description_sha256": "89c7a836845b7b2648e1094a8a1a8e412ff7d430f07f1e7167b113d90f220f6e"
-  },
-  {
    "job_id": "9291f281-9da4-482b-a7ce-bb6775668b3b",
    "lineage_key": "mission-delivery-engineer@warsaw",
    "title": "Mission Delivery Engineer",
@@ -2278,6 +2248,21 @@
    "description_sha256": "cddc810be19771034b63a437536803b6ce58852230b2e1247c4184b6a807d17a"
   },
   {
+   "job_id": "bfef9f94-e3c6-4f09-9d69-157601968c2c",
+   "lineage_key": "warehouse-logistics-operator@warsaw",
+   "title": "Warehouse / Logistics Operator",
+   "department": "Global Manufacturing Organization",
+   "team": "PL Facility Management",
+   "location": "Warsaw",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "OnSite",
+   "is_remote": false,
+   "published_at": "2026-12-23T08:25:49.280+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/bfef9f94-e3c6-4f09-9d69-157601968c2c",
+   "description_sha256": "160de3f82fc0b94ba51c655c55ec59cdaebef43f0a54971bab1a0e37b482751b"
+  },
+  {
    "job_id": "c004f3c1-79a7-439f-af53-57ef6e7fd531",
    "lineage_key": "director-supply-chain-category@espoo",
    "title": "Director Supply Chain, Category",
@@ -2540,6 +2525,21 @@
    "published_at": "2026-07-17T05:59:46.417+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/d2ea34a4-3f2a-47cb-b107-aefe4628532e",
    "description_sha256": "0a6b5a546c690ff7be2484808269a92933c8bfd4a46939bafe55da20bf28d70e"
+  },
+  {
+   "job_id": "d47ee5fc-6107-4678-bbd4-c67e77e8b081",
+   "lineage_key": "embedded-linux-engineer@warsaw",
+   "title": "Embedded Linux Engineer",
+   "department": "Engineering",
+   "team": "Flight Software",
+   "location": "Warsaw",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": false,
+   "published_at": "2026-12-23T08:49:45.624+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/d47ee5fc-6107-4678-bbd4-c67e77e8b081",
+   "description_sha256": "1d55f671bdd3d3c033207e68173103f18ef97520f12975af1f4ee3af31c51c47"
   },
   {
    "job_id": "d70b37ae-2d50-429d-97d5-6e791659da90",

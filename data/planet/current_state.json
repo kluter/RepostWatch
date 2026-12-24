@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-21T23:15:00+00:00",
- "job_count": 124,
+ "fetched_at": "2026-12-24T11:56:23+00:00",
+ "job_count": 123,
  "jobs": [
   {
    "job_id": "7377994",
@@ -363,21 +363,6 @@
    "is_remote": false,
    "published_at": "2026-09-17T06:35:06-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8204493",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8221584",
-   "lineage_key": "senior-spacecraft-systems-engineer@san-francisco-ca",
-   "title": "Senior Spacecraft Systems Engineer",
-   "department": "Spacecraft Systems Engineering",
-   "team": "",
-   "location": "San Francisco, CA",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-01T11:16:40-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8221584",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

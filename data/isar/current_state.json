@@ -2,8 +2,8 @@
  "company": "isar",
  "source": "greenhouse",
  "board": "isaraerospace",
- "fetched_at": "2026-12-24T11:56:23+00:00",
- "job_count": 183,
+ "fetched_at": "2026-12-28T13:40:45+00:00",
+ "job_count": 184,
  "jobs": [
   {
    "job_id": "4206414101",
@@ -1476,6 +1476,21 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+   "job_id": "5015825101",
+   "lineage_key": "data-platform-bi-lead-f-m-d@parsdorf-bavaria-germany",
+   "title": "Data Platform & BI Lead (f/m/d)",
+   "department": "AI & Data Transformation",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-10-26T06:04:37-04:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5015825101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
    "job_id": "5016110101",
    "lineage_key": "it-support-specialist-f-m-d@parsdorf-bavaria-germany",
    "title": "IT Support Specialist (f/m/d)",
@@ -1728,21 +1743,6 @@
    "is_remote": false,
    "published_at": "2026-12-17T03:35:57-05:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5029478101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "5030503101",
-   "lineage_key": "junior-people-operations-specialist-m-f-d@parsdorf-bavaria-germany",
-   "title": "(Junior) People Operations Specialist (m/f/d)",
-   "department": "Talent",
-   "team": "",
-   "location": "Parsdorf, Bavaria, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-13T08:41:47-05:00",
-   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5030503101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
@@ -2658,6 +2658,21 @@
    "is_remote": false,
    "published_at": "2026-12-23T08:23:34-05:00",
    "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088006101",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "5088024101",
+   "lineage_key": "production-composite-engineer-launch-vehicle-structures-f-m-d@parsdorf-bavaria-germany",
+   "title": "Production Composite Engineer, Launch Vehicle Structures (f/m/d)",
+   "department": "Launch Vehicle Structures",
+   "team": "",
+   "location": "Parsdorf, Bavaria, Germany",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-28T04:10:25-05:00",
+   "url": "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5088024101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

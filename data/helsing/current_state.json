@@ -2,8 +2,8 @@
  "company": "helsing",
  "source": "greenhouse",
  "board": "helsing",
- "fetched_at": "2026-12-23T17:30:41+00:00",
- "job_count": 153,
+ "fetched_at": "2026-12-28T13:40:45+00:00",
+ "job_count": 150,
  "jobs": [
   {
    "job_id": "4125061101",
@@ -1251,21 +1251,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "4999561101",
-   "lineage_key": "manufacturing-engineer@london",
-   "title": "Manufacturing Engineer",
-   "department": "Core Operations",
-   "team": "",
-   "location": "London",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-18T08:01:39-05:00",
-   "url": "https://helsing.ai/jobs/4999561101?gh_jid=4999561101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "4999686101",
    "lineage_key": "product-manager-perception-sensor-fusion-air@munich",
    "title": "Product Manager – Perception & Sensor Fusion - Air",
@@ -2013,36 +1998,6 @@
    "is_remote": false,
    "published_at": "2026-11-26T03:40:51-05:00",
    "url": "https://helsing.ai/jobs/5048559101?gh_jid=5048559101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "5056432101",
-   "lineage_key": "assembly-technician-6-month-ftc@oxford",
-   "title": "Assembly Technician - 6 month FTC",
-   "department": "Hardware",
-   "team": "",
-   "location": "Oxford",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-02T01:56:14-05:00",
-   "url": "https://helsing.ai/jobs/5056432101?gh_jid=5056432101",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "5056753101",
-   "lineage_key": "electronics-technician-6-month-ftc@oxford",
-   "title": "Electronics Technician - 6 month FTC",
-   "department": "Hardware",
-   "team": "",
-   "location": "Oxford",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-02T01:56:17-05:00",
-   "url": "https://helsing.ai/jobs/5056753101?gh_jid=5056753101",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

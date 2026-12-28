@@ -2,8 +2,8 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-23T17:30:41+00:00",
- "job_count": 195,
+ "fetched_at": "2026-12-28T13:40:45+00:00",
+ "job_count": 194,
  "jobs": [
   {
    "job_id": "002c9b1e-5d3d-4713-9ea3-7f380f3df3d6",
@@ -398,21 +398,6 @@
    "published_at": "2026-04-13T16:12:46.683+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/2048d1e8-7667-466a-a72a-d754cbcb42f2",
    "description_sha256": "7f99983f603ab05ffd206dd45834c7545a5e77f0a5f8020c9b73e25054df9fba"
-  },
-  {
-   "job_id": "20f2a26f-9f84-4ece-b366-a5221fb8fc0d",
-   "lineage_key": "mechanical-engineering-systems-cad-specialist@espoo",
-   "title": "Mechanical Engineering Systems & CAD Specialist",
-   "department": "Engineering",
-   "team": "Spacecraft Hardware",
-   "location": "Espoo",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "Hybrid",
-   "is_remote": false,
-   "published_at": "2026-10-15T08:51:54.185+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/20f2a26f-9f84-4ece-b366-a5221fb8fc0d",
-   "description_sha256": "a129cf611917ea4ab0c4d76858684dfeb89c6df6d1337c568cc574df47fde167"
   },
   {
    "job_id": "21b391ff-d574-48ec-8ca6-2bc0b97e9dd8",
@@ -958,7 +943,7 @@
    "is_remote": false,
    "published_at": "2026-12-22T12:58:15.816+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/46e14931-12f9-4d9a-a5b0-943251e89397",
-   "description_sha256": "e72ff0ee4e9163a0cfbd4c500c43c6d81175320521a8d9aee6e14d4fe1e6392b"
+   "description_sha256": "2060f66d7d124dda6e7bf1988402cc4e66a002cbcaae2a50b691b8f7325b3b15"
   },
   {
    "job_id": "46e20f89-4110-4db0-839f-4b5994b0e14f",
@@ -1276,21 +1261,6 @@
    "published_at": "2026-11-04T14:45:39.206+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/655f4071-2346-4b8d-bcc2-49fe3712a380",
    "description_sha256": "8ebdf40df0ffeb3cc15d9012670cf81b56f3875d440337bc23a63f7401bbf9d0"
-  },
-  {
-   "job_id": "670ef77a-137f-49a5-895b-8ff1dfafcc59",
-   "lineage_key": "security-officer@new-delhi",
-   "title": "Security Officer",
-   "department": "Missions",
-   "team": "Local Subsidiary, India",
-   "location": "New Delhi",
-   "secondary_locations": [],
-   "employment_type": "FullTime",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-11-09T13:36:35.474+00:00",
-   "url": "https://jobs.ashbyhq.com/iceye/670ef77a-137f-49a5-895b-8ff1dfafcc59",
-   "description_sha256": "a15d3a7d77ef973dd05d8039aa97a04ccc1d1780b6fb8b9788db88ad20c08633"
   },
   {
    "job_id": "67b84d2a-1f66-473a-b24c-b7ba35f02fe5",
@@ -2418,6 +2388,21 @@
    "description_sha256": "1f7bdce3c58ef96063992a58c13ad451e52d900533d246447b998b0794d98af7"
   },
   {
+   "job_id": "caf057f2-a523-4e6c-8afd-90bef41f1222",
+   "lineage_key": "procurement-operations-and-master-data-specialist@warsaw",
+   "title": "Procurement Operations and Master Data Specialist",
+   "department": "Finance",
+   "team": "Finance",
+   "location": "Warsaw",
+   "secondary_locations": [],
+   "employment_type": "FullTime",
+   "workplace_type": "Hybrid",
+   "is_remote": false,
+   "published_at": "2026-11-24T12:11:01.926+00:00",
+   "url": "https://jobs.ashbyhq.com/iceye/caf057f2-a523-4e6c-8afd-90bef41f1222",
+   "description_sha256": "da44c593003ab8a2d18ebdac84dbf5cfb6f76c80d8a8ddc97a9ec21ca9693f8b"
+  },
+  {
    "job_id": "cc0b017f-f910-4e64-9dd6-4b4da5538089",
    "lineage_key": "senior-radio-frequency-engineer@valencia-spain",
    "title": "Senior Radio Frequency Engineer",
@@ -2712,7 +2697,7 @@
    "is_remote": false,
    "published_at": "2026-12-21T15:12:36.147+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/e2b9ddd2-53f9-4a08-b7fe-ebe8904283d3",
-   "description_sha256": "f1b7d9cc82539fd2475939e1a354f99b19974202830a5e1fed36067aa3fa159d"
+   "description_sha256": "334cd53ce75d837cd8337f32ce0f98459eec25f2e9517a36b817f2315be2da78"
   },
   {
    "job_id": "e4352b9f-b2e4-461f-a486-9073f0fe889f",

@@ -2,7 +2,7 @@
  "company": "iceye",
  "source": "ashby",
  "board": "iceye",
- "fetched_at": "2026-12-28T13:40:45+00:00",
+ "fetched_at": "2026-12-28T21:04:15+00:00",
  "job_count": 194,
  "jobs": [
   {
@@ -1761,7 +1761,7 @@
    "is_remote": false,
    "published_at": "2026-08-26T10:23:21.731+00:00",
    "url": "https://jobs.ashbyhq.com/iceye/938ce5df-501a-4349-9586-2ce758dbfd0a",
-   "description_sha256": "6acebaef51073a7d86078860bab878c26de9d041613878e6bb25e680142c44f6"
+   "description_sha256": "d8ed2003c7d76f01b821743d99ed40b0a674d7ec7890eb419ade362e88db7344"
   },
   {
    "job_id": "945a7745-188f-46a5-af37-09e2efe9a39b",

@@ -2,8 +2,8 @@
  "company": "umbra",
  "source": "workable",
  "board": "umbra-1",
- "fetched_at": "2026-12-19T01:43:38+00:00",
- "job_count": 23,
+ "fetched_at": "2026-12-29T18:15:22+00:00",
+ "job_count": 22,
  "jobs": [
   {
    "job_id": "076F11402A",
@@ -90,23 +90,6 @@
    "published_at": "2026-11-17T00:00:00+00:00",
    "url": "https://apply.workable.com/j/24324A1196",
    "description_sha256": "43169545e104c3f396142b0219dc0931b3de19bfcf02fdac11dc28c873f4fea9"
-  },
-  {
-   "job_id": "262E83B331",
-   "lineage_key": "engineering-internship-opportunities-2027@arlington-united-states",
-   "title": "Engineering Internship Opportunities (2027)",
-   "department": "Engineering",
-   "team": "",
-   "location": "Arlington, United States",
-   "secondary_locations": [
-    "Santa Barbara, United States"
-   ],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-12-18T00:00:00+00:00",
-   "url": "https://apply.workable.com/j/262E83B331",
-   "description_sha256": "e0db2dac17533780968eb359d0dc8290b04984cd6b60a8c9897a5bbf86783921"
   },
   {
    "job_id": "27EBA846B1",

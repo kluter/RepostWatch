@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-29T13:02:22+00:00",
- "job_count": 119,
+ "fetched_at": "2026-12-30T03:03:13+00:00",
+ "job_count": 116,
  "jobs": [
   {
    "job_id": "7377994",
@@ -291,21 +291,6 @@
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
-   "job_id": "8185816",
-   "lineage_key": "senior-identity-platform-engineer@ljubljana-slovenia",
-   "title": "Senior Identity Platform Engineer",
-   "department": "Infrastructure and IT Applications",
-   "team": "",
-   "location": "Ljubljana, Slovenia",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-11T04:08:45-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8185816",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
    "job_id": "8188420",
    "lineage_key": "senior-solutions-architect-i-pre-sales-us-government-defense-intelligence@arlington-va",
    "title": "Senior Solutions Architect I, Pre-Sales - US Government Defense & Intelligence",
@@ -573,36 +558,6 @@
    "is_remote": false,
    "published_at": "2026-10-16T12:57:35-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8263945",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8276008",
-   "lineage_key": "senior-identity-platform-engineer@haarlem-netherlands",
-   "title": "Senior Identity Platform Engineer",
-   "department": "Infrastructure and IT Applications",
-   "team": "",
-   "location": "Haarlem, Netherlands",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-13T04:46:11-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8276008",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8276009",
-   "lineage_key": "senior-identity-platform-engineer@berlin-germany",
-   "title": "Senior Identity Platform Engineer",
-   "department": "Infrastructure and IT Applications",
-   "team": "",
-   "location": "Berlin, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-10-13T04:47:15-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8276009",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

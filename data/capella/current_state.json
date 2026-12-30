@@ -2,8 +2,8 @@
  "company": "capella",
  "source": "greenhouse",
  "board": "capellaspace",
- "fetched_at": "2026-12-18T20:48:01+00:00",
- "job_count": 14,
+ "fetched_at": "2026-12-30T17:55:47+00:00",
+ "job_count": 15,
  "jobs": [
   {
    "job_id": "6267595004",
@@ -213,6 +213,21 @@
    "is_remote": false,
    "published_at": "2026-12-16T10:18:39-05:00",
    "url": "https://www.capellaspace.com/careers?gh_jid=6293388004",
+   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+   "job_id": "6308518004",
+   "lineage_key": "technical-talent-partner-contract@remote-us",
+   "title": "Technical Talent Partner (Contract)",
+   "department": "People - People Operations",
+   "team": "",
+   "location": "Remote, US",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": true,
+   "published_at": "2026-12-30T11:35:59-05:00",
+   "url": "https://www.capellaspace.com/careers?gh_jid=6308518004",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   }
  ]

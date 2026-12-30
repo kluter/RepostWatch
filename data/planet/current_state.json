@@ -2,8 +2,8 @@
  "company": "planet",
  "source": "greenhouse",
  "board": "planetlabs",
- "fetched_at": "2026-12-30T03:03:13+00:00",
- "job_count": 116,
+ "fetched_at": "2026-12-30T12:15:28+00:00",
+ "job_count": 115,
  "jobs": [
   {
    "job_id": "7377994",
@@ -363,21 +363,6 @@
    "is_remote": true,
    "published_at": "2026-09-24T09:47:45-04:00",
    "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8223348",
-   "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-  },
-  {
-   "job_id": "8226128",
-   "lineage_key": "program-manager-german-civil-government@berlin-germany",
-   "title": "Program Manager, German Civil Government",
-   "department": "Program Management (ProServ)",
-   "team": "",
-   "location": "Berlin, Germany",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-09-30T02:43:52-04:00",
-   "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8226128",
    "description_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {

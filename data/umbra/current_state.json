@@ -2,8 +2,8 @@
  "company": "umbra",
  "source": "workable",
  "board": "umbra-1",
- "fetched_at": "2026-12-29T18:15:22+00:00",
- "job_count": 22,
+ "fetched_at": "2026-12-31T22:12:04+00:00",
+ "job_count": 23,
  "jobs": [
   {
    "job_id": "076F11402A",
@@ -126,21 +126,6 @@
    "published_at": "2026-09-21T00:00:00+00:00",
    "url": "https://apply.workable.com/j/460E5DED83",
    "description_sha256": "acebfdeecf98eeea275fe8d482bb9e16bfd686a8857f7e66bc7476fd313de210"
-  },
-  {
-   "job_id": "49CF1FA326",
-   "lineage_key": "senior-program-manager-remote-sensing@arlington-united-states",
-   "title": "(Senior) Program Manager - Remote Sensing",
-   "department": "Remote Sensing",
-   "team": "",
-   "location": "Arlington, United States",
-   "secondary_locations": [],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-08-27T00:00:00+00:00",
-   "url": "https://apply.workable.com/j/49CF1FA326",
-   "description_sha256": "070dd7fa5de1a29a7d0f0b4a190c16e4a33c8b9bd5a2c8e0b9b2330587773897"
   },
   {
    "job_id": "4D4B246C29",
@@ -300,6 +285,21 @@
    "description_sha256": "4ae890f67291057e1c9a110f19fc38e42741f78a3d092f6082c0ff48b6922ccc"
   },
   {
+   "job_id": "C183D488EB",
+   "lineage_key": "quality-manager@santa-barbara-united-states",
+   "title": "Quality Manager",
+   "department": "Production",
+   "team": "",
+   "location": "Santa Barbara, United States",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-31T00:00:00+00:00",
+   "url": "https://apply.workable.com/j/C183D488EB",
+   "description_sha256": "a328027c45aa4080d63be4589efed8f3b2644b6b30df654c7d62c201250178b0"
+  },
+  {
    "job_id": "C5AC9FC05B",
    "lineage_key": "ground-software-systems-architect@arlington-united-states",
    "title": "Ground Software Systems Architect",
@@ -334,6 +334,21 @@
    "published_at": "2026-11-24T00:00:00+00:00",
    "url": "https://apply.workable.com/j/CEE6417780",
    "description_sha256": "bc8a66b6b9416c6fb0770a78102d2f06cf84392631869804bde9846484877986"
+  },
+  {
+   "job_id": "D115435F9C",
+   "lineage_key": "program-manager-remote-sensing@arlington-united-states",
+   "title": "Program Manager - Remote Sensing",
+   "department": "Growth & Programs",
+   "team": "",
+   "location": "Arlington, United States",
+   "secondary_locations": [],
+   "employment_type": "",
+   "workplace_type": "",
+   "is_remote": false,
+   "published_at": "2026-12-31T00:00:00+00:00",
+   "url": "https://apply.workable.com/j/D115435F9C",
+   "description_sha256": "ce0e50204682d657d0b254e5732145258d2a3063d1e11407fec9575f183a92d5"
   },
   {
    "job_id": "D692479CD8",

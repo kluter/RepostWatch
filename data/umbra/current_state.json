@@ -2,14 +2,14 @@
  "company": "umbra",
  "source": "workable",
  "board": "umbra-1",
- "fetched_at": "2026-12-31T22:12:04+00:00",
- "job_count": 23,
+ "fetched_at": "2027-01-01T03:18:17+00:00",
+ "job_count": 22,
  "jobs": [
   {
    "job_id": "076F11402A",
    "lineage_key": "staff-space-mission-systems-engineer@arlington-united-states",
    "title": "Staff Space Mission Systems Engineer",
-   "department": "Mission Solutions",
+   "department": "Engineering",
    "team": "",
    "location": "Arlington, United States",
    "secondary_locations": [
@@ -20,13 +20,13 @@
    "is_remote": false,
    "published_at": "2026-03-23T00:00:00+00:00",
    "url": "https://apply.workable.com/j/076F11402A",
-   "description_sha256": "df98748b9eb5dabde6585be361fe8d38e43f5ed766cdb7f32e990283226eef0b"
+   "description_sha256": "a01f2a9ec0c1e6a50d027dd62228ffaf3f8e9e3bc52d30db7b940671e45cd730"
   },
   {
    "job_id": "0CDD4FACF2",
    "lineage_key": "spacecraft-mechanical-engineer@arlington-united-states",
    "title": "Spacecraft Mechanical Engineer",
-   "department": "Space Systems",
+   "department": "Engineering",
    "team": "",
    "location": "Arlington, United States",
    "secondary_locations": [
@@ -38,13 +38,13 @@
    "is_remote": false,
    "published_at": "2026-10-06T00:00:00+00:00",
    "url": "https://apply.workable.com/j/0CDD4FACF2",
-   "description_sha256": "8ede4e5321c6adfedb1d98bb93afbb1f8cbd7a5d66a33b3fb24bfa5224df00ef"
+   "description_sha256": "76ba04f90feddc47f6ff489ac4823c501177ace6717886f1ea2ee5a3b3afcd36"
   },
   {
    "job_id": "12F0B52804",
    "lineage_key": "senior-spacecraft-mechanical-engineer@arlington-united-states",
    "title": "Senior Spacecraft Mechanical Engineer",
-   "department": "Space Systems",
+   "department": "Engineering",
    "team": "",
    "location": "Arlington, United States",
    "secondary_locations": [
@@ -62,7 +62,7 @@
    "job_id": "2052942FA2",
    "lineage_key": "senior-spacecraft-mechanical-engineer-composites-and-structures@santa-barbara-united-states",
    "title": "Senior Spacecraft Mechanical Engineer - Composites and Structures",
-   "department": "Space Systems",
+   "department": "Engineering",
    "team": "",
    "location": "Santa Barbara, United States",
    "secondary_locations": [],
@@ -77,7 +77,7 @@
    "job_id": "24324A1196",
    "lineage_key": "account-manager@arlington-united-states",
    "title": "Account Manager",
-   "department": "Mission Solutions",
+   "department": "Growth & Programs",
    "team": "",
    "location": "Arlington, United States",
    "secondary_locations": [
@@ -95,7 +95,7 @@
    "job_id": "27EBA846B1",
    "lineage_key": "senior-flight-software-engineer-rust@arlington-united-states",
    "title": "Senior Flight Software Engineer (Rust)",
-   "department": "Space Systems",
+   "department": "Engineering",
    "team": "",
    "location": "Arlington, United States",
    "secondary_locations": [
@@ -107,13 +107,13 @@
    "is_remote": false,
    "published_at": "2026-09-21T00:00:00+00:00",
    "url": "https://apply.workable.com/j/27EBA846B1",
-   "description_sha256": "b932a99d8e95d458d9deb5f22b20bb6596564dc8f339555022f0d6e75357fb79"
+   "description_sha256": "cddadfe73edac2a54ebb2d298a8f41b5fc38b7e5a3b97c3b4f05855c08b69945"
   },
   {
    "job_id": "460E5DED83",
    "lineage_key": "flight-software-engineer-rust@arlington-united-states",
    "title": "Flight Software Engineer (Rust)",
-   "department": "Space Systems",
+   "department": "Engineering",
    "team": "",
    "location": "Arlington, United States",
    "secondary_locations": [
@@ -125,13 +125,13 @@
    "is_remote": false,
    "published_at": "2026-09-21T00:00:00+00:00",
    "url": "https://apply.workable.com/j/460E5DED83",
-   "description_sha256": "acebfdeecf98eeea275fe8d482bb9e16bfd686a8857f7e66bc7476fd313de210"
+   "description_sha256": "4906b22699aa746538519ff330381411b93f0799aa2cb42c448c64c5b11e118e"
   },
   {
    "job_id": "4D4B246C29",
    "lineage_key": "senior-software-engineer-remote-sensing@arlington-united-states",
    "title": "Senior Software Engineer (Remote Sensing)",
-   "department": "Remote Sensing",
+   "department": "Engineering",
    "team": "",
    "location": "Arlington, United States",
    "secondary_locations": [
@@ -143,24 +143,7 @@
    "is_remote": false,
    "published_at": "2026-06-25T00:00:00+00:00",
    "url": "https://apply.workable.com/j/4D4B246C29",
-   "description_sha256": "c935b3a4ce1406a3346b962eddca1c9e75e8e0dee60f1e6e51b7292ebe9ada0e"
-  },
-  {
-   "job_id": "53B406B565",
-   "lineage_key": "systems-engineering-manager@arlington-united-states",
-   "title": "Systems Engineering Manager",
-   "department": "Mission Solutions",
-   "team": "",
-   "location": "Arlington, United States",
-   "secondary_locations": [
-    "Reston, United States"
-   ],
-   "employment_type": "",
-   "workplace_type": "",
-   "is_remote": false,
-   "published_at": "2026-07-09T00:00:00+00:00",
-   "url": "https://apply.workable.com/j/53B406B565",
-   "description_sha256": "127e4e6ac1e245ddd72580b9cdb55c77b8223a8ee35765d037538ae5484acbc5"
+   "description_sha256": "91d794f4b89b6c14438deb5b543d8072a8a90c673817ceddfb56c6516c1c4753"
   },
   {
    "job_id": "5DEC056541",
@@ -184,7 +167,7 @@
    "job_id": "63E33F2615",
    "lineage_key": "senior-radar-systems-engineer@arlington-united-states",
    "title": "Senior Radar Systems Engineer",
-   "department": "Remote Sensing",
+   "department": "Engineering",
    "team": "",
    "location": "Arlington, United States",
    "secondary_locations": [
@@ -196,13 +179,13 @@
    "is_remote": true,
    "published_at": "2026-01-19T00:00:00+00:00",
    "url": "https://apply.workable.com/j/63E33F2615",
-   "description_sha256": "585ce562f1581c78689cc1b2d8990e7fd3dc0bc5f3b6545cc4ad842a1bf82871"
+   "description_sha256": "60c603a2befd85b5906ccc03135461ec6ed162f95b23885daccc579e19fb4abb"
   },
   {
    "job_id": "6519B5059D",
    "lineage_key": "senior-systems-engineer@arlington-united-states",
    "title": "Senior Systems Engineer",
-   "department": "Mission Solutions",
+   "department": "Engineering",
    "team": "",
    "location": "Arlington, United States",
    "secondary_locations": [
@@ -214,13 +197,13 @@
    "is_remote": false,
    "published_at": "2026-09-18T00:00:00+00:00",
    "url": "https://apply.workable.com/j/6519B5059D",
-   "description_sha256": "51758bd344351b2e085a9a99bed46f2aeee693695d45957fcfda7922be7ceb84"
+   "description_sha256": "4e9fab5716e5837b97139bf50356d0f11b250285c8903956a27e872625d2631c"
   },
   {
    "job_id": "71AA98A76F",
    "lineage_key": "senior-staff-mechanical-engineer-mechanisms@arlington-united-states",
    "title": "Senior/Staff Mechanical Engineer - Mechanisms",
-   "department": "Space Systems",
+   "department": "Engineering",
    "team": "",
    "location": "Arlington, United States",
    "secondary_locations": [
@@ -232,13 +215,13 @@
    "is_remote": false,
    "published_at": "2026-06-25T00:00:00+00:00",
    "url": "https://apply.workable.com/j/71AA98A76F",
-   "description_sha256": "3f359e0fcb8167e061089c08d7ebf28091244c195fcf9291b0b09511b19d40e7"
+   "description_sha256": "8d1033e4bc4362e76b487949cfaa10f8c32baf674db7e83664f366f93b3c9c0d"
   },
   {
    "job_id": "8E57BC8D50",
    "lineage_key": "security-operations-engineer@arlington-united-states",
    "title": "Security Operations Engineer",
-   "department": "Shared Services",
+   "department": "Corporate Core",
    "team": "",
    "location": "Arlington, United States",
    "secondary_locations": [
@@ -249,13 +232,13 @@
    "is_remote": false,
    "published_at": "2026-10-05T00:00:00+00:00",
    "url": "https://apply.workable.com/j/8E57BC8D50",
-   "description_sha256": "5b30fe0c5e032c8c5465f5acb9e7f1e7e2a35e07231159fe6bd931318c90c1b2"
+   "description_sha256": "d96207e36a03359f6f4fc42498e17a941a8dd9cbdc0cacf5e80d0f6f4fee5fe9"
   },
   {
    "job_id": "B9DBA6BAA6",
    "lineage_key": "senior-spacecraft-electrical-engineer@arlington-united-states",
    "title": "Senior Spacecraft Electrical Engineer",
-   "department": "Space Systems",
+   "department": "Engineering",
    "team": "",
    "location": "Arlington, United States",
    "secondary_locations": [
@@ -303,7 +286,7 @@
    "job_id": "C5AC9FC05B",
    "lineage_key": "ground-software-systems-architect@arlington-united-states",
    "title": "Ground Software Systems Architect",
-   "department": "Remote Sensing",
+   "department": "Engineering",
    "team": "",
    "location": "Arlington, United States",
    "secondary_locations": [
@@ -315,13 +298,13 @@
    "is_remote": false,
    "published_at": "2026-10-27T00:00:00+00:00",
    "url": "https://apply.workable.com/j/C5AC9FC05B",
-   "description_sha256": "81744c918b9c48cd983f99151d03624c6a2ef11da02d78883bd700337581e1a5"
+   "description_sha256": "51e7967d90cfbdee689095e47b825438eea93158f9997ead4aa82c629d110c1d"
   },
   {
    "job_id": "CEE6417780",
    "lineage_key": "senior-site-reliability-engineer@arlington-united-states",
    "title": "Senior Site Reliability Engineer",
-   "department": "Remote Sensing",
+   "department": "Engineering",
    "team": "",
    "location": "Arlington, United States",
    "secondary_locations": [
@@ -354,7 +337,7 @@
    "job_id": "D692479CD8",
    "lineage_key": "environmental-health-safety-ehs-manager@santa-barbara-united-states",
    "title": "Environmental, Health & Safety (EHS) Manager",
-   "department": "Space Systems",
+   "department": "Production",
    "team": "",
    "location": "Santa Barbara, United States",
    "secondary_locations": [],
@@ -369,7 +352,7 @@
    "job_id": "E548043C79",
    "lineage_key": "senior-cryptographic-systems-engineer@arlington-united-states",
    "title": "Senior Cryptographic Systems Engineer",
-   "department": "Mission Solutions",
+   "department": "Engineering",
    "team": "",
    "location": "Arlington, United States",
    "secondary_locations": [
@@ -380,13 +363,13 @@
    "is_remote": false,
    "published_at": "2026-07-21T00:00:00+00:00",
    "url": "https://apply.workable.com/j/E548043C79",
-   "description_sha256": "bd03fa7d5dab0c29cb2079b55aec7abbfb093c426bc90770deb19544df754505"
+   "description_sha256": "c6cd126929bddeb1deb66b0c4052337a66f3760c3e478ddfd2e3b982b718e478"
   },
   {
    "job_id": "F33DC8C6EE",
    "lineage_key": "spacecraft-manufacturing-engineer@santa-barbara-united-states",
    "title": "Spacecraft Manufacturing Engineer",
-   "department": "Space Systems",
+   "department": "Production",
    "team": "",
    "location": "Santa Barbara, United States",
    "secondary_locations": [],
@@ -395,7 +378,7 @@
    "is_remote": false,
    "published_at": "2026-10-06T00:00:00+00:00",
    "url": "https://apply.workable.com/j/F33DC8C6EE",
-   "description_sha256": "b4252ba7f8aaf643cd9c875919b37b663b6eaf53f2853d58d265dc1081bc6895"
+   "description_sha256": "65dc1308493946150210879f4eb54d5f46c6b8fb6058ef90da53b7c31c4a17f7"
   }
  ]
 }
